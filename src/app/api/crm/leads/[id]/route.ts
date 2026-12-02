@@ -7,7 +7,8 @@ import { LEAD_STATUSES } from "@/lib/crm/types";
 export const runtime = "nodejs";
 
 const UpdateLeadSchema = z.object({
-  name: z.string().optional(),
+  // A blank name would overwrite the stored one (the service only skips undefined), so reject it here.
+  name: z.string().trim().min(1).optional(),
   companyName: z.string().optional(),
   phone: z.string().optional(),
   email: z.string().optional(),

@@ -16,12 +16,12 @@ const NAV_ITEMS = [
   { href: "/crm/configuracoes", label: "Configurações", icon: Settings },
 ];
 
-function NavBar() {
+function NavBar({ wide }: { wide: boolean }) {
   const pathname = usePathname();
 
   return (
     <header className="sticky top-0 z-40 bg-white border-b border-ink-100">
-      <div className="max-w-[1440px] mx-auto px-4 sm:px-6 flex items-center justify-between h-16 gap-4">
+      <div className={`${wide ? "" : "max-w-[1440px] mx-auto"} px-4 sm:px-6 flex items-center justify-between h-16 gap-4`}>
         <Image
           src="/images/logos/logo SVG KMON preta.svg"
           alt="KMON VIP"
@@ -59,10 +59,13 @@ function NavBar() {
 }
 
 export default function CrmShell({ children }: { children: React.ReactNode }) {
+  // The leads board uses the whole screen width; every other page keeps the centered column.
+  const wide = usePathname().startsWith("/crm/leads");
+
   return (
     <SessionProvider>
-      <NavBar />
-      <main className="max-w-[1440px] mx-auto px-4 sm:px-6 py-8">{children}</main>
+      <NavBar wide={wide} />
+      <main className={`${wide ? "" : "max-w-[1440px] mx-auto"} px-4 sm:px-6 py-8`}>{children}</main>
     </SessionProvider>
   );
 }

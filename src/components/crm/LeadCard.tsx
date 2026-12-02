@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { ChevronDown, Mail, Pencil } from "lucide-react";
 import PhoneCell from "@/components/crm/PhoneCell";
 import { LEAD_STATUSES, LEAD_STATUS_LABELS, type LeadRow, type LeadStatus } from "@/lib/crm/types";
@@ -31,17 +31,24 @@ function Detail({ label, children }: { label: string; children: React.ReactNode 
 export default function LeadCard({
   lead,
   onEdit,
+  onRename,
   onStatusChange,
   onDragStart,
   onDragEnd,
 }: {
   lead: LeadRow;
   onEdit: (lead: LeadRow) => void;
+  onRename: (id: number, name: string) => void;
   onStatusChange: (id: number, status: LeadStatus) => void;
   onDragStart?: (id: number) => void;
   onDragEnd?: () => void;
 }) {
   const [open, setOpen] = useState(false);
+  const [editingName, setEditingName] = useState(false);
+  const [nameDraft, setNameDraft] = useState(lead.name);
+  const nameInputRef = useRef<HTMLInputElement>(null);
+  // Enter and blur both end the edit; this keeps a single save (or cancel) per edit.
+  const nameEditDone = useRef(true);
   const isMeta = lead.source === "meta";
   const extra = lead.extra;
   const answers = Object.entries(extra?.respostas ?? {});
@@ -50,9 +57,28 @@ export default function LeadCard({
     ? ["Meta", lead.medium].filter(Boolean).join(" · ")
     : [lead.source ?? "Direto", lead.medium, lead.campaign].filter(Boolean).join(" · ");
 
+  useEffect(() => {
+    if (editingName) nameInputRef.current?.select();
+  }, [editingName]);
+
+  function startRename() {
+    nameEditDone.current = false;
+    setNameDraft(lead.name);
+    setEditingName(true);
+  }
+
+  function finishRename(save: boolean) {
+    if (nameEditDone.current) return;
+    nameEditDone.current = true;
+    setEditingName(false);
+    const next = nameDraft.trim();
+    if (save && next && next !== lead.name) onRename(lead.id, next);
+  }
+
   return (
     <article
-      draggable
+      // A draggable ancestor stops text selection inside the name field in some browsers.
+      draggable={!editingName}
       onDragStart={(e) => {
         e.dataTransfer.setData("text/plain", String(lead.id));
         e.dataTransfer.effectAllowed = "move";
@@ -62,14 +88,40 @@ export default function LeadCard({
       className="rounded-xl border border-ink-100 bg-white p-3.5 shadow-sm cursor-grab active:cursor-grabbing"
     >
       <div className="flex items-start justify-between gap-2">
-        <h3 className="text-sm font-medium text-ink-900 break-words min-w-0">
-          {lead.name}
-          {isMeta && (
-            <span className="ml-2 inline-block rounded-full bg-blue-50 px-2 py-0.5 align-middle text-[11px] font-medium text-blue-700">
-              Meta
-            </span>
-          )}
-        </h3>
+        {editingName ? (
+          <input
+            ref={nameInputRef}
+            autoFocus
+            value={nameDraft}
+            onChange={(e) => setNameDraft(e.target.value)}
+            onBlur={() => finishRename(true)}
+            onKeyDown={(e) => {
+              if (e.key === "Enter") finishRename(true);
+              if (e.key === "Escape") finishRename(false);
+            }}
+            aria-label="Nome do lead"
+            maxLength={200}
+            className="min-w-0 flex-1 rounded-md border border-ink-300 bg-white px-2 py-1 text-sm font-medium text-ink-900 outline-none focus:border-ink-900"
+          />
+        ) : (
+          <h3 className="text-sm font-medium text-ink-900 break-words min-w-0">
+            {lead.name}
+            <button
+              type="button"
+              onClick={startRename}
+              title="Editar nome"
+              aria-label={`Editar nome de ${lead.name}`}
+              className="ml-1.5 inline-flex rounded-full p-1 align-middle text-ink-500 hover:bg-ink-100 hover:text-ink-900 transition-colors"
+            >
+              <Pencil size={12} />
+            </button>
+            {isMeta && (
+              <span className="ml-1 inline-block rounded-full bg-blue-50 px-2 py-0.5 align-middle text-[11px] font-medium text-blue-700">
+                Meta
+              </span>
+            )}
+          </h3>
+        )}
         <span className="shrink-0 text-xs text-ink-500">{formatDate(lead.created_at)}</span>
       </div>
       {lead.company_name && <p className="mt-0.5 text-xs text-ink-500 break-words">{lead.company_name}</p>}

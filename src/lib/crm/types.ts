@@ -23,7 +23,8 @@ export const LEAD_STATUS_LABELS: Record<LeadStatus, string> = {
   qualificado: "Qualificado",
   proposta_enviada: "Proposta enviada",
   fechado: "Fechado",
-  perdido: "Perdido",
+  // The stored value stays "perdido" (database CHECK constraint and existing rows); only the label changes.
+  perdido: "Desqualificado",
 };
 
 export type TrackingEventInput = {

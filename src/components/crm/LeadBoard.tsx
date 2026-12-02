@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { ChevronsLeftRight } from "lucide-react";
 import LeadCard from "@/components/crm/LeadCard";
 import { LEAD_STATUSES, LEAD_STATUS_LABELS, type LeadRow, type LeadStatus } from "@/lib/crm/types";
@@ -8,22 +8,77 @@ import { LEAD_STATUSES, LEAD_STATUS_LABELS, type LeadRow, type LeadStatus } from
 // Finished leads are rarely worked on, so those columns start folded to save width.
 const INITIAL_COLLAPSED: Partial<Record<LeadStatus, boolean>> = { fechado: true, perdido: true };
 
+// While a card is being dragged, the board scrolls sideways when the pointer nears its left/right edge.
+const EDGE_SCROLL_ZONE = 80;
+const EDGE_SCROLL_STEP = 18;
+
 export default function LeadBoard({
   leads,
   onStatusChange,
   onEdit,
+  onRename,
 }: {
   leads: LeadRow[];
   onStatusChange: (id: number, status: LeadStatus) => void;
   onEdit: (lead: LeadRow) => void;
+  onRename: (id: number, name: string) => void;
 }) {
   const [collapsed, setCollapsed] = useState(INITIAL_COLLAPSED);
+  const scrollerRef = useRef<HTMLDivElement>(null);
+  // True only when the columns don't fit the screen, so the board can be dragged sideways.
+  const [canScroll, setCanScroll] = useState(false);
+  const [panning, setPanning] = useState(false);
   const [dragOver, setDragOver] = useState<LeadStatus | null>(null);
   // Kept in state as well as in the drag event: some browsers hide event data during dragover/drop.
   const [dragId, setDragId] = useState<number | null>(null);
   const [activeTab, setActiveTab] = useState<LeadStatus>("novo");
 
   const byStatus = (status: LeadStatus) => leads.filter((l) => l.status === status);
+
+  useEffect(() => {
+    const el = scrollerRef.current;
+    if (!el) return;
+    const update = () => setCanScroll(el.scrollWidth > el.clientWidth + 1);
+    update();
+    const observer = new ResizeObserver(update);
+    observer.observe(el);
+    return () => observer.disconnect();
+    // Folding or unfolding a column changes how much room the columns need.
+  }, [collapsed]);
+
+  // Click-and-drag on the empty background pans the board. Cards keep their own drag and drop,
+  // and anything clickable (buttons, links, fields, scrollbars) must not start a pan.
+  function startPan(e: React.MouseEvent<HTMLDivElement>) {
+    const el = scrollerRef.current;
+    if (!el || e.button !== 0 || el.scrollWidth <= el.clientWidth) return;
+    const target = e.target as HTMLElement;
+    if (target.closest("article, button, a, input, select, textarea")) return;
+    if (e.nativeEvent.offsetX > target.clientWidth || e.nativeEvent.offsetY > target.clientHeight) return;
+
+    e.preventDefault();
+    const startX = e.clientX;
+    const startLeft = el.scrollLeft;
+    setPanning(true);
+
+    const move = (ev: MouseEvent) => {
+      el.scrollLeft = startLeft - (ev.clientX - startX);
+    };
+    const stop = () => {
+      setPanning(false);
+      window.removeEventListener("mousemove", move);
+      window.removeEventListener("mouseup", stop);
+    };
+    window.addEventListener("mousemove", move);
+    window.addEventListener("mouseup", stop);
+  }
+
+  function edgeScroll(e: React.DragEvent<HTMLDivElement>) {
+    const el = scrollerRef.current;
+    if (!el) return;
+    const { left, right } = el.getBoundingClientRect();
+    if (e.clientX < left + EDGE_SCROLL_ZONE) el.scrollLeft -= EDGE_SCROLL_STEP;
+    else if (e.clientX > right - EDGE_SCROLL_ZONE) el.scrollLeft += EDGE_SCROLL_STEP;
+  }
 
   return (
     <div>
@@ -44,7 +99,14 @@ export default function LeadBoard({
         ))}
       </div>
 
-      <div className="md:flex md:items-start md:gap-4 md:overflow-x-auto md:pb-2">
+      <div
+        ref={scrollerRef}
+        onMouseDown={startPan}
+        onDragOver={edgeScroll}
+        className={`md:flex md:items-start md:gap-4 md:overflow-x-auto md:pb-3 ${
+          canScroll ? (panning ? "md:cursor-grabbing md:select-none" : "md:cursor-grab") : ""
+        }`}
+      >
         {LEAD_STATUSES.map((status) => {
           const items = byStatus(status);
           const isCollapsed = Boolean(collapsed[status]);
@@ -69,8 +131,10 @@ export default function LeadBoard({
                 setDragId(null);
                 if (id) onStatusChange(id, status);
               }}
-              className={`rounded-xl border bg-ink-50/60 transition-colors md:shrink-0 ${
-                isCollapsed ? "md:w-14" : "md:w-[272px]"
+              className={`rounded-xl border bg-ink-50/60 transition-colors ${
+                // Open columns share the screen width equally (never narrower than the minimum, then the
+                // board scrolls); folded ones stay a thin strip.
+                isCollapsed ? "md:w-14 md:shrink-0" : "md:min-w-[240px] md:flex-1"
               } ${activeTab === status ? "block" : "hidden"} md:block ${
                 isOver ? "border-ink-900 bg-ink-50" : "border-ink-100"
               }`}
@@ -122,6 +186,7 @@ export default function LeadBoard({
                         key={lead.id}
                         lead={lead}
                         onEdit={onEdit}
+                        onRename={onRename}
                         onStatusChange={onStatusChange}
                         onDragStart={setDragId}
                         onDragEnd={() => {
@@ -137,6 +202,12 @@ export default function LeadBoard({
           );
         })}
       </div>
+
+      {canScroll && (
+        <p className="mt-1 hidden text-xs text-ink-500 md:block">
+          Arraste o fundo do quadro para os lados para ver as outras colunas.
+        </p>
+      )}
     </div>
   );
 }

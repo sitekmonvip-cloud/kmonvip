@@ -66,9 +66,30 @@ function CrmLeadsContent() {
     return `/api/crm/leads/export${qs ? `?${qs}` : ""}`;
   }, [search, status, origin, from, to]);
 
+  // The database returns BIGSERIAL ids as strings, while the board hands us numbers.
+  const isLead = (r: LeadRow, id: number) => String(r.id) === String(id);
+
+  async function handleRename(id: number, newName: string) {
+    const previous = rows.find((r) => isLead(r, id))?.name;
+    if (previous === undefined || previous === newName) return;
+
+    setActionError(null);
+    setRows((prev) => prev.map((r) => (isLead(r, id) ? { ...r, name: newName } : r)));
+    try {
+      const res = await fetch(`/api/crm/leads/${id}`, {
+        method: "PATCH",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ name: newName }),
+      });
+      if (!res.ok) throw new Error("request failed");
+    } catch {
+      setRows((prev) => prev.map((r) => (isLead(r, id) ? { ...r, name: previous } : r)));
+      setActionError("Não foi possível renomear o lead. Tente novamente.");
+    }
+  }
+
   async function handleStatusChange(id: number, newStatus: LeadStatus) {
-    // The database returns BIGSERIAL ids as strings, while a dropped card hands us a number.
-    const sameLead = (r: LeadRow) => String(r.id) === String(id);
+    const sameLead = (r: LeadRow) => isLead(r, id);
     const previous = rows.find(sameLead)?.status;
     if (!previous || previous === newStatus) return;
 
@@ -162,7 +183,7 @@ function CrmLeadsContent() {
         loading && rows.length === 0 ? (
           <p className="py-8 text-center text-sm text-ink-500">Carregando...</p>
         ) : (
-          <LeadBoard leads={rows} onStatusChange={handleStatusChange} onEdit={setModalLead} />
+          <LeadBoard leads={rows} onStatusChange={handleStatusChange} onEdit={setModalLead} onRename={handleRename} />
         )
       ) : (
       <div className="overflow-x-auto rounded-xl border border-ink-100 bg-white">
