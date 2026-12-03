@@ -115,9 +115,14 @@ export default function LeadCard({
             >
               <Pencil size={12} />
             </button>
-            {isMeta && (
+            {/* Every lead that doesn't come from Meta Lead Ads is a Google lead. */}
+            {isMeta ? (
               <span className="ml-1 inline-block rounded-full bg-blue-50 px-2 py-0.5 align-middle text-[11px] font-medium text-blue-700">
                 Meta
+              </span>
+            ) : (
+              <span className="ml-1 inline-block rounded-full bg-amber-50 px-2 py-0.5 align-middle text-[11px] font-medium text-amber-700">
+                Google
               </span>
             )}
           </h3>

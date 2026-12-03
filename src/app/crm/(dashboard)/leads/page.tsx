@@ -166,7 +166,8 @@ function CrmLeadsContent() {
           aria-label="Origem do lead"
         >
           <option value="">Todas as origens</option>
-          <option value="site">Site</option>
+          {/* Stored/API value stays "site" (= every lead that isn't from Meta); only the label says Google. */}
+          <option value="site">Google</option>
           <option value="meta">Meta (anúncios)</option>
         </select>
         <input type="date" className={`${inputCls()} max-w-[160px]`} value={from} onChange={(e) => setFrom(e.target.value)} />
