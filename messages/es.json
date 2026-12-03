@@ -1,7 +1,7 @@
 {
   "common": {
     "requestQuote": "Solicitar presupuesto",
-    "learnMore": "Más informaciones",
+    "learnMore": "Saber más",
     "viewFleet": "Ver flota",
     "knowMore": "Conocer",
     "back": "Volver",
@@ -10,23 +10,23 @@
     "open": "Abrir",
     "send": "Enviar",
     "contact": "Contacto",
-    "passengers": "Pasajeros",
+    "passengers": "pasajeros",
     "vehicle": "Vehículo",
     "model": "Modelo",
-    "talkOnWhatsApp": "Hablar en WhatsApp",
-    "sendByEmail": "enviar por correo electrónico.",
-    "support24h": "Asistencia 24/7",
+    "talkOnWhatsApp": "Hablar por WhatsApp",
+    "sendByEmail": "Enviar por correo electrónico",
+    "support24h": "Atención 24 h",
     "nationalOperation": "Operación nacional",
     "language": "Idioma",
-    "scrollForMore": "Desplázate para ver más"
+    "scrollForMore": "Desplácese para ver más"
   },
   "nav": {
     "home": "Inicio",
     "services": "Soluciones",
     "fleet": "Flota",
-    "coverage": "Actuación",
+    "coverage": "Cobertura",
     "events": "Eventos",
-    "about": "Sobre ",
+    "about": "Nosotros",
     "blog": "Blog",
     "contact": "Contacto"
   },
@@ -54,32 +54,32 @@
     "subtitle": "Flota premium, conductores capacitados y operación las 24 horas. De la agenda individual a la gran operación diplomática.",
     "items": {
       "transporte-executivo": {
-        "title": "Transporte ejecutivo",
+        "title": "Transporte Ejecutivo",
         "label": "Corporativo",
         "desc": "Viaje con comodidad, puntualidad y discreción para ejecutivos y líderes."
       },
       "transporte-blindado": {
-        "title": "Transporte blindado",
+        "title": "Transporte Blindado",
         "label": "seguridad",
         "desc": "Vehículos blindados para agendas que requieren alta protección y confidencialidad."
       },
       "transporte-diplomatico": {
-        "title": "Transporte diplomático",
+        "title": "Transporte Diplomático",
         "label": "PROTOCOLO",
         "desc": "Embajadas oficiales, delegaciones y misiones con protocolo y precisión."
       },
       "eventos-e-congressos": {
-        "title": "Eventos y congresos",
+        "title": "Eventos y Congresos",
         "label": "eventos",
         "desc": "Flota dedicada a grandes eventos, congresos y operaciones especiales."
       },
       "transfers-executivos": {
-        "title": "Traslados",
+        "title": "Traslados Ejecutivos",
         "label": "Aeropuerto",
         "desc": "Traslados al aeropuerto, hotel y reuniones con servicio profesional."
       },
       "vans-e-onibus": {
-        "title": "Furgonetas y autobuses",
+        "title": "Vans y Autobuses",
         "label": "Grupos",
         "desc": "Movilidad para grupos, delegaciones y equipos corporativos."
       }
@@ -138,7 +138,7 @@
     "headquarters": "Sed",
     "items": {
       "brasilia": {
-        "name": "Brasília",
+        "name": "Brasilia",
         "desc": "Base institucional. Embajadas, autoridades, organismos públicos y eventos corporativos."
       },
       "sao-paulo": {
@@ -146,7 +146,7 @@
         "desc": "Ejecutivos, eventos corporativos, empresas internacionales y mercados financieros."
       },
       "rio-de-janeiro": {
-        "name": "Rio de Janeiro",
+        "name": "Río de Janeiro",
         "desc": "Turismo premium, eventos, autoridades, artistas y operaciones corporativas."
       },
       "belo-horizonte": {
@@ -154,7 +154,7 @@
         "desc": "Transporte ejecutivo y corporativo para empresas, eventos y agendas estratégicas."
       },
       "manaus": {
-        "name": "Manaus",
+        "name": "Manaos",
         "desc": "Operaciones ejecutivas, corporativas e institucionales en la región Norte."
       },
       "belem": {
@@ -283,20 +283,20 @@
     "requestNow": "Solicitar presupuesto ahora"
   },
   "footer": {
-    "tagline": "Movilidad ejecutiva, blindada y diplomática para quienes no pueden equivocarse en el desplazamiento.",
+    "tagline": "Movilidad ejecutiva, blindada y diplomática para quienes no pueden permitirse un error en el desplazamiento.",
     "solutionsTitle": "Soluciones",
-    "coverageTitle": "Actuación",
+    "coverageTitle": "Cobertura",
     "institutionalTitle": "Institucional",
     "contactTitle": "Contacto",
-    "whatsapp24h": "WhatsApp 24h",
+    "whatsapp24h": "WhatsApp 24 h",
     "email": "Correo electrónico",
-    "service": "Servicio de Atención",
-    "serviceValue": "24h — Operación Nacional",
-    "copyright": "Todos los derechs reservados.",
-    "privacy": "Política de Privacidad",
-    "terms": "Términos de Uso",
+    "service": "Atención",
+    "serviceValue": "24 h — Operación nacional",
+    "copyright": "Todos los derechos reservados.",
+    "privacy": "Política de privacidad",
+    "terms": "Términos de uso",
     "historyLink": "Historia",
-    "partnersLink": "Eventos y Alianzas"
+    "partnersLink": "Eventos y alianzas"
   },
   "quoteModal": {
     "step": "Paso {current} de {total}",
@@ -498,6 +498,262 @@
     "meta": {
       "title": "Transporte Ejecutivo, Blindado y Diplomático en Brasil",
       "description": "Transporte ejecutivo, blindado y diplomático para CEOs, autoridades, embajadas, delegaciones y grandes eventos en Brasil. Seguridad, discreción y estándar internacional."
+    }
+  },
+  "pageShared": {
+    "breadcrumbAria": "Ruta de navegación",
+    "home": "Inicio",
+    "ctaTitle": "¿Listo para su próxima operación?",
+    "ctaSubtitle": "Solicite un presupuesto y hable con el equipo de KMON VIP.",
+    "hq": "Sede"
+  },
+  "sobre": {
+    "meta": {
+      "title": "Sobre nosotros — 35 años en transporte ejecutivo",
+      "description": "Desde hace 35 años, KMON VIP atiende a CEOs, autoridades, embajadas y grandes eventos en Brasil con transporte ejecutivo, blindado y diplomático de estándar internacional.",
+      "keywords": [
+        "sobre KMON VIP",
+        "historia de KMON VIP",
+        "empresa de transporte ejecutivo en Brasil",
+        "35 años de transporte ejecutivo",
+        "KMON VIP Brasilia",
+        "empresa de transporte VIP",
+        "transporte para embajadas con tradición",
+        "misión y valores de KMON VIP"
+      ]
+    },
+    "crumb": "Nosotros",
+    "eyebrow": "Sobre KMON VIP",
+    "title": "35 años transportando a quienes mueven el mundo",
+    "subtitle": "Desde hace más de tres décadas, KMON VIP atiende a CEOs, autoridades, embajadas, delegaciones y grandes eventos en Brasil, con discreción, precisión y estándar internacional.",
+    "imageAlt": "KMON VIP — operaciones ejecutivas",
+    "p1": "Con sede en Brasilia, capital política y diplomática de Brasil, KMON VIP fue fundada en 1990 con la misión de ofrecer transporte ejecutivo de estándar internacional al mercado más exigente del país. En tres décadas y media hemos atendido visitas de Estado, cumbres multilaterales, operaciones deportivas globales y el día a día corporativo de grandes compañías.",
+    "p2": "Nuestra flota —ejecutiva, blindada y dedicada a comitivas— opera las 24 horas en seis capitales brasileñas. Los conductores están formados en protocolo ejecutivo, conducción defensiva y atención bilingüe. Cada operación se planifica con discreción absoluta, confidencialidad contractual y soporte ininterrumpido.",
+    "p3": "Más que una empresa de transporte, somos socios logísticos para quienes no admiten la improvisación. Cuando la agenda exige precisión de reloj suizo y el nivel de exposición no permite errores, KMON VIP es la elección consolidada del mercado.",
+    "historyLink": "Ver la línea de tiempo de operaciones",
+    "pillarsHeading": "Los pilares de KMON VIP",
+    "pillars": [
+      {
+        "title": "Seguridad",
+        "desc": "Flota blindada, conductores formados, planificación de rutas y escolta bajo demanda."
+      },
+      {
+        "title": "Discreción",
+        "desc": "Confidencialidad absoluta en cada operación. Protocolo ejecutivo y diplomático."
+      },
+      {
+        "title": "Precisión",
+        "desc": "Operación 24 horas, soporte ininterrumpido y logística a medida para agendas críticas."
+      },
+      {
+        "title": "Cobertura nacional",
+        "desc": "Brasilia, São Paulo, Río de Janeiro, Belo Horizonte, Manaos, Belém."
+      },
+      {
+        "title": "Trayectoria comprobada",
+        "desc": "Copa del Mundo, Juegos Olímpicos, G20, COP, visitas de Estado."
+      },
+      {
+        "title": "Atención internacional",
+        "desc": "Conductores bilingües, recepción diplomática, estándar global."
+      }
+    ]
+  },
+  "historia": {
+    "meta": {
+      "title": "Línea de tiempo — Grandes operaciones y eventos de KMON VIP",
+      "description": "De Obama en 2011 a la COP 30 en 2025: línea de tiempo de las principales operaciones y eventos atendidos por KMON VIP en 35 años de historia.",
+      "keywords": [
+        "historia de KMON VIP",
+        "línea de tiempo KMON VIP",
+        "operaciones KMON VIP",
+        "transporte G20 Brasil 2024",
+        "transporte COP 30 Belém",
+        "transporte Copa del Mundo 2014",
+        "transporte Juegos Olímpicos Río 2016",
+        "transporte visita Obama Brasil",
+        "transporte visita Biden Brasil",
+        "ciudadanía honoraria Lewis Hamilton"
+      ]
+    },
+    "crumb": "Historia",
+    "eyebrow": "Historia",
+    "title": "35 años de operaciones que movieron a Brasil",
+    "subtitle": "De la visita del presidente Obama en 2011 a la COP 30 en 2025. Línea de tiempo de las principales operaciones atendidas por KMON VIP."
+  },
+  "clientes": {
+    "meta": {
+      "title": "Clientes — Empresas y organizaciones que confían en KMON VIP",
+      "description": "FIFA, G20, COP 30, la ONU, Google, Microsoft, Shell, XP, ESPN y muchas otras organizaciones han confiado sus operaciones ejecutivas a KMON VIP.",
+      "keywords": [
+        "clientes de KMON VIP",
+        "empresas atendidas por KMON VIP",
+        "transporte para la FIFA",
+        "transporte para el G20",
+        "transporte para la ONU",
+        "transporte para la COP 30",
+        "transporte para Google Brasil",
+        "transporte para Microsoft Brasil",
+        "transporte para Shell",
+        "transporte para XP Investimentos"
+      ]
+    },
+    "crumb": "Clientes",
+    "eyebrow": "Clientes",
+    "title": "Quiénes confían en KMON VIP",
+    "subtitle": "Las organizaciones que operan al más alto nivel eligen a KMON VIP para sus operaciones ejecutivas, diplomáticas y de grandes eventos."
+  },
+  "contato": {
+    "meta": {
+      "title": "Contacto — KMON VIP Transporte Ejecutivo",
+      "description": "Hable con KMON VIP. Atención 24 horas para presupuestos, contratos corporativos y operaciones ejecutivas. Sede en Brasilia, actuación nacional.",
+      "keywords": [
+        "contacto KMON VIP",
+        "teléfono KMON VIP",
+        "WhatsApp KMON VIP",
+        "correo KMON VIP",
+        "presupuesto transporte ejecutivo",
+        "atención 24 horas transporte VIP",
+        "KMON VIP Brasilia contacto"
+      ]
+    },
+    "crumb": "Contacto",
+    "eyebrow": "Contacto",
+    "title": "Hable con el equipo de KMON VIP",
+    "subtitle": "Atención 24 horas para presupuestos, contratos corporativos y operaciones ejecutivas.",
+    "whatsapp": "WhatsApp 24 h",
+    "email": "Correo electrónico",
+    "hq": "Sede",
+    "hqValue": "Brasilia — DF",
+    "service": "Atención",
+    "serviceValue": "24 h · Nacional",
+    "ctaTitle": "¿Prefiere completar una solicitud de presupuesto?",
+    "ctaSubtitle": "Use el formulario guiado en 3 pasos para recibir una propuesta personalizada."
+  },
+  "cotacao": {
+    "meta": {
+      "title": "Solicitar presupuesto — Transporte Ejecutivo KMON VIP",
+      "description": "Solicite presupuesto para transporte ejecutivo, blindado, diplomático, eventos, traslados o vans. Formulario guiado en 3 pasos. Respuesta en hasta 1 hora hábil.",
+      "keywords": [
+        "presupuesto transporte ejecutivo",
+        "solicitar transporte ejecutivo",
+        "cotización transporte ejecutivo",
+        "presupuesto transporte blindado",
+        "presupuesto traslado aeropuerto",
+        "presupuesto van ejecutiva",
+        "presupuesto KMON VIP",
+        "formulario de presupuesto ejecutivo"
+      ]
+    },
+    "crumb": "Presupuesto",
+    "eyebrow": "Presupuesto",
+    "title": "Solicite su presupuesto en 3 pasos",
+    "subtitle": "Cuéntenos qué necesita, elija vehículo y fechas, y nuestro equipo se pondrá en contacto en hasta 1 hora hábil.",
+    "openForm": "Abrir formulario"
+  },
+  "servicos": {
+    "meta": {
+      "title": "Soluciones de transporte ejecutivo y blindado",
+      "description": "Soluciones de movilidad ejecutiva: transporte ejecutivo, blindado, diplomático, eventos, traslados y vans. Atención en todo Brasil por KMON VIP.",
+      "keywords": [
+        "soluciones de transporte ejecutivo",
+        "transporte ejecutivo blindado",
+        "transporte diplomático Brasil",
+        "transporte para eventos corporativos",
+        "traslado ejecutivo aeropuerto",
+        "vans ejecutivas con conductor",
+        "autobús ejecutivo premium",
+        "flota ejecutiva para empresas"
+      ]
+    },
+    "crumb": "Soluciones",
+    "eyebrow": "Soluciones",
+    "title": "Movilidad ejecutiva para operaciones de alto nivel",
+    "subtitle": "Flota premium, conductores formados y operación 24 horas. De la agenda individual a la gran operación diplomática.",
+    "explore": "Conocer",
+    "items": {
+      "transporte-executivo": "Transporte Ejecutivo",
+      "transporte-blindado": "Transporte Blindado",
+      "transporte-diplomatico": "Transporte Diplomático",
+      "eventos-e-congressos": "Eventos y Congresos",
+      "transfers-executivos": "Traslados Ejecutivos",
+      "vans-e-onibus": "Vans y Autobuses"
+    }
+  },
+  "frota": {
+    "meta": {
+      "title": "Flota: sedanes, SUV, vehículos blindados, vans y autobuses",
+      "description": "La flota de KMON VIP: sedanes ejecutivos, SUV premium, vehículos blindados, vans Mercedes-Benz Sprinter y autobuses premium. Operación 24 h en todo Brasil.",
+      "keywords": [
+        "flota ejecutiva KMON VIP",
+        "sedán ejecutivo con conductor",
+        "SUV premium con conductor",
+        "vehículo blindado ejecutivo",
+        "van Mercedes Sprinter",
+        "autobús premium",
+        "flota para comitivas",
+        "alquiler de flota ejecutiva"
+      ]
+    },
+    "crumb": "Flota",
+    "eyebrow": "Flota",
+    "title": "Flota ejecutiva para cada nivel de operación",
+    "subtitle": "Sedanes ejecutivos, SUV premium, vehículos blindados, vans Mercedes-Benz Sprinter y autobuses premium, bajo una única coordinación.",
+    "viewCategory": "Ver categoría",
+    "items": {
+      "sedan-executivo": {
+        "name": "Sedán Ejecutivo",
+        "model": "Toyota Corolla o similar"
+      },
+      "sedan-blindado": {
+        "name": "Sedán Blindado",
+        "model": "Mercedes-Benz Clase E Blindado o similar"
+      },
+      "suv-blindado": {
+        "name": "SUV Blindado",
+        "model": "Jeep Commander Blindado o similar"
+      },
+      "minivan-executiva": {
+        "name": "Minivan Ejecutiva",
+        "model": "Mercedes-Benz Vito o similar"
+      },
+      "van-executiva": {
+        "name": "Van Ejecutiva",
+        "model": "Mercedes-Benz Sprinter o similar"
+      },
+      "onibus-premium": {
+        "name": "Autobús Premium",
+        "model": "Marcopolo Paradiso o similar"
+      }
+    }
+  },
+  "atuacao": {
+    "meta": {
+      "title": "Transporte ejecutivo en las principales capitales",
+      "description": "Actuación de KMON VIP en Brasilia (sede), São Paulo, Río de Janeiro, Belo Horizonte, Manaos y Belém. Flota ejecutiva y blindada en las principales capitales de Brasil.",
+      "keywords": [
+        "cobertura nacional KMON VIP",
+        "transporte ejecutivo en las capitales",
+        "transporte ejecutivo Brasilia",
+        "transporte ejecutivo São Paulo",
+        "transporte ejecutivo Río de Janeiro",
+        "transporte ejecutivo Belo Horizonte",
+        "transporte ejecutivo Manaos",
+        "transporte ejecutivo Belém"
+      ]
+    },
+    "crumb": "Cobertura",
+    "eyebrow": "Cobertura nacional",
+    "title": "Operación ejecutiva en las principales capitales de Brasil",
+    "subtitle": "Brasilia es nuestra sede. Atendemos a diario a embajadas, autoridades, ejecutivos y operaciones corporativas en 6 capitales brasileñas.",
+    "viewCity": "Ver servicio",
+    "cities": {
+      "brasilia": "Brasilia",
+      "sao-paulo": "São Paulo",
+      "rio-de-janeiro": "Río de Janeiro",
+      "belo-horizonte": "Belo Horizonte",
+      "manaus": "Manaos",
+      "belem": "Belém"
     }
   }
 }

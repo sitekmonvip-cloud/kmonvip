@@ -1,34 +1,34 @@
 {
   "common": {
-    "requestQuote": "请求报价",
-    "learnMore": "深入瞭解",
+    "requestQuote": "申请报价",
+    "learnMore": "了解更多",
     "viewFleet": "查看车队",
-    "knowMore": "知道",
-    "back": "后退",
+    "knowMore": "了解详情",
+    "back": "返回",
     "next": "下一步",
     "close": "关闭",
     "open": "打开",
-    "send": "送",
-    "contact": "联系人",
+    "send": "发送",
+    "contact": "联系我们",
     "passengers": "乘客",
     "vehicle": "车辆",
-    "model": "型号",
-    "talkOnWhatsApp": "在WhatsApp发言",
-    "sendByEmail": "电子邮箱",
-    "support24h": "全天候客服支持",
-    "nationalOperation": "国家运营",
+    "model": "车型",
+    "talkOnWhatsApp": "通过 WhatsApp 咨询",
+    "sendByEmail": "通过电子邮件发送",
+    "support24h": "24 小时服务支持",
+    "nationalOperation": "全国运营",
     "language": "语言",
     "scrollForMore": "向下滚动查看更多"
   },
   "nav": {
-    "home": "启动",
-    "services": "解決方案",
+    "home": "首页",
+    "services": "解决方案",
     "fleet": "车队",
-    "coverage": "性能",
+    "coverage": "服务区域",
     "events": "活动",
-    "about": "上",
+    "about": "关于我们",
     "blog": "博客",
-    "contact": "联系人"
+    "contact": "联系我们"
   },
   "hero": {
     "eyebrow": "巴西排名第一的国家",
@@ -54,32 +54,32 @@
     "subtitle": "豪华车队、训练有素的司机和24小时运营。从个人议程到重大外交行动。",
     "items": {
       "transporte-executivo": {
-        "title": "高管交通",
+        "title": "行政用车",
         "label": "企业",
         "desc": "为高管和领导者提供舒适、准时和谨慎的旅行体验。"
       },
       "transporte-blindado": {
-        "title": "装甲运输",
+        "title": "防弹用车",
         "label": "保安",
         "desc": "用于需要高度保护和保密的议程的装甲车辆。"
       },
       "transporte-diplomatico": {
-        "title": "外交运输",
+        "title": "外交用车",
         "label": "协议",
         "desc": "官方大使馆、代表团和使团具有规程和精确度。"
       },
       "eventos-e-congressos": {
-        "title": "活动和大会",
+        "title": "活动与会议",
         "label": "活动",
         "desc": "专用于重大活动、大会和特别行动的车队。"
       },
       "transfers-executivos": {
-        "title": "转移",
+        "title": "行政接送",
         "label": "机场",
         "desc": "机场接送、酒店和会议，提供专业服务。"
       },
       "vans-e-onibus": {
-        "title": "面包车和公共汽车",
+        "title": "商务车与巴士",
         "label": "组",
         "desc": "团队、代表团和公司团队的流动性。"
       }
@@ -138,27 +138,27 @@
     "headquarters": "总部",
     "items": {
       "brasilia": {
-        "name": "Brasília",
+        "name": "巴西利亚",
         "desc": "制度基础。大使馆、当局、公共机构和公司活动。"
       },
       "sao-paulo": {
-        "name": "São Paulo",
+        "name": "圣保罗",
         "desc": "高管、企业活动、国际公司和金融市场。"
       },
       "rio-de-janeiro": {
-        "name": "Rio de Janeiro",
+        "name": "里约热内卢",
         "desc": "高端旅游、活动、当局、艺术家和企业运营。"
       },
       "belo-horizonte": {
-        "name": "Belo Horizonte",
+        "name": "贝洛奥里藏特",
         "desc": "为公司、活动和战略议程提供行政和企业交通服务。"
       },
       "manaus": {
-        "name": "Manaus",
+        "name": "马瑙斯",
         "desc": "北部地区的行政、企业和机构运营。"
       },
       "belem": {
-        "name": "Belém",
+        "name": "贝伦",
         "desc": "国际活动和重大运营的战略城市。"
       }
     }
@@ -284,10 +284,10 @@
   },
   "footer": {
     "tagline": "为出行不容有失的人士，提供行政级、防弹与外交出行服务。",
-    "solutionsTitle": "解決方案",
-    "coverageTitle": "性能",
-    "institutionalTitle": "机构",
-    "contactTitle": "联系人",
+    "solutionsTitle": "解决方案",
+    "coverageTitle": "服务区域",
+    "institutionalTitle": "关于公司",
+    "contactTitle": "联系我们",
     "whatsapp24h": "WhatsApp 24小时",
     "email": "电子邮箱",
     "service": "服务",
@@ -498,6 +498,262 @@
     "meta": {
       "title": "巴西高管、装甲及外交用车服务",
       "description": "在巴西为CEO、政要、使馆、代表团及大型活动提供高管、装甲及外交用车服务，兼具安全性、私密性与国际标准。"
+    }
+  },
+  "pageShared": {
+    "breadcrumbAria": "面包屑导航",
+    "home": "首页",
+    "ctaTitle": "准备好开展您的下一次行程了吗？",
+    "ctaSubtitle": "请申请报价，与 KMON VIP 团队联系。",
+    "hq": "总部"
+  },
+  "sobre": {
+    "meta": {
+      "title": "关于我们 — 35年行政用车服务经验",
+      "description": "35年来，KMON VIP 为巴西各地的企业高管、政要、使馆及大型活动提供国际标准的行政、防弹和外交用车服务。",
+      "keywords": [
+        "关于 KMON VIP",
+        "KMON VIP 历史",
+        "巴西行政用车公司",
+        "35年行政用车经验",
+        "KMON VIP 巴西利亚",
+        "VIP 用车公司",
+        "使馆用车服务经验",
+        "KMON VIP 使命与价值观"
+      ]
+    },
+    "crumb": "关于我们",
+    "eyebrow": "关于 KMON VIP",
+    "title": "35年来，护送推动世界前行的人",
+    "subtitle": "三十多年来，KMON VIP 为巴西的企业高管、政要、使馆、代表团和大型活动提供服务，始终秉持谨慎、精准和国际标准。",
+    "imageAlt": "KMON VIP — 行政用车运营",
+    "p1": "KMON VIP 总部位于巴西的政治与外交首都巴西利亚，创立于1990年，宗旨是为巴西要求最严苛的市场提供国际标准的行政用车服务。三十五年来，我们服务过国事访问、多边峰会、全球体育赛事，以及大型企业的日常出行。",
+    "p2": "我们的车队包括行政车辆、防弹车辆和代表团专用车辆，在巴西六座首府城市全天24小时运营。驾驶员均接受过行政礼宾、防御性驾驶和双语服务培训。每一次行程都以绝对谨慎、合同保密和不间断的支持为前提精心规划。",
+    "p3": "我们不只是一家运输公司，更是不容许临场应变的客户的物流伙伴。当日程需要瑞士钟表般的精准，而高曝光度又不容出错时，KMON VIP 是市场公认的首选。",
+    "historyLink": "查看运营大事记",
+    "pillarsHeading": "KMON VIP 的核心支柱",
+    "pillars": [
+      {
+        "title": "安全",
+        "desc": "防弹车队、训练有素的驾驶员、路线规划，并可按需提供护卫。"
+      },
+      {
+        "title": "谨慎",
+        "desc": "每次行程绝对保密。遵循行政与外交礼宾。"
+      },
+      {
+        "title": "精准",
+        "desc": "全天24小时运营、不间断支持，为关键行程量身定制物流。"
+      },
+      {
+        "title": "全国覆盖",
+        "desc": "巴西利亚、圣保罗、里约热内卢、贝洛奥里藏特、马瑙斯、贝伦。"
+      },
+      {
+        "title": "业绩有目共睹",
+        "desc": "世界杯、奥运会、G20、COP、国事访问。"
+      },
+      {
+        "title": "国际化服务",
+        "desc": "双语驾驶员、外交礼宾接待、全球标准。"
+      }
+    ]
+  },
+  "historia": {
+    "meta": {
+      "title": "大事记 — KMON VIP 的重大运营与活动",
+      "description": "从2011年奥巴马访问到2025年COP30，回顾 KMON VIP 35年来服务的主要运营任务与重大活动。",
+      "keywords": [
+        "KMON VIP 历史",
+        "KMON VIP 大事记",
+        "KMON VIP 运营案例",
+        "2024年巴西G20用车",
+        "COP30贝伦用车",
+        "2014年世界杯用车",
+        "2016年里约奥运会用车",
+        "奥巴马访问巴西用车",
+        "拜登访问巴西用车",
+        "刘易斯·汉密尔顿荣誉公民"
+      ]
+    },
+    "crumb": "发展历程",
+    "eyebrow": "发展历程",
+    "title": "推动巴西前行的35年运营历程",
+    "subtitle": "从2011年奥巴马总统访问，到2025年COP30。KMON VIP 服务的主要运营任务大事记。"
+  },
+  "clientes": {
+    "meta": {
+      "title": "客户 — 信赖 KMON VIP 的企业与机构",
+      "description": "FIFA、G20、COP30、联合国、谷歌、微软、壳牌、XP、ESPN 等众多机构，都将其行政用车业务托付给 KMON VIP。",
+      "keywords": [
+        "KMON VIP 客户",
+        "KMON VIP 服务企业",
+        "FIFA 用车",
+        "G20 用车",
+        "联合国用车",
+        "COP30 用车",
+        "谷歌巴西用车",
+        "微软巴西用车",
+        "壳牌用车",
+        "XP Investimentos 用车"
+      ]
+    },
+    "crumb": "客户",
+    "eyebrow": "客户",
+    "title": "谁在信赖 KMON VIP",
+    "subtitle": "在最高水平运作的机构，选择 KMON VIP 来保障其行政、外交和大型活动用车。"
+  },
+  "contato": {
+    "meta": {
+      "title": "联系我们 — KMON VIP 行政用车",
+      "description": "欢迎联系 KMON VIP。全天24小时受理报价、企业合同和行政用车业务。总部位于巴西利亚，服务覆盖全国。",
+      "keywords": [
+        "联系 KMON VIP",
+        "KMON VIP 电话",
+        "KMON VIP WhatsApp",
+        "KMON VIP 邮箱",
+        "行政用车报价",
+        "24小时 VIP 用车服务",
+        "KMON VIP 巴西利亚 联系方式"
+      ]
+    },
+    "crumb": "联系我们",
+    "eyebrow": "联系我们",
+    "title": "联系 KMON VIP 团队",
+    "subtitle": "全天24小时受理报价、企业合同和行政用车业务。",
+    "whatsapp": "WhatsApp 24小时",
+    "email": "电子邮箱",
+    "hq": "总部",
+    "hqValue": "巴西利亚 — DF",
+    "service": "服务时间",
+    "serviceValue": "24小时 · 全国",
+    "ctaTitle": "更希望填写报价申请？",
+    "ctaSubtitle": "通过3步引导表单，获取为您定制的方案。"
+  },
+  "cotacao": {
+    "meta": {
+      "title": "申请报价 — KMON VIP 行政用车",
+      "description": "申请行政、防弹、外交用车、活动用车、接送机或商务车报价。3步引导式表单，1个工作小时内回复。",
+      "keywords": [
+        "行政用车报价",
+        "申请行政用车",
+        "行政用车预算",
+        "防弹用车报价",
+        "接送机报价",
+        "商务车报价",
+        "KMON VIP 报价",
+        "行政用车报价表单"
+      ]
+    },
+    "crumb": "报价",
+    "eyebrow": "报价",
+    "title": "3步申请报价",
+    "subtitle": "告诉我们您的需求，选择车型和日期，我们的团队将在1个工作小时内与您联系。",
+    "openForm": "打开表单"
+  },
+  "servicos": {
+    "meta": {
+      "title": "行政与防弹用车解决方案",
+      "description": "行政出行解决方案：行政、防弹和外交用车，活动用车、接送机及商务车。KMON VIP 服务覆盖巴西全境。",
+      "keywords": [
+        "行政用车解决方案",
+        "防弹行政用车",
+        "巴西外交用车",
+        "企业活动用车",
+        "行政接送机",
+        "带司机商务车",
+        "高端行政巴士",
+        "企业行政车队"
+      ]
+    },
+    "crumb": "解决方案",
+    "eyebrow": "解决方案",
+    "title": "为高标准运营打造的行政出行",
+    "subtitle": "高端车队、训练有素的驾驶员、全天24小时运营。从个人行程到大型外交任务。",
+    "explore": "了解详情",
+    "items": {
+      "transporte-executivo": "行政用车",
+      "transporte-blindado": "防弹用车",
+      "transporte-diplomatico": "外交用车",
+      "eventos-e-congressos": "活动与会议",
+      "transfers-executivos": "行政接送",
+      "vans-e-onibus": "商务车与巴士"
+    }
+  },
+  "frota": {
+    "meta": {
+      "title": "车队：轿车、SUV、防弹车、商务车与巴士",
+      "description": "KMON VIP 车队：行政轿车、高端 SUV、防弹车辆、梅赛德斯-奔驰 Sprinter 商务车和高端巴士。巴西全境24小时运营。",
+      "keywords": [
+        "KMON VIP 行政车队",
+        "带司机行政轿车",
+        "带司机高端 SUV",
+        "防弹行政车辆",
+        "奔驰 Sprinter 商务车",
+        "高端巴士",
+        "代表团用车",
+        "行政车队租赁"
+      ]
+    },
+    "crumb": "车队",
+    "eyebrow": "车队",
+    "title": "满足不同运营级别的行政车队",
+    "subtitle": "行政轿车、高端 SUV、防弹车辆、梅赛德斯-奔驰 Sprinter 商务车和高端巴士——统一调度。",
+    "viewCategory": "查看车型",
+    "items": {
+      "sedan-executivo": {
+        "name": "行政轿车",
+        "model": "丰田卡罗拉或同级车型"
+      },
+      "sedan-blindado": {
+        "name": "防弹轿车",
+        "model": "梅赛德斯-奔驰 E 级防弹版或同级车型"
+      },
+      "suv-blindado": {
+        "name": "防弹 SUV",
+        "model": "Jeep 指挥官防弹版或同级车型"
+      },
+      "minivan-executiva": {
+        "name": "行政迷你商务车",
+        "model": "梅赛德斯-奔驰 Vito 或同级车型"
+      },
+      "van-executiva": {
+        "name": "行政商务车",
+        "model": "梅赛德斯-奔驰 Sprinter 或同级车型"
+      },
+      "onibus-premium": {
+        "name": "高端巴士",
+        "model": "马可波罗 Paradiso 或同级车型"
+      }
+    }
+  },
+  "atuacao": {
+    "meta": {
+      "title": "巴西主要首府城市的行政用车服务",
+      "description": "KMON VIP 业务覆盖巴西利亚（总部）、圣保罗、里约热内卢、贝洛奥里藏特、马瑙斯和贝伦。在巴西主要首府城市提供行政与防弹车队。",
+      "keywords": [
+        "KMON VIP 全国服务",
+        "首府城市行政用车",
+        "巴西利亚行政用车",
+        "圣保罗行政用车",
+        "里约热内卢行政用车",
+        "贝洛奥里藏特行政用车",
+        "马瑙斯行政用车",
+        "贝伦行政用车"
+      ]
+    },
+    "crumb": "服务区域",
+    "eyebrow": "全国服务",
+    "title": "巴西主要首府城市的行政用车运营",
+    "subtitle": "巴西利亚是我们的总部。我们每天在巴西6座首府城市为使馆、政要、企业高管和企业运营提供服务。",
+    "viewCity": "查看当地服务",
+    "cities": {
+      "brasilia": "巴西利亚",
+      "sao-paulo": "圣保罗",
+      "rio-de-janeiro": "里约热内卢",
+      "belo-horizonte": "贝洛奥里藏特",
+      "manaus": "马瑙斯",
+      "belem": "贝伦"
     }
   }
 }

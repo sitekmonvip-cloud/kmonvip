@@ -1,22 +1,20 @@
-import { localizedMetadata } from "@/lib/seo/metadata";
+import type { Metadata } from "next";
+import { getTranslations } from "next-intl/server";
 import WhatsAppButton from "@/components/WhatsAppButton";
+import { buildMetadata } from "@/lib/seo/metadata";
+import type { Locale } from "@/i18n/routing";
 
-export const generateMetadata = localizedMetadata({
-  title: "Solicitar Cotação — Transporte Executivo KMON VIP",
-  description:
-    "Solicite cotação para transporte executivo, blindado, diplomático, eventos, transfers ou vans. Formulário guiado em 3 passos. Resposta em até 1 hora útil.",
-  path: "/cotacao",
-  keywords: [
-    "cotação transporte executivo",
-    "solicitar transporte executivo",
-    "orçamento transporte executivo",
-    "cotação transporte blindado",
-    "cotação transfer aeroporto",
-    "cotação van executiva",
-    "orçamento KMON VIP",
-    "formulário cotação executivo",
-  ],
-});
+export async function generateMetadata({ params }: { params: Promise<{ locale: Locale }> }): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "cotacao" });
+  return buildMetadata({
+    locale,
+    title: t("meta.title"),
+    description: t("meta.description"),
+    path: "/cotacao",
+    keywords: t.raw("meta.keywords") as string[],
+  });
+}
 
 // WhatsAppButton reads its toggle from the DB, so it must render here (server), not in the client page.
 export default function CotacaoLayout({ children }: { children: React.ReactNode }) {

@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
@@ -6,53 +8,55 @@ import PageCTA from "@/components/page/PageCTA";
 import ContactWhatsAppLink from "@/components/page/ContactWhatsAppLink";
 import JsonLd from "@/components/seo/JsonLd";
 import { contactPageSchema, hqLocalBusinessSchema } from "@/components/seo/schemas";
-import { localizedMetadata } from "@/lib/seo/metadata";
+import { buildMetadata } from "@/lib/seo/metadata";
 import { BRAND_EMAIL, BRAND_WHATSAPP } from "@/lib/seo/constants";
+import type { Locale } from "@/i18n/routing";
 
-export const generateMetadata = localizedMetadata({
-  title: "Contato — KMON VIP Transporte Executivo",
-  description:
-    "Fale com a KMON VIP. Atendimento 24h para cotações, contratos corporativos e operações executivas. Sede em Brasília, atuação nacional.",
-  path: "/contato",
-  keywords: [
-    "contato KMON VIP",
-    "telefone KMON VIP",
-    "WhatsApp KMON VIP",
-    "email KMON VIP",
-    "cotação transporte executivo",
-    "atendimento 24h transporte VIP",
-    "KMON VIP Brasília contato",
-  ],
-});
+type Props = { params: Promise<{ locale: Locale }> };
 
-export default function ContatoPage() {
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "contato" });
+  return buildMetadata({
+    locale,
+    title: t("meta.title"),
+    description: t("meta.description"),
+    path: "/contato",
+    keywords: t.raw("meta.keywords") as string[],
+  });
+}
+
+export default async function ContatoPage({ params }: Props) {
+  const { locale } = await params;
+  setRequestLocale(locale);
+  const t = await getTranslations("contato");
+  const tp = await getTranslations("pageShared");
+
   return (
     <>
       <Header />
       <main className="flex-1">
         <BreadcrumbsNav
           crumbs={[
-            { name: "Início", path: "/" },
-            { name: "Contato", path: "/contato" },
+            { name: tp("home"), path: "/" },
+            { name: t("crumb"), path: "/contato" },
           ]}
         />
 
         <section className="py-12 md:py-20">
           <div className="mx-auto max-w-3xl px-5">
             <span className="text-[11px] font-medium uppercase tracking-[0.14em] text-ink-500 mb-4 block">
-              Contato
+              {t("eyebrow")}
             </span>
             <h1 className="text-3xl sm:text-4xl md:text-5xl font-medium tracking-tight leading-[1.1] mb-6">
-              Fale com a equipe KMON VIP
+              {t("title")}
             </h1>
-            <p className="text-base md:text-lg text-ink-500 leading-relaxed mb-10">
-              Atendimento 24 horas para cotações, contratos corporativos e operações executivas.
-            </p>
+            <p className="text-base md:text-lg text-ink-500 leading-relaxed mb-10">{t("subtitle")}</p>
 
             <dl className="grid sm:grid-cols-2 gap-4">
               <div className="rounded-xl border border-ink-100 bg-white p-6">
                 <dt className="text-[11px] font-medium uppercase tracking-[0.12em] text-ink-500 mb-2">
-                  WhatsApp 24h
+                  {t("whatsapp")}
                 </dt>
                 <dd>
                   <ContactWhatsAppLink
@@ -65,7 +69,7 @@ export default function ContatoPage() {
               </div>
               <div className="rounded-xl border border-ink-100 bg-white p-6">
                 <dt className="text-[11px] font-medium uppercase tracking-[0.12em] text-ink-500 mb-2">
-                  E-mail
+                  {t("email")}
                 </dt>
                 <dd>
                   <a
@@ -78,24 +82,21 @@ export default function ContatoPage() {
               </div>
               <div className="rounded-xl border border-ink-100 bg-white p-6">
                 <dt className="text-[11px] font-medium uppercase tracking-[0.12em] text-ink-500 mb-2">
-                  Sede
+                  {t("hq")}
                 </dt>
-                <dd className="text-lg font-medium text-ink-900">Brasília — DF</dd>
+                <dd className="text-lg font-medium text-ink-900">{t("hqValue")}</dd>
               </div>
               <div className="rounded-xl border border-ink-100 bg-white p-6">
                 <dt className="text-[11px] font-medium uppercase tracking-[0.12em] text-ink-500 mb-2">
-                  Atendimento
+                  {t("service")}
                 </dt>
-                <dd className="text-lg font-medium text-ink-900">24h · Nacional</dd>
+                <dd className="text-lg font-medium text-ink-900">{t("serviceValue")}</dd>
               </div>
             </dl>
           </div>
         </section>
 
-        <PageCTA
-          title="Prefere preencher uma cotação?"
-          subtitle="Use o formulário guiado em 3 passos para receber proposta personalizada."
-        />
+        <PageCTA title={t("ctaTitle")} subtitle={t("ctaSubtitle")} />
 
         <JsonLd data={[contactPageSchema(), hqLocalBusinessSchema()]} />
       </main>

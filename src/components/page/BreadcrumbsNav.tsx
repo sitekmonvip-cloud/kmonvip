@@ -1,3 +1,4 @@
+import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import JsonLd from "@/components/seo/JsonLd";
 import { breadcrumbSchema } from "@/components/seo/schemas";
@@ -9,12 +10,13 @@ type Props = {
 };
 
 export default function BreadcrumbsNav({ crumbs }: Props) {
+  const t = useTranslations("pageShared");
   // Last crumb is current page (no link, no schema item beyond presence)
   return (
     <>
       <JsonLd data={breadcrumbSchema(crumbs)} />
       <nav
-        aria-label="Caminho de navegação"
+        aria-label={t("breadcrumbAria")}
         className="mx-auto max-w-7xl px-5 pt-6"
       >
         <ol className="flex items-center gap-2 flex-wrap text-xs text-ink-500">

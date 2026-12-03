@@ -1,32 +1,32 @@
 {
   "common": {
     "requestQuote": "Request a Quotation",
-    "learnMore": "Read more",
+    "learnMore": "Learn more",
     "viewFleet": "View fleet",
-    "knowMore": "Know",
+    "knowMore": "Explore",
     "back": "Back",
     "next": "Next",
     "close": "Close",
     "open": "Open",
-    "send": "Submit",
+    "send": "Send",
     "contact": "Contact",
     "passengers": "passengers",
     "vehicle": "Vehicle",
     "model": "Model",
-    "talkOnWhatsApp": "Speak at WhatsApp",
+    "talkOnWhatsApp": "Chat on WhatsApp",
     "sendByEmail": "Send by email",
-    "support24h": "24-hour service.",
-    "nationalOperation": "National Operation",
+    "support24h": "24-hour support",
+    "nationalOperation": "National operation",
     "language": "Language",
     "scrollForMore": "Scroll for more"
   },
   "nav": {
-    "home": "Start",
+    "home": "Home",
     "services": "Solutions",
     "fleet": "Fleet",
-    "coverage": "Performance",
+    "coverage": "Coverage",
     "events": "Events",
-    "about": "Abou",
+    "about": "About",
     "blog": "Blog",
     "contact": "Contact"
   },
@@ -59,27 +59,27 @@
         "desc": "Travel with comfort, punctuality and discretion for executives and leaders."
       },
       "transporte-blindado": {
-        "title": "Armored Transport",
+        "title": "Armored Transportation",
         "label": "insurance",
         "desc": "Armored vehicles for agendas that require high protection and confidentiality."
       },
       "transporte-diplomatico": {
-        "title": "Diplomatic Transport",
+        "title": "Diplomatic Transportation",
         "label": "confirmation of filing",
         "desc": "Official embassies, delegations and missions with protocol and precision."
       },
       "eventos-e-congressos": {
-        "title": "Events & Congresses",
+        "title": "Events & Conferences",
         "label": "events",
         "desc": "Dedicated fleet for major events, congresses and special operations."
       },
       "transfers-executivos": {
-        "title": "Traslados",
+        "title": "Executive Transfers",
         "label": "GOV",
         "desc": "Airport transfers, hotel and meetings with professional service."
       },
       "vans-e-onibus": {
-        "title": "VANS AND BUSES ",
+        "title": "Vans & Buses",
         "label": "groups",
         "desc": "Mobility for groups, delegations and corporate teams."
       }
@@ -283,18 +283,18 @@
     "requestNow": "Request Quote Now"
   },
   "footer": {
-    "tagline": "Executive, armored and diplomatic mobility for those who cannot go wrong in the displacement.",
+    "tagline": "Executive, armored and diplomatic mobility for those who can’t afford a mistake on the move.",
     "solutionsTitle": "Solutions",
-    "coverageTitle": "Performance",
-    "institutionalTitle": "Institutional",
+    "coverageTitle": "Coverage",
+    "institutionalTitle": "Company",
     "contactTitle": "Contact",
     "whatsapp24h": "WhatsApp 24h",
     "email": "Email",
     "service": "Service",
-    "serviceValue": "24h — National Operation",
+    "serviceValue": "24h — National operation",
     "copyright": "All rights reserved.",
     "privacy": "Privacy Policy",
-    "terms": "Terms of use",
+    "terms": "Terms of Use",
     "historyLink": "History",
     "partnersLink": "Events & Partners"
   },
@@ -501,6 +501,262 @@
     "meta": {
       "title": "Executive, Armored & Diplomatic Transport in Brazil",
       "description": "Executive, armored and diplomatic transport for CEOs, officials, embassies, delegations and major events across Brazil. Security, discretion and international standards."
+    }
+  },
+  "pageShared": {
+    "breadcrumbAria": "Breadcrumb",
+    "home": "Home",
+    "ctaTitle": "Ready for your next operation?",
+    "ctaSubtitle": "Request a quote and talk to the KMON VIP team.",
+    "hq": "HQ"
+  },
+  "sobre": {
+    "meta": {
+      "title": "About Us — 35 Years in Executive Transportation",
+      "description": "For 35 years KMON VIP has served CEOs, officials, embassies and major events across Brazil with international-standard executive, armored and diplomatic transportation.",
+      "keywords": [
+        "about KMON VIP",
+        "KMON VIP history",
+        "executive transportation company Brazil",
+        "35 years executive transportation",
+        "KMON VIP Brasília",
+        "VIP transportation company",
+        "embassy transportation expertise",
+        "KMON VIP mission and values"
+      ]
+    },
+    "crumb": "About",
+    "eyebrow": "About KMON VIP",
+    "title": "35 years moving the people who move the world",
+    "subtitle": "For more than three decades KMON VIP has served CEOs, officials, embassies, delegations and major events in Brazil — with discretion, precision and international standards.",
+    "imageAlt": "KMON VIP — executive operations",
+    "p1": "Headquartered in Brasília, Brazil’s political and diplomatic capital, KMON VIP was founded in 1990 with the mission of delivering international-standard executive transportation to the country’s most demanding market. Over three and a half decades, we have served State visits, multilateral summits, global sporting operations and the day-to-day needs of major corporations.",
+    "p2": "Our fleet — executive, armored and dedicated to delegations — operates 24 hours a day in six Brazilian capitals. Our drivers are trained in executive protocol, defensive driving and bilingual service. Every operation is planned with absolute discretion, contractual confidentiality and uninterrupted support.",
+    "p3": "More than a transportation company, we are logistics partners for those who cannot afford improvisation. When the schedule demands Swiss-watch precision and the level of exposure leaves no room for error, KMON VIP is the established choice of the market.",
+    "historyLink": "View our operations timeline",
+    "pillarsHeading": "The pillars of KMON VIP",
+    "pillars": [
+      {
+        "title": "Security",
+        "desc": "Armored fleet, trained drivers, route planning and escort on demand."
+      },
+      {
+        "title": "Discretion",
+        "desc": "Absolute confidentiality in every operation. Executive and diplomatic protocol."
+      },
+      {
+        "title": "Precision",
+        "desc": "24-hour operation, uninterrupted support and tailored logistics for critical schedules."
+      },
+      {
+        "title": "Nationwide coverage",
+        "desc": "Brasília, São Paulo, Rio, Belo Horizonte, Manaus, Belém."
+      },
+      {
+        "title": "Proven track record",
+        "desc": "World Cup, Olympics, G20, COP, State visits."
+      },
+      {
+        "title": "International service",
+        "desc": "Bilingual drivers, diplomatic reception, global standard."
+      }
+    ]
+  },
+  "historia": {
+    "meta": {
+      "title": "Timeline — Major KMON VIP Operations and Events",
+      "description": "From Obama in 2011 to COP 30 in 2025 — a timeline of the main operations and events served by KMON VIP over 35 years of history.",
+      "keywords": [
+        "KMON VIP history",
+        "KMON VIP timeline",
+        "KMON VIP operations",
+        "G20 Brazil 2024 transportation",
+        "COP 30 Belém transportation",
+        "2014 World Cup transportation",
+        "Rio 2016 Olympics transportation",
+        "Obama visit Brazil transportation",
+        "Biden visit Brazil transportation",
+        "Lewis Hamilton honorary citizenship"
+      ]
+    },
+    "crumb": "History",
+    "eyebrow": "History",
+    "title": "35 years of operations that moved Brazil",
+    "subtitle": "From President Obama’s visit in 2011 to COP 30 in 2025. A timeline of the main operations served by KMON VIP."
+  },
+  "clientes": {
+    "meta": {
+      "title": "Clients — Companies and Organizations That Trust KMON VIP",
+      "description": "FIFA, G20, COP 30, the UN, Google, Microsoft, Shell, XP, ESPN and many other organizations have trusted KMON VIP with their executive operations.",
+      "keywords": [
+        "KMON VIP clients",
+        "companies served by KMON VIP",
+        "transportation for FIFA",
+        "transportation for G20",
+        "transportation for the UN",
+        "transportation for COP 30",
+        "transportation for Google Brazil",
+        "transportation for Microsoft Brazil",
+        "transportation for Shell",
+        "transportation for XP Investimentos"
+      ]
+    },
+    "crumb": "Clients",
+    "eyebrow": "Clients",
+    "title": "Who trusts KMON VIP",
+    "subtitle": "Organizations operating at the highest level choose KMON VIP for their executive, diplomatic and major-event operations."
+  },
+  "contato": {
+    "meta": {
+      "title": "Contact — KMON VIP Executive Transportation",
+      "description": "Get in touch with KMON VIP. 24-hour service for quotes, corporate contracts and executive operations. Headquartered in Brasília, operating nationwide.",
+      "keywords": [
+        "contact KMON VIP",
+        "KMON VIP phone",
+        "KMON VIP WhatsApp",
+        "KMON VIP email",
+        "executive transportation quote",
+        "24-hour VIP transportation service",
+        "KMON VIP Brasília contact"
+      ]
+    },
+    "crumb": "Contact",
+    "eyebrow": "Contact",
+    "title": "Talk to the KMON VIP team",
+    "subtitle": "24-hour service for quotes, corporate contracts and executive operations.",
+    "whatsapp": "WhatsApp 24h",
+    "email": "Email",
+    "hq": "Headquarters",
+    "hqValue": "Brasília — DF",
+    "service": "Service hours",
+    "serviceValue": "24h · Nationwide",
+    "ctaTitle": "Prefer to fill in a quote request?",
+    "ctaSubtitle": "Use our guided 3-step form to receive a personalized proposal."
+  },
+  "cotacao": {
+    "meta": {
+      "title": "Request a Quote — KMON VIP Executive Transportation",
+      "description": "Request a quote for executive, armored or diplomatic transportation, events, transfers or vans. Guided 3-step form. Reply within 1 business hour.",
+      "keywords": [
+        "executive transportation quote",
+        "request executive transportation",
+        "executive transportation estimate",
+        "armored transportation quote",
+        "airport transfer quote",
+        "executive van quote",
+        "KMON VIP estimate",
+        "executive quote form"
+      ]
+    },
+    "crumb": "Quote",
+    "eyebrow": "Quote",
+    "title": "Request your quote in 3 steps",
+    "subtitle": "Tell us what you need, choose your vehicle and dates, and our team will get back to you within 1 business hour.",
+    "openForm": "Open the form"
+  },
+  "servicos": {
+    "meta": {
+      "title": "Executive and Armored Transportation Solutions",
+      "description": "Executive mobility solutions: executive, armored and diplomatic transportation, events, transfers and vans. Service across Brazil by KMON VIP.",
+      "keywords": [
+        "executive transportation solutions",
+        "armored executive transportation",
+        "diplomatic transportation Brazil",
+        "transportation for corporate events",
+        "executive airport transfer",
+        "executive vans with driver",
+        "premium executive bus",
+        "executive fleet for companies"
+      ]
+    },
+    "crumb": "Solutions",
+    "eyebrow": "Solutions",
+    "title": "Executive mobility for high-standard operations",
+    "subtitle": "Premium fleet, trained drivers and 24-hour operation. From individual schedules to large-scale diplomatic operations.",
+    "explore": "Explore",
+    "items": {
+      "transporte-executivo": "Executive Transportation",
+      "transporte-blindado": "Armored Transportation",
+      "transporte-diplomatico": "Diplomatic Transportation",
+      "eventos-e-congressos": "Events & Conferences",
+      "transfers-executivos": "Executive Transfers",
+      "vans-e-onibus": "Vans & Buses"
+    }
+  },
+  "frota": {
+    "meta": {
+      "title": "Fleet: Sedans, SUVs, Armored Vehicles, Vans and Buses",
+      "description": "The KMON VIP fleet: executive sedans, premium SUVs, armored vehicles, Mercedes-Benz Sprinter vans and premium buses. 24-hour operation across Brazil.",
+      "keywords": [
+        "KMON VIP executive fleet",
+        "executive sedan with driver",
+        "premium SUV with driver",
+        "armored executive vehicle",
+        "Mercedes Sprinter van",
+        "premium bus",
+        "fleet for delegations",
+        "executive fleet rental"
+      ]
+    },
+    "crumb": "Fleet",
+    "eyebrow": "Fleet",
+    "title": "An executive fleet for every level of operation",
+    "subtitle": "Executive sedans, premium SUVs, armored vehicles, Mercedes-Benz Sprinter vans and premium buses — under a single coordination.",
+    "viewCategory": "View category",
+    "items": {
+      "sedan-executivo": {
+        "name": "Executive Sedan",
+        "model": "Toyota Corolla or similar"
+      },
+      "sedan-blindado": {
+        "name": "Armored Sedan",
+        "model": "Mercedes-Benz E-Class Armored or similar"
+      },
+      "suv-blindado": {
+        "name": "Armored SUV",
+        "model": "Jeep Commander Armored or similar"
+      },
+      "minivan-executiva": {
+        "name": "Executive Minivan",
+        "model": "Mercedes-Benz Vito or similar"
+      },
+      "van-executiva": {
+        "name": "Executive Van",
+        "model": "Mercedes-Benz Sprinter or similar"
+      },
+      "onibus-premium": {
+        "name": "Premium Bus",
+        "model": "Marcopolo Paradiso or similar"
+      }
+    }
+  },
+  "atuacao": {
+    "meta": {
+      "title": "Executive Transportation in Brazil’s Main Capitals",
+      "description": "KMON VIP operations in Brasília (headquarters), São Paulo, Rio de Janeiro, Belo Horizonte, Manaus and Belém. Executive and armored fleet in Brazil’s main capitals.",
+      "keywords": [
+        "KMON VIP nationwide coverage",
+        "executive transportation in capital cities",
+        "executive transportation Brasília",
+        "executive transportation São Paulo",
+        "executive transportation Rio de Janeiro",
+        "executive transportation Belo Horizonte",
+        "executive transportation Manaus",
+        "executive transportation Belém"
+      ]
+    },
+    "crumb": "Coverage",
+    "eyebrow": "Nationwide Coverage",
+    "title": "Executive operations in Brazil’s main capitals",
+    "subtitle": "Brasília is our headquarters. Every day we serve embassies, officials, executives and corporate operations in 6 Brazilian capitals.",
+    "viewCity": "View local service",
+    "cities": {
+      "brasilia": "Brasília",
+      "sao-paulo": "São Paulo",
+      "rio-de-janeiro": "Rio de Janeiro",
+      "belo-horizonte": "Belo Horizonte",
+      "manaus": "Manaus",
+      "belem": "Belém"
     }
   }
 }

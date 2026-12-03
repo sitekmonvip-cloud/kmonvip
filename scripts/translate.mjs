@@ -156,7 +156,18 @@ async function translateValue(value, targetLang, cache) {
 
 // ─── Main ────────────────────────────────────────────────────────────
 async function main() {
-  const requested = process.argv.slice(2);
+  // This script re-translates every key of messages/pt.json with a free machine translator and would
+// overwrite the human-reviewed translations in messages/<locale>.json (it produced "Abou" for "About",
+// among other errors). It now refuses to run unless --force is passed on purpose.
+if (!process.argv.includes("--force")) {
+  console.error(
+    "Abortado: este script sobrescreve as traduções revisadas em messages/*.json com tradução automática.\n" +
+      "Se for mesmo o que você quer, rode de novo com --force."
+  );
+  process.exit(1);
+}
+
+const requested = process.argv.slice(2).filter((a) => a !== "--force");
   const targets = requested.length ? requested : ALL_LOCALES;
 
   const ptData = await loadJson(PT_FILE);

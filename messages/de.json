@@ -1,9 +1,9 @@
 {
   "common": {
     "requestQuote": "Angebot anfordern",
-    "learnMore": "Erfahren Sie mehr",
+    "learnMore": "Mehr erfahren",
     "viewFleet": "Flotte anzeigen",
-    "knowMore": "Mehr erfahren",
+    "knowMore": "Entdecken",
     "back": "Zurück",
     "next": "Weiter",
     "close": "Schließen",
@@ -13,10 +13,10 @@
     "passengers": "Passagiere",
     "vehicle": "Fahrzeug",
     "model": "Modell",
-    "talkOnWhatsApp": "Sprechen Sie bei WhatsApp",
-    "sendByEmail": "Per E-Mail versenden",
+    "talkOnWhatsApp": "Per WhatsApp schreiben",
+    "sendByEmail": "Per E-Mail senden",
     "support24h": "Support rund um die Uhr",
-    "nationalOperation": "Nationaler Betrieb",
+    "nationalOperation": "Landesweiter Betrieb",
     "language": "Sprache",
     "scrollForMore": "Scrollen für mehr"
   },
@@ -64,7 +64,7 @@
         "desc": "Gepanzerte Fahrzeuge für Agenden, die hohen Schutz und Vertraulichkeit erfordern."
       },
       "transporte-diplomatico": {
-        "title": "Diplomatischer Transport",
+        "title": "Diplomatentransport",
         "label": "Protokoll",
         "desc": "Offizielle Botschaften, Delegationen und Missionen mit Protokoll und Präzision."
       },
@@ -74,12 +74,12 @@
         "desc": "Spezielle Flotte für Großveranstaltungen, Kongresse und Sondereinsätze."
       },
       "transfers-executivos": {
-        "title": "Transfers",
+        "title": "Executive-Transfers",
         "label": "Flughafen",
         "desc": "Flughafentransfers, Hotels und Tagungen mit professionellem Service."
       },
       "vans-e-onibus": {
-        "title": "Transporter & Busse",
+        "title": "Vans & Busse",
         "label": "Gruppen",
         "desc": "Mobilität für Gruppen, Delegationen und Unternehmensteams."
       }
@@ -286,12 +286,12 @@
     "tagline": "Gepanzerte Executive- und Diplomatenmobilität für alle, die bei jeder Fahrt auf Nummer sicher gehen müssen.",
     "solutionsTitle": "Lösungen",
     "coverageTitle": "Einsatzgebiete",
-    "institutionalTitle": "Institutionelles",
+    "institutionalTitle": "Unternehmen",
     "contactTitle": "Kontakt",
     "whatsapp24h": "WhatsApp 24h",
     "email": "E-Mail",
     "service": "Service",
-    "serviceValue": "24h — Nationaler Betrieb",
+    "serviceValue": "24h — Landesweiter Betrieb",
     "copyright": "Alle Rechte vorbehalten.",
     "privacy": "Datenschutzerklärung",
     "terms": "Nutzungsbedingungen",
@@ -498,6 +498,262 @@
     "meta": {
       "title": "Executive-, Panzer- und Diplomatentransport in Brasilien",
       "description": "Executive-, gepanzerter und diplomatischer Transport für CEOs, Amtsträger, Botschaften, Delegationen und Großveranstaltungen in ganz Brasilien. Sicherheit, Diskretion und internationaler Standard."
+    }
+  },
+  "pageShared": {
+    "breadcrumbAria": "Brotkrumennavigation",
+    "home": "Startseite",
+    "ctaTitle": "Bereit für Ihren nächsten Einsatz?",
+    "ctaSubtitle": "Fordern Sie ein Angebot an und sprechen Sie mit dem KMON-VIP-Team.",
+    "hq": "Hauptsitz"
+  },
+  "sobre": {
+    "meta": {
+      "title": "Über uns — 35 Jahre Executive-Transport",
+      "description": "Seit 35 Jahren betreut KMON VIP CEOs, Amtsträger, Botschaften und Großveranstaltungen in Brasilien mit Executive-, Panzer- und Diplomatentransport nach internationalem Standard.",
+      "keywords": [
+        "über KMON VIP",
+        "Geschichte von KMON VIP",
+        "Executive-Transport Unternehmen Brasilien",
+        "35 Jahre Executive-Transport",
+        "KMON VIP Brasília",
+        "VIP-Transport Unternehmen",
+        "Transport für Botschaften",
+        "Mission und Werte von KMON VIP"
+      ]
+    },
+    "crumb": "Über uns",
+    "eyebrow": "Über KMON VIP",
+    "title": "35 Jahre im Dienst derer, die die Welt bewegen",
+    "subtitle": "Seit mehr als drei Jahrzehnten betreut KMON VIP CEOs, Amtsträger, Botschaften, Delegationen und Großveranstaltungen in Brasilien – mit Diskretion, Präzision und internationalem Standard.",
+    "imageAlt": "KMON VIP – Executive-Einsätze",
+    "p1": "KMON VIP mit Sitz in Brasília, der politischen und diplomatischen Hauptstadt Brasiliens, wurde 1990 mit dem Ziel gegründet, dem anspruchsvollsten Markt des Landes Executive-Transport nach internationalem Standard zu bieten. In dreieinhalb Jahrzehnten haben wir Staatsbesuche, multilaterale Gipfel, globale Sportveranstaltungen und den Alltag großer Unternehmen betreut.",
+    "p2": "Unsere Flotte – Executive, gepanzert und für Delegationen – ist rund um die Uhr in sechs brasilianischen Hauptstädten im Einsatz. Unsere Fahrer sind in Executive-Protokoll, defensivem Fahren und zweisprachigem Service geschult. Jeder Einsatz wird mit absoluter Diskretion, vertraglicher Vertraulichkeit und lückenloser Unterstützung geplant.",
+    "p3": "Mehr als ein Transportunternehmen sind wir Logistikpartner für alle, die keine Improvisation dulden. Wenn der Terminplan Schweizer Uhrwerk-Präzision verlangt und die öffentliche Aufmerksamkeit keinen Fehler zulässt, ist KMON VIP die etablierte Wahl des Marktes.",
+    "historyLink": "Zeitleiste unserer Einsätze ansehen",
+    "pillarsHeading": "Die Säulen von KMON VIP",
+    "pillars": [
+      {
+        "title": "Sicherheit",
+        "desc": "Gepanzerte Flotte, geschulte Fahrer, Routenplanung und Begleitschutz auf Anfrage."
+      },
+      {
+        "title": "Diskretion",
+        "desc": "Absolute Vertraulichkeit bei jedem Einsatz. Executive- und Diplomatenprotokoll."
+      },
+      {
+        "title": "Präzision",
+        "desc": "Betrieb rund um die Uhr, lückenlose Unterstützung und maßgeschneiderte Logistik für kritische Termine."
+      },
+      {
+        "title": "Landesweite Abdeckung",
+        "desc": "Brasília, São Paulo, Rio, Belo Horizonte, Manaus, Belém."
+      },
+      {
+        "title": "Bewährte Erfolgsbilanz",
+        "desc": "Fußball-WM, Olympische Spiele, G20, COP, Staatsbesuche."
+      },
+      {
+        "title": "Internationaler Service",
+        "desc": "Zweisprachige Fahrer, diplomatischer Empfang, globaler Standard."
+      }
+    ]
+  },
+  "historia": {
+    "meta": {
+      "title": "Zeitleiste — Große Einsätze und Veranstaltungen von KMON VIP",
+      "description": "Von Obama 2011 bis zur COP 30 im Jahr 2025 – eine Zeitleiste der wichtigsten Einsätze und Veranstaltungen, die KMON VIP in 35 Jahren Firmengeschichte betreut hat.",
+      "keywords": [
+        "Geschichte von KMON VIP",
+        "Zeitleiste KMON VIP",
+        "Einsätze KMON VIP",
+        "Transport G20 Brasilien 2024",
+        "Transport COP 30 Belém",
+        "Transport Fußball-WM 2014",
+        "Transport Olympische Spiele Rio 2016",
+        "Transport Obama-Besuch Brasilien",
+        "Transport Biden-Besuch Brasilien",
+        "Ehrenbürgerschaft Lewis Hamilton"
+      ]
+    },
+    "crumb": "Geschichte",
+    "eyebrow": "Geschichte",
+    "title": "35 Jahre Einsätze, die Brasilien bewegt haben",
+    "subtitle": "Vom Besuch von Präsident Obama 2011 bis zur COP 30 im Jahr 2025. Zeitleiste der wichtigsten Einsätze von KMON VIP."
+  },
+  "clientes": {
+    "meta": {
+      "title": "Kunden — Unternehmen und Organisationen, die KMON VIP vertrauen",
+      "description": "FIFA, G20, COP 30, UNO, Google, Microsoft, Shell, XP, ESPN und viele weitere Organisationen haben KMON VIP ihre Executive-Einsätze anvertraut.",
+      "keywords": [
+        "KMON VIP Kunden",
+        "von KMON VIP betreute Unternehmen",
+        "Transport für die FIFA",
+        "Transport für den G20",
+        "Transport für die UNO",
+        "Transport für die COP 30",
+        "Transport für Google Brasilien",
+        "Transport für Microsoft Brasilien",
+        "Transport für Shell",
+        "Transport für XP Investimentos"
+      ]
+    },
+    "crumb": "Kunden",
+    "eyebrow": "Kunden",
+    "title": "Wer KMON VIP vertraut",
+    "subtitle": "Organisationen, die auf höchstem Niveau arbeiten, wählen KMON VIP für ihre Executive-, Diplomaten- und Großveranstaltungseinsätze."
+  },
+  "contato": {
+    "meta": {
+      "title": "Kontakt — KMON VIP Executive-Transport",
+      "description": "Sprechen Sie mit KMON VIP. 24-Stunden-Service für Angebote, Unternehmensverträge und Executive-Einsätze. Hauptsitz in Brasília, landesweit tätig.",
+      "keywords": [
+        "Kontakt KMON VIP",
+        "Telefon KMON VIP",
+        "WhatsApp KMON VIP",
+        "E-Mail KMON VIP",
+        "Angebot Executive-Transport",
+        "24-Stunden-Service VIP-Transport",
+        "KMON VIP Brasília Kontakt"
+      ]
+    },
+    "crumb": "Kontakt",
+    "eyebrow": "Kontakt",
+    "title": "Sprechen Sie mit dem KMON-VIP-Team",
+    "subtitle": "24-Stunden-Service für Angebote, Unternehmensverträge und Executive-Einsätze.",
+    "whatsapp": "WhatsApp 24h",
+    "email": "E-Mail",
+    "hq": "Hauptsitz",
+    "hqValue": "Brasília — DF",
+    "service": "Service",
+    "serviceValue": "24h · Landesweit",
+    "ctaTitle": "Lieber eine Angebotsanfrage ausfüllen?",
+    "ctaSubtitle": "Nutzen Sie das geführte Formular in 3 Schritten und erhalten Sie ein persönliches Angebot."
+  },
+  "cotacao": {
+    "meta": {
+      "title": "Angebot anfordern — KMON VIP Executive-Transport",
+      "description": "Fordern Sie ein Angebot für Executive-, Panzer- oder Diplomatentransport, Veranstaltungen, Transfers oder Vans an. Geführtes Formular in 3 Schritten. Antwort innerhalb einer Geschäftsstunde.",
+      "keywords": [
+        "Angebot Executive-Transport",
+        "Executive-Transport anfragen",
+        "Kostenvoranschlag Executive-Transport",
+        "Angebot gepanzerter Transport",
+        "Angebot Flughafentransfer",
+        "Angebot Executive-Van",
+        "KMON VIP Angebot",
+        "Angebotsformular Executive"
+      ]
+    },
+    "crumb": "Angebot",
+    "eyebrow": "Angebot",
+    "title": "Angebot in 3 Schritten anfordern",
+    "subtitle": "Schildern Sie uns Ihr Anliegen, wählen Sie Fahrzeug und Termine – unser Team meldet sich innerhalb einer Geschäftsstunde.",
+    "openForm": "Formular öffnen"
+  },
+  "servicos": {
+    "meta": {
+      "title": "Lösungen für Executive- und Panzertransport",
+      "description": "Lösungen für Executive-Mobilität: Executive-, Panzer- und Diplomatentransport, Veranstaltungen, Transfers und Vans. Service in ganz Brasilien durch KMON VIP.",
+      "keywords": [
+        "Executive-Transport Lösungen",
+        "gepanzerter Executive-Transport",
+        "Diplomatentransport Brasilien",
+        "Transport für Firmenveranstaltungen",
+        "Executive-Flughafentransfer",
+        "Executive-Vans mit Fahrer",
+        "Premium-Executive-Bus",
+        "Executive-Flotte für Unternehmen"
+      ]
+    },
+    "crumb": "Lösungen",
+    "eyebrow": "Lösungen",
+    "title": "Executive-Mobilität für Einsätze auf höchstem Niveau",
+    "subtitle": "Premium-Flotte, geschulte Fahrer und Betrieb rund um die Uhr. Vom einzelnen Termin bis zum großen diplomatischen Einsatz.",
+    "explore": "Entdecken",
+    "items": {
+      "transporte-executivo": "Executive-Transport",
+      "transporte-blindado": "Gepanzerter Transport",
+      "transporte-diplomatico": "Diplomatentransport",
+      "eventos-e-congressos": "Events & Kongresse",
+      "transfers-executivos": "Executive-Transfers",
+      "vans-e-onibus": "Vans & Busse"
+    }
+  },
+  "frota": {
+    "meta": {
+      "title": "Flotte: Limousinen, SUVs, Panzerfahrzeuge, Vans und Busse",
+      "description": "Die KMON-VIP-Flotte: Executive-Limousinen, Premium-SUVs, Panzerfahrzeuge, Mercedes-Benz-Sprinter-Vans und Premium-Busse. Betrieb rund um die Uhr in ganz Brasilien.",
+      "keywords": [
+        "KMON VIP Executive-Flotte",
+        "Executive-Limousine mit Fahrer",
+        "Premium-SUV mit Fahrer",
+        "gepanzertes Executive-Fahrzeug",
+        "Mercedes Sprinter Van",
+        "Premium-Bus",
+        "Flotte für Delegationen",
+        "Executive-Flotte mieten"
+      ]
+    },
+    "crumb": "Flotte",
+    "eyebrow": "Flotte",
+    "title": "Eine Executive-Flotte für jede Einsatzstufe",
+    "subtitle": "Executive-Limousinen, Premium-SUVs, Panzerfahrzeuge, Mercedes-Benz-Sprinter-Vans und Premium-Busse – unter einer Koordination.",
+    "viewCategory": "Kategorie ansehen",
+    "items": {
+      "sedan-executivo": {
+        "name": "Executive-Limousine",
+        "model": "Toyota Corolla oder ähnlich"
+      },
+      "sedan-blindado": {
+        "name": "Gepanzerte Limousine",
+        "model": "Mercedes-Benz E-Klasse gepanzert oder ähnlich"
+      },
+      "suv-blindado": {
+        "name": "Gepanzerter SUV",
+        "model": "Jeep Commander gepanzert oder ähnlich"
+      },
+      "minivan-executiva": {
+        "name": "Executive-Minivan",
+        "model": "Mercedes-Benz Vito oder ähnlich"
+      },
+      "van-executiva": {
+        "name": "Executive-Van",
+        "model": "Mercedes-Benz Sprinter oder ähnlich"
+      },
+      "onibus-premium": {
+        "name": "Premium-Bus",
+        "model": "Marcopolo Paradiso oder ähnlich"
+      }
+    }
+  },
+  "atuacao": {
+    "meta": {
+      "title": "Executive-Transport in den wichtigsten Hauptstädten",
+      "description": "KMON VIP in Brasília (Hauptsitz), São Paulo, Rio de Janeiro, Belo Horizonte, Manaus und Belém. Executive- und Panzerflotte in den wichtigsten Hauptstädten Brasiliens.",
+      "keywords": [
+        "landesweite Abdeckung KMON VIP",
+        "Executive-Transport in den Hauptstädten",
+        "Executive-Transport Brasília",
+        "Executive-Transport São Paulo",
+        "Executive-Transport Rio de Janeiro",
+        "Executive-Transport Belo Horizonte",
+        "Executive-Transport Manaus",
+        "Executive-Transport Belém"
+      ]
+    },
+    "crumb": "Einsatzgebiete",
+    "eyebrow": "Landesweite Abdeckung",
+    "title": "Executive-Einsätze in den wichtigsten Hauptstädten Brasiliens",
+    "subtitle": "Brasília ist unser Hauptsitz. Täglich betreuen wir Botschaften, Amtsträger, Führungskräfte und Unternehmenseinsätze in 6 brasilianischen Hauptstädten.",
+    "viewCity": "Service ansehen",
+    "cities": {
+      "brasilia": "Brasília",
+      "sao-paulo": "São Paulo",
+      "rio-de-janeiro": "Rio de Janeiro",
+      "belo-horizonte": "Belo Horizonte",
+      "manaus": "Manaus",
+      "belem": "Belém"
     }
   }
 }

@@ -1,10 +1,12 @@
 "use client";
 
+import { useTranslations } from "next-intl";
 import FloatingLanguageButton from "./FloatingLanguageButton";
 import { trackWhatsAppClick } from "@/lib/tracking/events";
 import { gtmEvent } from "@/lib/tracking/gtm";
 
 export default function WhatsAppButtonClient({ number }: { number: string }) {
+  const tc = useTranslations("common");
   return (
     <>
       <FloatingLanguageButton />
@@ -12,7 +14,7 @@ export default function WhatsAppButtonClient({ number }: { number: string }) {
         href={`https://wa.me/${number}`}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Falar via WhatsApp"
+        aria-label={tc("talkOnWhatsApp")}
         onClick={(e) => {
           trackWhatsAppClick(e, { buttonId: "floating-whatsapp", buttonLocation: "floating" });
           gtmEvent("whatsapp_click", { button_location: "floating" });

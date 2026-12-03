@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { useTranslations } from "next-intl";
 import { useQuoteModal } from "@/components/QuoteModal";
 
 type Props = {
@@ -18,9 +19,10 @@ export default function PageHero({
   subtitle,
   image,
   imageAlt,
-  ctaLabel = "Solicitar cotação",
+  ctaLabel,
 }: Props) {
   const { open } = useQuoteModal();
+  const tc = useTranslations("common");
 
   return (
     <section className="relative overflow-hidden pt-28 md:pt-32 pb-12 md:pb-16" style={{ background: "var(--c-paper)" }}>
@@ -57,7 +59,7 @@ export default function PageHero({
               padding: "14px 32px",
             }}
           >
-            {ctaLabel}
+            {ctaLabel ?? tc("requestQuote")}
             <span style={{ color: "var(--brand-champagne)" }}>&rarr;</span>
           </button>
         </div>

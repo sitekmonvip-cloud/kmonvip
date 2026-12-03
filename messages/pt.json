@@ -499,5 +499,261 @@
       "title": "Transporte Executivo, Blindado e Diplomático no Brasil",
       "description": "Transporte executivo, blindado e diplomático para CEOs, autoridades, embaixadas, delegações e grandes eventos no Brasil. Segurança, discrição e padrão internacional."
     }
+  },
+  "pageShared": {
+    "breadcrumbAria": "Caminho de navegação",
+    "home": "Início",
+    "ctaTitle": "Pronto para sua próxima operação?",
+    "ctaSubtitle": "Solicite uma cotação e fale com a equipe KMON VIP.",
+    "hq": "Sede"
+  },
+  "sobre": {
+    "meta": {
+      "title": "Sobre Nós — 35 Anos em Transporte Executivo",
+      "description": "Há 35 anos a KMON VIP atende CEOs, autoridades, embaixadas e grandes eventos no Brasil com transporte executivo, blindado e diplomático de padrão internacional.",
+      "keywords": [
+        "sobre KMON VIP",
+        "história KMON VIP",
+        "empresa transporte executivo Brasil",
+        "transporte executivo 35 anos",
+        "KMON VIP Brasília",
+        "transporte VIP empresa",
+        "transporte para embaixadas tradição",
+        "missão e valores KMON VIP"
+      ]
+    },
+    "crumb": "Sobre",
+    "eyebrow": "Sobre a KMON VIP",
+    "title": "35 anos transportando quem move o mundo",
+    "subtitle": "Há mais de três décadas a KMON VIP atende CEOs, autoridades, embaixadas, delegações e grandes eventos no Brasil — com discrição, precisão e padrão internacional.",
+    "imageAlt": "KMON VIP — operações executivas",
+    "p1": "Sediada em Brasília, capital política e diplomática do Brasil, a KMON VIP foi fundada em 1990 com a missão de oferecer transporte executivo de padrão internacional para o mercado mais exigente do país. Em três décadas e meia, atendemos visitas de Estado, cúpulas multilaterais, operações esportivas globais e o dia a dia corporativo de grandes companhias.",
+    "p2": "Nossa frota — executiva, blindada e dedicada a comitivas — opera 24 horas em seis capitais brasileiras. Os motoristas são treinados em protocolo executivo, direção defensiva e atendimento bilíngue. Cada operação é planejada com discrição absoluta, confidencialidade contratual e suporte ininterrupto.",
+    "p3": "Mais do que uma empresa de transporte, somos parceiros logísticos para quem não admite improviso. Quando a agenda exige precisão de relógio suíço e o nível de exposição não permite erro, a KMON VIP é a escolha consolidada do mercado.",
+    "historyLink": "Ver linha do tempo de operações",
+    "pillarsHeading": "Pilares da KMON VIP",
+    "pillars": [
+      {
+        "title": "Segurança",
+        "desc": "Frota blindada, motoristas treinados, planejamento de rota e escolta sob demanda."
+      },
+      {
+        "title": "Discrição",
+        "desc": "Confidencialidade absoluta em cada operação. Protocolo executivo e diplomático."
+      },
+      {
+        "title": "Precisão",
+        "desc": "Operação 24 horas, suporte ininterrupto e logística sob medida para agendas críticas."
+      },
+      {
+        "title": "Cobertura nacional",
+        "desc": "Brasília, São Paulo, Rio, Belo Horizonte, Manaus, Belém."
+      },
+      {
+        "title": "Histórico comprovado",
+        "desc": "Copa do Mundo, Olimpíadas, G20, COP, visitas de Estado."
+      },
+      {
+        "title": "Atendimento internacional",
+        "desc": "Motoristas bilíngues, recepção diplomática, padrão global."
+      }
+    ]
+  },
+  "historia": {
+    "meta": {
+      "title": "Linha do Tempo — Grandes Operações e Eventos KMON VIP",
+      "description": "De Obama em 2011 à COP 30 em 2025 — linha do tempo das principais operações e eventos atendidos pela KMON VIP em 35 anos de história.",
+      "keywords": [
+        "história KMON VIP",
+        "linha do tempo KMON VIP",
+        "operações KMON VIP",
+        "G20 Brasil 2024 transporte",
+        "COP 30 Belém transporte",
+        "Copa do Mundo 2014 transporte",
+        "Olimpíadas Rio 2016 transporte",
+        "visita Obama Brasil transporte",
+        "visita Biden Brasil transporte",
+        "cidadania honorária Lewis Hamilton"
+      ]
+    },
+    "crumb": "História",
+    "eyebrow": "História",
+    "title": "35 anos de operações que moveram o Brasil",
+    "subtitle": "Da visita do Presidente Obama em 2011 à COP 30 em 2025. Linha do tempo das principais operações atendidas pela KMON VIP."
+  },
+  "clientes": {
+    "meta": {
+      "title": "Clientes — Empresas e Organizações que Confiam na KMON VIP",
+      "description": "FIFA, G20, COP 30, ONU, Google, Microsoft, Shell, XP, ESPN e muitas outras organizações já confiaram suas operações executivas à KMON VIP.",
+      "keywords": [
+        "clientes KMON VIP",
+        "empresas atendidas KMON VIP",
+        "transporte para FIFA",
+        "transporte para G20",
+        "transporte para ONU",
+        "transporte para COP 30",
+        "transporte para Google Brasil",
+        "transporte para Microsoft Brasil",
+        "transporte para Shell",
+        "transporte para XP Investimentos"
+      ]
+    },
+    "crumb": "Clientes",
+    "eyebrow": "Clientes",
+    "title": "Quem confia na KMON VIP",
+    "subtitle": "Organizações que operam no mais alto nível escolhem a KMON VIP para suas operações executivas, diplomáticas e de grandes eventos."
+  },
+  "contato": {
+    "meta": {
+      "title": "Contato — KMON VIP Transporte Executivo",
+      "description": "Fale com a KMON VIP. Atendimento 24h para cotações, contratos corporativos e operações executivas. Sede em Brasília, atuação nacional.",
+      "keywords": [
+        "contato KMON VIP",
+        "telefone KMON VIP",
+        "WhatsApp KMON VIP",
+        "email KMON VIP",
+        "cotação transporte executivo",
+        "atendimento 24h transporte VIP",
+        "KMON VIP Brasília contato"
+      ]
+    },
+    "crumb": "Contato",
+    "eyebrow": "Contato",
+    "title": "Fale com a equipe KMON VIP",
+    "subtitle": "Atendimento 24 horas para cotações, contratos corporativos e operações executivas.",
+    "whatsapp": "WhatsApp 24h",
+    "email": "E-mail",
+    "hq": "Sede",
+    "hqValue": "Brasília — DF",
+    "service": "Atendimento",
+    "serviceValue": "24h · Nacional",
+    "ctaTitle": "Prefere preencher uma cotação?",
+    "ctaSubtitle": "Use o formulário guiado em 3 passos para receber proposta personalizada."
+  },
+  "cotacao": {
+    "meta": {
+      "title": "Solicitar Cotação — Transporte Executivo KMON VIP",
+      "description": "Solicite cotação para transporte executivo, blindado, diplomático, eventos, transfers ou vans. Formulário guiado em 3 passos. Resposta em até 1 hora útil.",
+      "keywords": [
+        "cotação transporte executivo",
+        "solicitar transporte executivo",
+        "orçamento transporte executivo",
+        "cotação transporte blindado",
+        "cotação transfer aeroporto",
+        "cotação van executiva",
+        "orçamento KMON VIP",
+        "formulário cotação executivo"
+      ]
+    },
+    "crumb": "Cotação",
+    "eyebrow": "Cotação",
+    "title": "Solicite sua cotação em 3 passos",
+    "subtitle": "Conte sobre seu atendimento, escolha veículo e datas, e nossa equipe entra em contato em até 1 hora útil.",
+    "openForm": "Abrir formulário"
+  },
+  "servicos": {
+    "meta": {
+      "title": "Soluções de Transporte Executivo e Blindado",
+      "description": "Soluções de mobilidade executiva: transporte executivo, blindado, diplomático, eventos, transfers e vans. Atendimento em todo o Brasil pela KMON VIP.",
+      "keywords": [
+        "soluções de transporte executivo",
+        "transporte executivo blindado",
+        "transporte diplomático Brasil",
+        "transporte para eventos corporativos",
+        "transfer executivo aeroporto",
+        "vans executivas com motorista",
+        "ônibus executivo premium",
+        "frota executiva para empresas"
+      ]
+    },
+    "crumb": "Soluções",
+    "eyebrow": "Soluções",
+    "title": "Mobilidade executiva para operações de alto padrão",
+    "subtitle": "Frota premium, motoristas treinados e operação 24 horas. Da agenda individual à grande operação diplomática.",
+    "explore": "Conhecer",
+    "items": {
+      "transporte-executivo": "Transporte Executivo",
+      "transporte-blindado": "Transporte Blindado",
+      "transporte-diplomatico": "Transporte Diplomático",
+      "eventos-e-congressos": "Eventos & Congressos",
+      "transfers-executivos": "Transfers Executivos",
+      "vans-e-onibus": "Vans e Ônibus"
+    }
+  },
+  "frota": {
+    "meta": {
+      "title": "Frota: Sedans, SUVs, Blindados, Vans e Ônibus",
+      "description": "Frota KMON VIP: sedans executivos, SUVs premium, veículos blindados, vans Mercedes-Benz Sprinter e ônibus premium. Operação 24h em todo o Brasil.",
+      "keywords": [
+        "frota executiva KMON VIP",
+        "sedan executivo com motorista",
+        "SUV premium com motorista",
+        "veículo blindado executivo",
+        "van Mercedes Sprinter",
+        "ônibus premium",
+        "frota para comitiva",
+        "locação frota executiva"
+      ]
+    },
+    "crumb": "Frota",
+    "eyebrow": "Frota",
+    "title": "Frota executiva para diferentes níveis de operação",
+    "subtitle": "Sedans executivos, SUVs premium, veículos blindados, vans Mercedes-Benz Sprinter e ônibus premium — sob coordenação única.",
+    "viewCategory": "Ver categoria",
+    "items": {
+      "sedan-executivo": {
+        "name": "Sedan Executivo",
+        "model": "Toyota Corolla ou similar"
+      },
+      "sedan-blindado": {
+        "name": "Sedan Blindado",
+        "model": "Mercedes-Benz Classe E Blindado ou similar"
+      },
+      "suv-blindado": {
+        "name": "SUV Blindado",
+        "model": "Jeep Commander Blindado ou similar"
+      },
+      "minivan-executiva": {
+        "name": "Mini Van Executiva",
+        "model": "Mercedes-Benz Vito ou similar"
+      },
+      "van-executiva": {
+        "name": "Van Executiva",
+        "model": "Mercedes-Benz Sprinter ou similar"
+      },
+      "onibus-premium": {
+        "name": "Ônibus Premium",
+        "model": "Marcopolo Paradiso ou similar"
+      }
+    }
+  },
+  "atuacao": {
+    "meta": {
+      "title": "Transporte Executivo nas Principais Capitais",
+      "description": "Atuação da KMON VIP em Brasília (sede), São Paulo, Rio de Janeiro, Belo Horizonte, Manaus e Belém. Frota executiva e blindada nas principais capitais do Brasil.",
+      "keywords": [
+        "atuação nacional KMON VIP",
+        "transporte executivo nas capitais",
+        "transporte executivo Brasília",
+        "transporte executivo São Paulo",
+        "transporte executivo Rio de Janeiro",
+        "transporte executivo Belo Horizonte",
+        "transporte executivo Manaus",
+        "transporte executivo Belém"
+      ]
+    },
+    "crumb": "Atuação",
+    "eyebrow": "Atuação Nacional",
+    "title": "Operação executiva nas principais capitais do Brasil",
+    "subtitle": "Brasília é nossa sede. Atendemos diariamente embaixadas, autoridades, executivos e operações corporativas em 6 capitais brasileiras.",
+    "viewCity": "Ver atendimento",
+    "cities": {
+      "brasilia": "Brasília",
+      "sao-paulo": "São Paulo",
+      "rio-de-janeiro": "Rio de Janeiro",
+      "belo-horizonte": "Belo Horizonte",
+      "manaus": "Manaus",
+      "belem": "Belém"
+    }
   }
 }

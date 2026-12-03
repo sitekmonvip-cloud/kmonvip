@@ -1,6 +1,9 @@
 import type { Locale } from "@/i18n/routing";
 import { routing } from "@/i18n/routing";
 
+const MENU_PAGE_LOCALES: readonly Locale[] = ["pt", "en", "es", "de", "fr"];
+const MENU_PAGE_PATHS = ["/sobre", "/sobre/historia", "/clientes", "/contato", "/cotacao", "/servicos", "/frota", "/atuacao"];
+
 // Single source of truth for which locales have real, reviewed translated
 // content per path. Absence of a path here means only the default locale
 // (pt) is indexable — every other locale variant of that path renders
@@ -18,6 +21,11 @@ export const INDEXABLE_LOCALES_BY_PATH: Record<string, readonly Locale[]> = {
   // not yet human-reviewed for quality — see plan's quality-gate rule. Add
   // them here only after that review, not just because the JSON keys exist.
   "": ["pt", "en", "es", "de", "fr"],
+  // Menu pages (Sobre, História, Clientes, Contato, Cotação, Soluções, Frota, Atuação): same rule as the
+  // home. pt/en/es/de/fr verified by rendered-HTML inspection (every page in every locale returns 200
+  // with no Portuguese left in the visible text). ja/zh are translated but stay noindex until a human
+  // reviews them.
+  ...Object.fromEntries(MENU_PAGE_PATHS.map((path) => [path, MENU_PAGE_LOCALES])),
 };
 
 export function getIndexableLocales(path: string): readonly Locale[] {
