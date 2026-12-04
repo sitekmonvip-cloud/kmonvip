@@ -1,6 +1,8 @@
-// Renderiza estrutura completa de uma página de serviço a partir do objeto Service.
+// Renderiza estrutura completa de uma página de serviço a partir do slug do serviço.
 // Server Component — usa client subcomponents quando necessário (FAQ).
+// O texto vem de lib/seo/localized.ts (pt = constants.ts; outros idiomas = messages).
 
+import { getLocale, getTranslations } from "next-intl/server";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
@@ -12,12 +14,21 @@ import RelatedLinks from "./RelatedLinks";
 import PageCTA from "./PageCTA";
 import JsonLd from "@/components/seo/JsonLd";
 import { serviceSchema } from "@/components/seo/schemas";
-import { services, cities, serviceCityHref, type Service } from "@/lib/seo/constants";
+import { serviceCityHref } from "@/lib/seo/constants";
+import { getCityViews, getServiceViews } from "@/lib/seo/localized";
+import type { Locale } from "@/i18n/routing";
 
-type Props = { service: Service };
+type Props = { slug: string };
 
-export default function ServicePageContent({ service }: Props) {
-  const related = services
+export default async function ServicePageContent({ slug }: Props) {
+  const locale = (await getLocale()) as Locale;
+  const t = await getTranslations("servicePages.labels");
+  const tp = await getTranslations("pageShared");
+  const ts = await getTranslations("servicos");
+  const [allServices, allCities] = await Promise.all([getServiceViews(locale), getCityViews(locale)]);
+  const service = allServices.find((s) => s.slug === slug)!;
+
+  const related = allServices
     .filter((s) => s.slug !== service.slug)
     .slice(0, 3)
     .map((s) => ({
@@ -27,9 +38,9 @@ export default function ServicePageContent({ service }: Props) {
       image: s.image,
     }));
 
-  const cityLinks = cities.slice(0, 3).map((c) => ({
+  const cityLinks = allCities.slice(0, 3).map((c) => ({
     href: serviceCityHref(service.slug, c.slug, `/atuacao/${c.slug}`),
-    title: `${service.shortName} em ${c.name}`,
+    title: service.cityLinkTitle.replace("{city}", c.name),
     desc: c.hook,
     image: c.image,
   }));
@@ -40,8 +51,8 @@ export default function ServicePageContent({ service }: Props) {
       <main className="flex-1">
         <BreadcrumbsNav
           crumbs={[
-            { name: "Início", path: "/" },
-            { name: "Soluções", path: "/servicos" },
+            { name: tp("home"), path: "/" },
+            { name: ts("crumb"), path: "/servicos" },
             { name: service.name, path: `/servicos/${service.slug}` },
           ]}
         />
@@ -63,18 +74,15 @@ export default function ServicePageContent({ service }: Props) {
           </div>
         </section>
 
-        <FeatureList features={service.features} heading="O padrão KMON VIP" />
+        <FeatureList features={service.features} heading={t("standard")} />
 
-        <RelatedLinks heading="Cidades onde atendemos" links={cityLinks} />
+        <RelatedLinks heading={t("citiesHeading")} links={cityLinks} />
 
         <FAQ faqs={service.faqs} />
 
-        <RelatedLinks heading="Outras soluções" links={related} />
+        <RelatedLinks heading={t("otherSolutions")} links={related} />
 
-        <PageCTA
-          title={`Pronto para contratar ${service.shortName.toLowerCase()}?`}
-          subtitle="Fale com a equipe KMON VIP e estruture sua próxima operação."
-        />
+        <PageCTA title={service.ctaTitle} subtitle={t("ctaSubtitle")} />
 
         {/* JSON-LD Schema */}
         <JsonLd data={serviceSchema(service)} />

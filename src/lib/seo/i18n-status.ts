@@ -1,8 +1,25 @@
 import type { Locale } from "@/i18n/routing";
 import { routing } from "@/i18n/routing";
 
-const MENU_PAGE_LOCALES: readonly Locale[] = ["pt", "en", "es", "de", "fr"];
+// Locales whose translations were verified by rendered-HTML inspection (ja/zh are translated but await human review).
+const VERIFIED_LOCALES: readonly Locale[] = ["pt", "en", "es", "de", "fr"];
 const MENU_PAGE_PATHS = ["/sobre", "/sobre/historia", "/clientes", "/contato", "/cotacao", "/servicos", "/frota", "/atuacao"];
+const SERVICE_PAGE_PATHS = [
+  "/servicos/transporte-executivo",
+  "/servicos/transporte-blindado",
+  "/servicos/transporte-diplomatico",
+  "/servicos/eventos-e-congressos",
+  "/servicos/transfers-executivos",
+  "/servicos/vans-e-onibus",
+  "/servicos/transporte-executivo/brasilia",
+  "/servicos/transporte-executivo/sao-paulo",
+  "/servicos/transporte-executivo/rio-de-janeiro",
+  "/servicos/transporte-blindado/brasilia",
+  "/servicos/transporte-blindado/sao-paulo",
+  "/servicos/transporte-blindado/rio-de-janeiro",
+  "/servicos/transporte-diplomatico/brasilia",
+  "/servicos/eventos-e-congressos/brasilia",
+];
 
 // Single source of truth for which locales have real, reviewed translated
 // content per path. Absence of a path here means only the default locale
@@ -25,7 +42,11 @@ export const INDEXABLE_LOCALES_BY_PATH: Record<string, readonly Locale[]> = {
   // home. pt/en/es/de/fr verified by rendered-HTML inspection (every page in every locale returns 200
   // with no Portuguese left in the visible text). ja/zh are translated but stay noindex until a human
   // reviews them.
-  ...Object.fromEntries(MENU_PAGE_PATHS.map((path) => [path, MENU_PAGE_LOCALES])),
+  ...Object.fromEntries(MENU_PAGE_PATHS.map((path) => [path, VERIFIED_LOCALES])),
+  // Service pages (6 services + 8 service-in-city pages): same rule. Verified in pt/en/es/de/fr
+  // (all 98 page/locale combinations return 200 with no Portuguese left in the visible text);
+  // ja/zh stay noindex until a human reviews them.
+  ...Object.fromEntries(SERVICE_PAGE_PATHS.map((path) => [path, VERIFIED_LOCALES])),
 };
 
 export function getIndexableLocales(path: string): readonly Locale[] {

@@ -1,18 +1,12 @@
-import { localizedMetadata } from "@/lib/seo/metadata";
-import { crossPages } from "@/lib/seo/constants";
+import { setRequestLocale } from "next-intl/server";
 import CrossPageContent from "@/components/page/CrossPageContent";
+import { crossMetadata } from "@/lib/seo/service-metadata";
+import type { Locale } from "@/i18n/routing";
 
-const cross = crossPages.find(
-  (c) => c.serviceSlug === "transporte-executivo" && c.citySlug === "sao-paulo"
-)!;
+export const generateMetadata = crossMetadata("transporte-executivo", "sao-paulo");
 
-export const generateMetadata = localizedMetadata({
-  title: cross.meta.title,
-  description: cross.meta.description,
-  path: `/servicos/${cross.serviceSlug}/${cross.citySlug}`,
-  keywords: cross.meta.keywords,
-});
-
-export default function Page() {
-  return <CrossPageContent cross={cross} />;
+export default async function Page({ params }: { params: Promise<{ locale: Locale }> }) {
+  const { locale } = await params;
+  setRequestLocale(locale);
+  return <CrossPageContent serviceSlug="transporte-executivo" citySlug="sao-paulo" />;
 }

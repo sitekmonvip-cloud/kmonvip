@@ -1,5 +1,6 @@
 import { Link } from "@/i18n/navigation";
 import Image from "next/image";
+import { useTranslations } from "next-intl";
 
 export type RelatedLink = {
   href: string;
@@ -14,12 +15,14 @@ type Props = {
   linkLabel?: string;
 };
 
-export default function RelatedLinks({ heading = "Veja também", links, linkLabel = "Saiba mais" }: Props) {
+export default function RelatedLinks({ heading, links, linkLabel }: Props) {
+  const t = useTranslations("servicePages.labels");
+  const tc = useTranslations("common");
   return (
     <section className="py-16 md:py-20" style={{ background: "var(--c-paper)" }}>
       <div className="mx-auto max-w-7xl px-5">
         <h2 className="text-xl md:text-2xl font-medium tracking-tight mb-8">
-          {heading}
+          {heading ?? t("seeAlso")}
         </h2>
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
           {links.map((link) => (
@@ -47,7 +50,7 @@ export default function RelatedLinks({ heading = "Veja também", links, linkLabe
                   <p className="text-sm text-ink-500 leading-relaxed">{link.desc}</p>
                 )}
                 <span className="inline-flex items-center gap-1 mt-3 text-xs font-medium text-ink-900">
-                  {linkLabel}
+                  {linkLabel ?? tc("learnMore")}
                   <span className="transition-transform group-hover:translate-x-1">&rarr;</span>
                 </span>
               </div>

@@ -117,7 +117,7 @@ export default function Footer() {
           {/* Contato */}
           <div>
             <h4 className="text-xs font-medium uppercase tracking-[0.08em] text-white/40 mb-4">
-              Contato
+              {t("contactTitle")}
             </h4>
             <ul className="space-y-3">
               <li className="text-sm text-white/60">

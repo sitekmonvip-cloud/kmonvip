@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { useTranslations } from "next-intl";
 import JsonLd from "@/components/seo/JsonLd";
 import { faqSchema } from "@/components/seo/schemas";
 
@@ -9,7 +10,8 @@ type Props = {
   heading?: string;
 };
 
-export default function FAQ({ faqs, heading = "Perguntas Frequentes" }: Props) {
+export default function FAQ({ faqs, heading }: Props) {
+  const t = useTranslations("servicePages.labels");
   const [openIdx, setOpenIdx] = useState<number | null>(0);
 
   return (
@@ -18,7 +20,7 @@ export default function FAQ({ faqs, heading = "Perguntas Frequentes" }: Props) {
       <section className="py-16 md:py-24 bg-white">
         <div className="mx-auto max-w-3xl px-5">
           <h2 className="text-2xl md:text-3xl font-medium tracking-tight leading-snug mb-10 text-center">
-            {heading}
+            {heading ?? t("faqHeading")}
           </h2>
 
           <div className="flex flex-col gap-3">

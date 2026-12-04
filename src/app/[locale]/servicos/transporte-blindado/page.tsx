@@ -1,17 +1,12 @@
-import { localizedMetadata } from "@/lib/seo/metadata";
-import { services } from "@/lib/seo/constants";
+import { setRequestLocale } from "next-intl/server";
 import ServicePageContent from "@/components/page/ServicePageContent";
+import { serviceMetadata } from "@/lib/seo/service-metadata";
+import type { Locale } from "@/i18n/routing";
 
-const service = services.find((s) => s.slug === "transporte-blindado")!;
+export const generateMetadata = serviceMetadata("transporte-blindado");
 
-export const generateMetadata = localizedMetadata({
-  title: service.meta.title,
-  description: service.meta.description,
-  path: `/servicos/${service.slug}`,
-  image: service.image,
-  keywords: service.meta.keywords,
-});
-
-export default function Page() {
-  return <ServicePageContent service={service} />;
+export default async function Page({ params }: { params: Promise<{ locale: Locale }> }) {
+  const { locale } = await params;
+  setRequestLocale(locale);
+  return <ServicePageContent slug="transporte-blindado" />;
 }

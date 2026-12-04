@@ -755,5 +755,702 @@
       "manaus": "Manaos",
       "belem": "Belém"
     }
+  },
+  "servicePages": {
+    "labels": {
+      "standard": "El estándar KMON VIP",
+      "citiesHeading": "Ciudades donde operamos",
+      "otherSolutions": "Otras soluciones",
+      "faqHeading": "Preguntas frecuentes",
+      "ctaSubtitle": "Hable con el equipo KMON VIP y estructure su próxima operación.",
+      "crossCtaSubtitle": "El equipo KMON VIP le atiende las 24 horas con cobertura local.",
+      "otherServicesIn": "Otros servicios en {city}",
+      "imageAltCity": "{service} en {city}",
+      "seeAlso": "Vea también"
+    },
+    "services": {
+      "transporte-executivo": {
+        "shortName": "Ejecutivo",
+        "hook": "Transporte Ejecutivo con Conductor — Movilidad Corporativa de Alto Nivel",
+        "meta": {
+          "title": "Transporte Ejecutivo con Conductor en Brasil",
+          "description": "Sedanes y SUV ejecutivos con conductor para reuniones, agendas corporativas y traslados individuales en Brasilia, São Paulo, Río y las principales capitales.",
+          "keywords": [
+            "transporte ejecutivo",
+            "transporte ejecutivo con conductor",
+            "chofer ejecutivo",
+            "auto ejecutivo con conductor",
+            "transporte corporativo Brasilia",
+            "sedán ejecutivo con conductor"
+          ]
+        },
+        "intro": "KMON VIP ofrece transporte ejecutivo con conductor para empresas, ejecutivos y líderes que exigen puntualidad, discreción y estándar internacional en cada traslado. Nuestra flota premium reúne sedanes y SUV ejecutivos con conductores capacitados, bilingües y formados en protocolo, para agendas corporativas, recepciones de clientes y traslados individuales. Operamos las 24 horas en Brasilia —sede de la empresa— y atendemos las principales capitales de Brasil, con una logística planificada a la medida de cada operación. Desde hace 35 años atendemos a CEO, autoridades y delegaciones con el más alto nivel de movilidad.",
+        "features": [
+          {
+            "title": "Flota premium renovada",
+            "desc": "Sedanes ejecutivos, sedanes y SUV blindados, minivans y vans ejecutivas de alto nivel."
+          },
+          {
+            "title": "Conductores capacitados y bilingües",
+            "desc": "Profesionales con protocolo ejecutivo, fluidos en inglés y español."
+          },
+          {
+            "title": "Operación 24 horas",
+            "desc": "Atención continua con soporte operativo y flota de respaldo."
+          },
+          {
+            "title": "Discreción absoluta",
+            "desc": "Confidencialidad contractual y protocolo para agendas sensibles."
+          },
+          {
+            "title": "Cobertura nacional",
+            "desc": "Brasilia, São Paulo, Río de Janeiro, Belo Horizonte, Manaos, Belém."
+          }
+        ],
+        "faqs": [
+          {
+            "q": "¿Qué vehículos componen la flota ejecutiva de KMON VIP?",
+            "a": "Sedanes ejecutivos (Toyota Corolla o similar), sedanes blindados (Mercedes-Benz Clase E Blindado), SUV blindados (Jeep Commander Blindado), minivans (Mercedes-Benz Vito), vans (Mercedes-Benz Sprinter) y autobuses premium."
+          },
+          {
+            "q": "¿El conductor está capacitado para la atención ejecutiva?",
+            "a": "Sí. Todos los conductores de KMON VIP reciben formación en protocolo ejecutivo, conducción defensiva, discreción y atención bilingüe (portugués, inglés y español)."
+          },
+          {
+            "q": "¿Cómo funciona la contratación por período?",
+            "a": "Atendemos por hora, por día, por evento o en contratos continuos (mensuales). La cotización se personaliza según la ciudad, el modelo de vehículo y la duración de la operación."
+          },
+          {
+            "q": "¿En qué ciudades opera KMON VIP?",
+            "a": "Atendemos en Brasilia (sede), São Paulo, Río de Janeiro, Belo Horizonte, Manaos y Belém. Otras ciudades, a consultar."
+          }
+        ],
+        "cityLinkTitle": "Transporte ejecutivo en {city}",
+        "allBrazil": "Transporte ejecutivo en todo Brasil",
+        "ctaTitle": "¿Listo para contratar transporte ejecutivo?",
+        "crossCtaTitle": "Solicite transporte ejecutivo en {city}"
+      },
+      "transporte-blindado": {
+        "shortName": "Blindado",
+        "hook": "Transporte Blindado Ejecutivo con Conductor Capacitado",
+        "meta": {
+          "title": "Transporte Blindado con Conductor en Brasil",
+          "description": "Vehículos blindados con conductor capacitado para agendas que exigen mayor seguridad, confidencialidad y protección. Brasilia, São Paulo y Río de Janeiro.",
+          "keywords": [
+            "transporte blindado",
+            "transporte blindado ejecutivo",
+            "auto blindado con conductor",
+            "vehículo blindado ejecutivo",
+            "SUV blindado con conductor",
+            "escolta ejecutiva"
+          ]
+        },
+        "intro": "El transporte blindado de KMON VIP atiende a ejecutivos, autoridades, diplomáticos y personalidades que necesitan combinar movilidad premium con mayor seguridad. Operamos vehículos blindados conducidos por choferes capacitados en conducción defensiva y evasiva y en protocolo ejecutivo. Cada operación se planifica con una evaluación previa de rutas, horarios y puntos de riesgo, con soporte las 24 horas y la posibilidad de escolta dedicada. Discreción absoluta, confidencialidad contractual y estándar internacional en cada traslado, en Brasilia, São Paulo, Río de Janeiro y otras capitales según demanda.",
+        "features": [
+          {
+            "title": "Blindaje certificado",
+            "desc": "Vehículos con protección contra armamento de alta velocidad."
+          },
+          {
+            "title": "Conductores formados en seguridad",
+            "desc": "Conducción defensiva y evasiva y protocolo ejecutivo."
+          },
+          {
+            "title": "Planificación de ruta",
+            "desc": "Evaluación previa de trayecto, horarios y puntos de riesgo."
+          },
+          {
+            "title": "Escolta bajo demanda",
+            "desc": "Vehículo escolta y equipo de seguridad opcional."
+          },
+          {
+            "title": "Discreción operativa",
+            "desc": "Confidencialidad contractual en todas las agendas."
+          }
+        ],
+        "faqs": [
+          {
+            "q": "¿Qué nivel de blindaje tienen los vehículos de KMON VIP?",
+            "a": "Nuestra flota blindada cuenta con protección certificada contra armamento de alta velocidad, el estándar recomendado para ejecutivos, autoridades y diplomáticos."
+          },
+          {
+            "q": "¿Los conductores tienen formación específica para el transporte blindado?",
+            "a": "Sí. Los conductores asignados a operaciones blindadas reciben formación continua en conducción defensiva, conducción evasiva y protocolo de seguridad ejecutiva."
+          },
+          {
+            "q": "¿Es posible contratar escolta junto con el transporte blindado?",
+            "a": "Sí, ofrecemos vehículo escolta y equipo de seguridad dedicado bajo demanda, dimensionados según el perfil de la operación."
+          },
+          {
+            "q": "¿En qué ciudades está disponible el transporte blindado?",
+            "a": "Disponible en Brasilia, São Paulo y Río de Janeiro con flota local. Otras capitales, a consultar, con movilización de la flota."
+          }
+        ],
+        "cityLinkTitle": "Transporte blindado en {city}",
+        "allBrazil": "Transporte blindado en todo Brasil",
+        "ctaTitle": "¿Listo para contratar transporte blindado?",
+        "crossCtaTitle": "Solicite transporte blindado en {city}"
+      },
+      "transporte-diplomatico": {
+        "shortName": "Diplomático",
+        "hook": "Transporte Diplomático — Atención para Embajadas, Delegaciones y Misiones Oficiales",
+        "meta": {
+          "title": "Transporte Diplomático para Embajadas en Brasil",
+          "description": "Movilidad ejecutiva con protocolo internacional para embajadas, delegaciones extranjeras, autoridades y misiones oficiales en Brasilia y capitales brasileñas.",
+          "keywords": [
+            "transporte diplomático",
+            "transporte para embajadas",
+            "transporte diplomático Brasilia",
+            "auto para autoridades",
+            "transporte para delegaciones",
+            "transporte para misiones oficiales"
+          ]
+        },
+        "intro": "Desde hace más de tres décadas, KMON VIP atiende a embajadas, consulados, delegaciones extranjeras y misiones oficiales en Brasilia, sede del gobierno brasileño y del cuerpo diplomático en el país. Ofrecemos transporte con protocolo internacional, conductores bilingües fluidos, flota ejecutiva y blindada, planificación de rutas para visitas oficiales, recepción de comitivas y cobertura completa de agendas diplomáticas. Atendemos cumbres internacionales, visitas de Estado, recepciones en embajadas y operaciones de recepción aeroportuaria con la discreción y la precisión que exige el sector.",
+        "features": [
+          {
+            "title": "Protocolo internacional",
+            "desc": "Atención conforme a los estándares diplomáticos y ceremoniales."
+          },
+          {
+            "title": "Conductores bilingües",
+            "desc": "Fluidez en inglés y español, formación en recepción diplomática."
+          },
+          {
+            "title": "Flota ejecutiva y blindada",
+            "desc": "Sedanes, SUV y opciones blindadas según la demanda."
+          },
+          {
+            "title": "Operación para grandes eventos",
+            "desc": "G20, COP, visitas de Estado, cumbres multilaterales."
+          },
+          {
+            "title": "Base en Brasilia",
+            "desc": "Sede operativa en el centro del cuerpo diplomático brasileño."
+          }
+        ],
+        "faqs": [
+          {
+            "q": "¿KMON VIP atiende a embajadas en Brasilia?",
+            "a": "Sí. Brasilia es nuestra sede y atendemos con regularidad a embajadas, consulados y misiones diplomáticas desde hace más de tres décadas, con contratos continuos y operaciones puntuales."
+          },
+          {
+            "q": "¿Han atendido visitas de Estado y cumbres internacionales?",
+            "a": "Sí. Participamos en el Mundial 2014, los Juegos Olímpicos Río 2016, el G20 Brasil 2024, la COP 30 2025 y visitas oficiales como las de Obama, Hillary Clinton y Biden, entre otras."
+          },
+          {
+            "q": "¿Los conductores hablan otros idiomas?",
+            "a": "Sí. Nuestros conductores asignados a operaciones diplomáticas son bilingües (inglés/español) y están formados en protocolo internacional."
+          },
+          {
+            "q": "¿Es posible contratar una flota con escolta para comitivas?",
+            "a": "Sí. Combinamos sedanes, SUV, vans y vehículos blindados con escoltas y un equipo de seguridad dimensionado según el protocolo de la misión."
+          }
+        ],
+        "cityLinkTitle": "Transporte diplomático en {city}",
+        "allBrazil": "Transporte diplomático en todo Brasil",
+        "ctaTitle": "¿Listo para contratar transporte diplomático?",
+        "crossCtaTitle": "Solicite transporte diplomático en {city}"
+      },
+      "eventos-e-congressos": {
+        "shortName": "Eventos",
+        "hook": "Transporte para Eventos y Congresos — Logística Ejecutiva de Flota",
+        "meta": {
+          "title": "Transporte para Eventos y Congresos Corporativos",
+          "description": "Flota dedicada con vans, sedanes, SUV y autobuses ejecutivos para congresos, ferias, convenciones y operaciones de gran escala en todo Brasil.",
+          "keywords": [
+            "transporte para eventos",
+            "transporte para congresos",
+            "flota para eventos corporativos",
+            "logística de transporte para eventos",
+            "transporte para ferias",
+            "transporte VIP para eventos"
+          ]
+        },
+        "intro": "KMON VIP estructura operaciones completas de movilidad para grandes eventos, congresos, convenciones, ferias corporativas y ceremonias. Coordinamos una flota mixta —vans, sedanes, SUV y autobuses ejecutivos— con planificación logística de rutas y horarios, recepción de ponentes, desplazamiento del personal y traslado de invitados VIP. Desde hace 35 años atendemos grandes operaciones en Brasil, con experiencia en eventos como el Mundial, los Juegos Olímpicos, el G20, la COP, la Fórmula 1 y congresos corporativos de alto nivel.",
+        "features": [
+          {
+            "title": "Flota mixta coordinada",
+            "desc": "Vans, sedanes, SUV y autobuses operando en sinergia."
+          },
+          {
+            "title": "Planificación logística",
+            "desc": "Rutas, horarios, recepción, traslados y soporte dedicado."
+          },
+          {
+            "title": "Equipo de campo",
+            "desc": "Coordinador presencial y soporte 24 horas durante el evento."
+          },
+          {
+            "title": "Atención a VIP",
+            "desc": "Flota ejecutiva separada para ponentes e invitados especiales."
+          },
+          {
+            "title": "Experiencia en grandes eventos",
+            "desc": "Mundial 2014, Juegos Olímpicos 2016, G20 2024, COP 30 2025."
+          }
+        ],
+        "faqs": [
+          {
+            "q": "¿KMON VIP atiende eventos de gran escala?",
+            "a": "Sí. Hemos operado en el Mundial, los Juegos Olímpicos, el G20, la COP, el GP de Brasil de F1 y numerosos congresos internacionales y corporativos."
+          },
+          {
+            "q": "¿Cómo se dimensiona la flota para eventos?",
+            "a": "Tras una reunión informativa, dimensionamos la flota (vans, sedanes, SUV, autobuses) y el equipo (conductores, coordinadores, soporte) según el número de participantes, la agenda y la logística del evento."
+          },
+          {
+            "q": "¿Atienden ceremonias y fiestas particulares?",
+            "a": "Sí. Ofrecemos transporte ejecutivo para ceremonias, fiestas, bodas y eventos sociales con conductor, flota premium y protocolo discreto."
+          },
+          {
+            "q": "¿Es posible contratar con un coordinador presencial?",
+            "a": "Sí. En las operaciones de gran escala asignamos un coordinador presencial que gestiona la flota en tiempo real durante el evento."
+          }
+        ],
+        "cityLinkTitle": "Transporte para eventos en {city}",
+        "allBrazil": "Transporte para eventos en todo Brasil",
+        "ctaTitle": "¿Listo para contratar transporte para eventos?",
+        "crossCtaTitle": "Solicite transporte para eventos en {city}"
+      },
+      "transfers-executivos": {
+        "shortName": "Traslados",
+        "hook": "Traslado de Aeropuerto, Hotel y Eventos — Atención Ejecutiva Profesional",
+        "meta": {
+          "title": "Traslado Ejecutivo al Aeropuerto con Conductor",
+          "description": "Traslados ejecutivos con conductor entre aeropuerto, hotel, reuniones y compromisos. Puntualidad, recepción en la puerta de llegada y atención bilingüe.",
+          "keywords": [
+            "traslado al aeropuerto",
+            "traslado ejecutivo",
+            "traslado al aeropuerto con conductor",
+            "traslado aeropuerto Brasilia",
+            "traslado Guarulhos São Paulo",
+            "traslado VIP al aeropuerto"
+          ]
+        },
+        "intro": "KMON VIP ofrece traslados ejecutivos entre aeropuertos, hoteles, reuniones, eventos y compromisos corporativos. Recepción en la puerta de llegada, conductor uniformado, flota premium y atención bilingüe para pasajeros internacionales. Seguimiento de vuelos en tiempo real, puntualidad garantizada y protocolo discreto. Disponible las 24 horas en Brasilia (Aeropuerto JK), São Paulo (Guarulhos y Congonhas), Río de Janeiro (Galeão y Santos Dumont) y demás capitales atendidas.",
+        "features": [
+          {
+            "title": "Recepción en la puerta",
+            "desc": "El conductor espera en la llegada con un cartel identificador."
+          },
+          {
+            "title": "Seguimiento de vuelo",
+            "desc": "Monitoreo en tiempo real, con ajuste automático del horario."
+          },
+          {
+            "title": "Atención bilingüe",
+            "desc": "Conductores fluidos en inglés y español."
+          },
+          {
+            "title": "Flota premium",
+            "desc": "Sedanes, SUV y vans ejecutivas para grupos."
+          },
+          {
+            "title": "Cobertura 24 horas",
+            "desc": "Operación continua en todos los aeropuertos atendidos."
+          }
+        ],
+        "faqs": [
+          {
+            "q": "¿Cómo funciona el traslado con recepción aeroportuaria?",
+            "a": "El conductor espera en la puerta de llegada con un cartel identificador, recoge el equipaje y conduce al pasajero hasta el vehículo, ya estacionado en un lugar conveniente."
+          },
+          {
+            "q": "¿El servicio incluye seguimiento de vuelo?",
+            "a": "Sí. Seguimos el estado del vuelo en tiempo real y ajustamos automáticamente el horario de recepción en caso de retraso o adelanto."
+          },
+          {
+            "q": "¿En qué aeropuertos atienden?",
+            "a": "Brasilia (JK), São Paulo (Guarulhos y Congonhas), Río de Janeiro (Galeão y Santos Dumont), Belo Horizonte (Confins), Manaos y Belém."
+          },
+          {
+            "q": "¿Es posible contratar traslados para grupos?",
+            "a": "Sí. Ofrecemos vans ejecutivas y autobuses para traslados de grupos, con coordinación logística para múltiples pasajeros."
+          }
+        ],
+        "cityLinkTitle": "Traslados ejecutivos en {city}",
+        "allBrazil": "Traslados ejecutivos en todo Brasil",
+        "ctaTitle": "¿Listo para reservar un traslado ejecutivo?",
+        "crossCtaTitle": "Solicite un traslado ejecutivo en {city}"
+      },
+      "vans-e-onibus": {
+        "shortName": "Vans y Autobuses",
+        "hook": "Vans Ejecutivas y Autobuses Premium — Movilidad para Grupos",
+        "meta": {
+          "title": "Vans Ejecutivas y Autobuses Premium con Conductor",
+          "description": "Vans ejecutivas Mercedes-Benz Sprinter y autobuses premium con conductor para grupos, delegaciones, eventos y operaciones de transporte colectivo ejecutivo.",
+          "keywords": [
+            "alquiler de van ejecutiva",
+            "van ejecutiva con conductor",
+            "Mercedes Sprinter ejecutiva",
+            "autobús ejecutivo con conductor",
+            "autobús premium para eventos",
+            "transporte ejecutivo para grupos"
+          ]
+        },
+        "intro": "Para grupos, delegaciones, personal de eventos y equipos corporativos, KMON VIP ofrece vans ejecutivas Mercedes-Benz Sprinter y autobuses premium con conductor. Configuraciones de 8 a 50 pasajeros, con asientos reclinables, aire acondicionado, audio, Wi-Fi y acabado ejecutivo. Atiende congresos, convenciones, excursiones corporativas, traslados de delegaciones deportivas, comitivas gubernamentales y operaciones de gran escala. Operación coordinada en Brasilia y demás capitales brasileñas.",
+        "features": [
+          {
+            "title": "Vans Mercedes-Benz Sprinter",
+            "desc": "8 a 15 pasajeros, acabado ejecutivo, Wi-Fi y aire acondicionado."
+          },
+          {
+            "title": "Autobuses premium",
+            "desc": "30 a 50 pasajeros, asientos reclinables, audio y aire acondicionado."
+          },
+          {
+            "title": "Conductores profesionales",
+            "desc": "Licencia categoría D, formados en confort y seguridad."
+          },
+          {
+            "title": "Flota coordinada",
+            "desc": "Operación simultánea de varias vans y autobuses."
+          },
+          {
+            "title": "Atención nacional",
+            "desc": "Brasilia, SP, RJ, BH, Manaos, Belém y capitales según demanda."
+          }
+        ],
+        "faqs": [
+          {
+            "q": "¿Cuál es la capacidad de las vans ejecutivas?",
+            "a": "Las vans Mercedes-Benz Sprinter transportan de 8 a 15 pasajeros, con acabado ejecutivo, Wi-Fi, aire acondicionado y asientos confortables."
+          },
+          {
+            "q": "¿Cuántos pasajeros caben en los autobuses premium?",
+            "a": "Los autobuses ejecutivos transportan de 30 a 50 pasajeros, con asientos reclinables, aire acondicionado, audio y un estándar de confort premium."
+          },
+          {
+            "q": "¿Atienden a delegaciones deportivas y corporativas?",
+            "a": "Sí. Tenemos trayectoria atendiendo a delegaciones deportivas internacionales y operaciones corporativas como congresos, convenciones y cumbres."
+          },
+          {
+            "q": "¿Es posible combinar vans, autobuses y sedanes en una sola operación?",
+            "a": "Sí. Para eventos con VIP y grupos, combinamos sedanes/SUV ejecutivos con vans/autobuses para personal e invitados, bajo una coordinación única."
+          }
+        ],
+        "cityLinkTitle": "Vans y autobuses en {city}",
+        "allBrazil": "Vans y autobuses en todo Brasil",
+        "ctaTitle": "¿Listo para contratar vans y autobuses?",
+        "crossCtaTitle": "Solicite vans y autobuses en {city}"
+      }
+    },
+    "cross": {
+      "transporte-executivo": {
+        "brasilia": {
+          "hook": "Transporte Ejecutivo en Brasilia — Sedanes y SUV con Conductor",
+          "meta": {
+            "title": "Transporte Ejecutivo en Brasilia con Conductor",
+            "description": "Sedanes y SUV ejecutivos con conductor en Brasilia. Atención a embajadas, organismos públicos, eventos y agendas corporativas en el Distrito Federal.",
+            "keywords": [
+              "transporte ejecutivo Brasilia",
+              "conductor ejecutivo DF",
+              "sedán ejecutivo Brasilia",
+              "auto ejecutivo Brasilia",
+              "transporte corporativo DF"
+            ]
+          },
+          "intro": "En Brasilia, KMON VIP ofrece transporte ejecutivo con conductor desde hace 35 años. Atendemos a diario a embajadas, ministerios, ejecutivos corporativos y visitantes oficiales. Flota de Mercedes-Benz Clase E y SUV premium, operando las 24 horas con cobertura completa en el Distrito Federal: Esplanada, Sector Hotelero, Lago Sul, Lago Norte, Park Way y Aeropuerto JK.",
+          "bullets": [
+            "Flota Mercedes-Benz Clase E y SUV premium",
+            "Cobertura 24 horas en todo el Distrito Federal",
+            "Atención a embajadas y ministerios",
+            "Conductores bilingües formados en protocolo"
+          ],
+          "faqs": [
+            {
+              "q": "¿Qué flota está disponible en Brasilia?",
+              "a": "Sedanes ejecutivos, sedanes y SUV blindados, minivans, vans ejecutivas y autobuses premium. Flota completa operando las 24 horas en la ciudad."
+            },
+            {
+              "q": "¿Cuántas horas al día operan en Brasilia?",
+              "a": "Operación las 24 horas, con cobertura continua en todo el Distrito Federal y el Aeropuerto Internacional JK."
+            },
+            {
+              "q": "¿Atienden al cuerpo diplomático en Brasilia?",
+              "a": "Sí. Brasilia es nuestra sede y atendemos a diario a embajadas, consulados y misiones diplomáticas."
+            }
+          ]
+        },
+        "sao-paulo": {
+          "hook": "Transporte Ejecutivo en São Paulo — Mercado Financiero y Corporativo",
+          "meta": {
+            "title": "Transporte Ejecutivo en São Paulo con Conductor",
+            "description": "Sedanes y SUV ejecutivos con conductor en São Paulo. Atención al mercado financiero, Faria Lima, Paulista, Itaim y los aeropuertos de Guarulhos y Congonhas.",
+            "keywords": [
+              "transporte ejecutivo São Paulo",
+              "conductor ejecutivo SP",
+              "sedán ejecutivo São Paulo",
+              "traslado Guarulhos",
+              "transporte Faria Lima"
+            ]
+          },
+          "intro": "En São Paulo, KMON VIP atiende al mercado financiero, a multinacionales y a eventos corporativos con sedanes y SUV ejecutivos. Cobertura en los principales polos —Faria Lima, Itaim Bibi, Vila Olímpia, Paulista, Berrini— y en los aeropuertos de Guarulhos y Congonhas. Conductores bilingües, flota premium y operación las 24 horas.",
+          "bullets": [
+            "Cobertura Faria Lima, Paulista, Itaim, Berrini",
+            "Traslado Guarulhos (GRU) y Congonhas (CGH)",
+            "Atención al mercado financiero",
+            "Conductores bilingües con inglés fluido"
+          ],
+          "faqs": [
+            {
+              "q": "¿Atienden en los aeropuertos de SP?",
+              "a": "Sí. Traslados ejecutivos en Guarulhos (GRU) y Congonhas (CGH), con recepción en la puerta y seguimiento de vuelo."
+            },
+            {
+              "q": "¿La flota cubre el ABC y Alphaville?",
+              "a": "Sí. Atendemos toda la Gran São Paulo, incluidos ABC, Alphaville, Tamboré y demás regiones corporativas."
+            },
+            {
+              "q": "¿Hay conductores con inglés fluido?",
+              "a": "Sí. Todos los conductores asignados a pasajeros internacionales son bilingües, con inglés y español fluidos."
+            }
+          ]
+        },
+        "rio-de-janeiro": {
+          "hook": "Transporte Ejecutivo en Río de Janeiro — Sedanes Premium con Conductor",
+          "meta": {
+            "title": "Transporte Ejecutivo en Río de Janeiro con Conductor",
+            "description": "Sedanes y SUV ejecutivos con conductor en Río de Janeiro. Atención corporativa, traslados en los aeropuertos de Galeão y Santos Dumont, eventos y turismo ejecutivo.",
+            "keywords": [
+              "transporte ejecutivo Río de Janeiro",
+              "conductor ejecutivo RJ",
+              "sedán ejecutivo Río",
+              "traslado Galeão",
+              "traslado Santos Dumont"
+            ]
+          },
+          "intro": "En Río de Janeiro, KMON VIP ofrece sedanes ejecutivos y SUV premium con conductor para ejecutivos, autoridades, artistas y turismo de alto nivel. Cobertura completa de la Zona Sur, el Centro, Barra da Tijuca y los aeropuertos de Galeão (GIG) y Santos Dumont (SDU). Atención bilingüe para el turismo internacional y las operaciones corporativas.",
+          "bullets": [
+            "Traslado GIG (Galeão) y SDU (Santos Dumont)",
+            "Cobertura Copacabana, Ipanema, Leblon, Barra",
+            "Atención al turismo ejecutivo internacional",
+            "Operación las 24 horas"
+          ],
+          "faqs": [
+            {
+              "q": "¿Atienden turismo ejecutivo en Río?",
+              "a": "Sí. Atendemos turismo ejecutivo de alto nivel, con conductores bilingües e itinerarios personalizados por los principales puntos de la ciudad."
+            },
+            {
+              "q": "¿Hay traslado en los dos aeropuertos?",
+              "a": "Sí. Cubrimos tanto el Aeropuerto Internacional de Galeão (GIG) como el Santos Dumont (SDU)."
+            },
+            {
+              "q": "¿Atienden en Barra da Tijuca?",
+              "a": "Sí. Cobertura completa en Barra da Tijuca, Recreio y Jacarepaguá, además de la Zona Sur y el Centro."
+            }
+          ]
+        }
+      },
+      "transporte-blindado": {
+        "brasilia": {
+          "hook": "Transporte Blindado en Brasilia — Flota Blindada y Escolta",
+          "meta": {
+            "title": "Transporte Blindado en Brasilia con Conductor",
+            "description": "Vehículos blindados con conductor capacitado en Brasilia. Atención a autoridades, ejecutivos y diplomáticos en el Distrito Federal.",
+            "keywords": [
+              "transporte blindado Brasilia",
+              "auto blindado Brasilia",
+              "blindado DF",
+              "SUV blindado Brasilia",
+              "escolta ejecutiva Brasilia"
+            ]
+          },
+          "intro": "En Brasilia, KMON VIP opera una flota blindada con base local permanente. Atendemos a autoridades federales, ejecutivos corporativos y diplomáticos con conductores formados en conducción defensiva y protocolo ejecutivo. Operación coordinada con evaluación de ruta, escolta opcional y cobertura las 24 horas en todo el Distrito Federal.",
+          "bullets": [
+            "Flota blindada con base permanente en BSB",
+            "Conductores formados en conducción defensiva",
+            "Escolta opcional bajo demanda",
+            "Cobertura 24 horas en todo el Distrito Federal"
+          ],
+          "faqs": [
+            {
+              "q": "¿Hay flota blindada disponible a diario en Brasilia?",
+              "a": "Sí. Mantenemos una base operativa permanente en Brasilia con flota blindada disponible las 24 horas."
+            },
+            {
+              "q": "¿Los conductores de blindados tienen formación específica?",
+              "a": "Sí. Formación continua en conducción defensiva, conducción evasiva y protocolo ejecutivo para operaciones en el DF."
+            },
+            {
+              "q": "¿Atienden al cuerpo diplomático con vehículos blindados?",
+              "a": "Sí. Atención continua a embajadas y misiones diplomáticas en Brasilia con flota blindada."
+            }
+          ]
+        },
+        "sao-paulo": {
+          "hook": "Transporte Blindado en São Paulo — Vehículos Blindados con Conductor Capacitado",
+          "meta": {
+            "title": "Transporte Blindado en São Paulo con Conductor",
+            "description": "SUV y sedanes blindados con conductor capacitado en São Paulo. Atención a ejecutivos, autoridades y al mercado financiero en SP.",
+            "keywords": [
+              "transporte blindado São Paulo",
+              "auto blindado São Paulo",
+              "SUV blindado São Paulo",
+              "blindado con conductor SP",
+              "escolta ejecutiva São Paulo"
+            ]
+          },
+          "intro": "En São Paulo, KMON VIP ofrece transporte blindado con conductor capacitado para ejecutivos, autoridades y líderes del mercado financiero. Cobertura en las principales regiones corporativas y atención en los aeropuertos de Guarulhos y Congonhas. Planificación de ruta, escolta opcional y operación coordinada para agendas sensibles.",
+          "bullets": [
+            "SUV y sedanes blindados",
+            "Conductores formados en seguridad ejecutiva",
+            "Cobertura Faria Lima, Paulista, Itaim",
+            "Escolta opcional y planificación de ruta"
+          ],
+          "faqs": [
+            {
+              "q": "¿Hay flota blindada en São Paulo?",
+              "a": "Sí. Flota blindada disponible en São Paulo, con cobertura en los principales polos corporativos y aeropuertos."
+            },
+            {
+              "q": "¿Es posible contratar escolta junto con el blindado en SP?",
+              "a": "Sí. Ofrecemos vehículo escolta y equipo de seguridad opcional, dimensionados según el perfil de la operación."
+            },
+            {
+              "q": "¿Atienden en Guarulhos y Congonhas con blindado?",
+              "a": "Sí. Recepción blindada en ambos aeropuertos paulistas."
+            }
+          ]
+        },
+        "rio-de-janeiro": {
+          "hook": "Transporte Blindado en Río de Janeiro — Vehículos Blindados con Conductor",
+          "meta": {
+            "title": "Transporte Blindado en Río de Janeiro con Conductor",
+            "description": "Vehículos blindados con conductor capacitado en Río de Janeiro. Atención a ejecutivos, autoridades, artistas internacionales y turismo VIP.",
+            "keywords": [
+              "transporte blindado Río de Janeiro",
+              "auto blindado Río",
+              "SUV blindado Río",
+              "blindado con conductor Río",
+              "escolta ejecutiva Río"
+            ]
+          },
+          "intro": "En Río de Janeiro, KMON VIP ofrece transporte blindado con conductor capacitado para ejecutivos, autoridades, artistas internacionales y turismo VIP. Cobertura en los aeropuertos de Galeão y Santos Dumont, hoteles de la Zona Sur, eventos y centros corporativos. Trayectoria atendiendo a celebridades internacionales y operaciones de alta exposición.",
+          "bullets": [
+            "Flota blindada en Río de Janeiro",
+            "Atención a artistas y celebridades",
+            "Traslado blindado GIG y SDU",
+            "Cobertura Zona Sur y Barra"
+          ],
+          "faqs": [
+            {
+              "q": "¿KMON VIP atiende a celebridades con blindado en Río?",
+              "a": "Sí. Trayectoria atendiendo a giras internacionales y personalidades con operación blindada discreta en RJ."
+            },
+            {
+              "q": "¿Hay blindado disponible para traslado aeroportuario en Río?",
+              "a": "Sí. Flota blindada disponible para traslado en Galeão (GIG) y Santos Dumont (SDU)."
+            },
+            {
+              "q": "¿Atienden en Barra da Tijuca con blindado?",
+              "a": "Sí. Cobertura completa de la Zona Sur, Barra, Recreio y Jacarepaguá con flota blindada."
+            }
+          ]
+        }
+      },
+      "transporte-diplomatico": {
+        "brasilia": {
+          "hook": "Transporte Diplomático en Brasilia — Atención a Embajadas y Misiones",
+          "meta": {
+            "title": "Transporte Diplomático en Brasilia",
+            "description": "Transporte con protocolo internacional para embajadas, delegaciones extranjeras y misiones oficiales en Brasilia. KMON VIP, 35 años en el cuerpo diplomático.",
+            "keywords": [
+              "transporte diplomático Brasilia",
+              "transporte para embajada Brasilia",
+              "transporte para delegación extranjera",
+              "auto para embajador DF",
+              "transporte para misión oficial Brasilia"
+            ]
+          },
+          "intro": "En Brasilia, sede del gobierno brasileño, KMON VIP atiende a embajadas, consulados, delegaciones extranjeras y misiones oficiales desde hace 35 años. Ofrecemos transporte con protocolo internacional, conductores bilingües fluidos, flota ejecutiva y blindada, planificación de rutas para visitas oficiales y cobertura completa de agendas diplomáticas, incluidas cumbres internacionales como el G20 2024.",
+          "bullets": [
+            "35 años atendiendo al cuerpo diplomático",
+            "Conductores bilingües y formados en protocolo",
+            "Flota ejecutiva y blindada",
+            "Trayectoria en el G20, cumbres y visitas de Estado"
+          ],
+          "faqs": [
+            {
+              "q": "¿Desde hace cuánto KMON VIP atiende a embajadas en Brasilia?",
+              "a": "Desde hace 35 años. Brasilia es nuestra sede desde 1990 y mantenemos contratos con embajadas, consulados y misiones diplomáticas."
+            },
+            {
+              "q": "¿Atendieron el G20 Brasil 2024 en Brasilia?",
+              "a": "Sí. Participamos en la operación del G20 con una flota dedicada a delegaciones internacionales y autoridades."
+            },
+            {
+              "q": "¿Los conductores están formados en protocolo internacional?",
+              "a": "Sí. Formación continua en protocolo diplomático, ceremonial, recepción y atención bilingüe."
+            }
+          ]
+        }
+      },
+      "eventos-e-congressos": {
+        "brasilia": {
+          "hook": "Transporte para Eventos y Congresos en Brasilia",
+          "meta": {
+            "title": "Transporte para Eventos y Congresos en Brasilia",
+            "description": "Flota dedicada con vans, sedanes, SUV y autobuses ejecutivos para eventos, congresos y convenciones en Brasilia. Coordinación completa de movilidad.",
+            "keywords": [
+              "transporte para eventos Brasilia",
+              "transporte para congreso Brasilia",
+              "flota para evento corporativo DF",
+              "transporte Centro de Convenciones Ulysses Guimarães",
+              "transporte para ponentes Brasilia"
+            ]
+          },
+          "intro": "En Brasilia, KMON VIP estructura operaciones completas de movilidad para eventos, congresos y convenciones, incluidas cumbres internacionales como el G20 2024. Coordinamos una flota mixta (vans, sedanes, SUV y autobuses) con planificación logística, recepción de ponentes, traslado del personal y cobertura en el Centro de Convenciones Ulysses Guimarães y demás espacios.",
+          "bullets": [
+            "Flota mixta coordinada (vans, sedanes, SUV, autobuses)",
+            "Cobertura en el Centro de Convenciones Ulysses Guimarães",
+            "Atención a ponentes y VIP",
+            "Operación simultánea para grandes eventos"
+          ],
+          "faqs": [
+            {
+              "q": "¿Atienden el Centro de Convenciones Ulysses Guimarães?",
+              "a": "Sí. Operación dedicada a eventos en el Ulysses Guimarães y en otros centros de convenciones y hoteles de Brasilia."
+            },
+            {
+              "q": "¿Es posible contratar una flota dedicada para el personal y los ponentes?",
+              "a": "Sí. Estructuramos una flota mixta —vans/autobuses para el personal, sedanes/SUV para ponentes y VIP— bajo una coordinación única."
+            },
+            {
+              "q": "¿Han atendido grandes eventos en Brasilia?",
+              "a": "Sí. Participamos en el G20 Brasil 2024 y en diversos congresos, cumbres y eventos corporativos en la capital."
+            }
+          ]
+        }
+      }
+    }
+  },
+  "cityTexts": {
+    "brasilia": {
+      "shortName": "Brasilia",
+      "hook": "Transporte Ejecutivo en Brasilia — 35 Años Atendiendo al Sector Público y Diplomático"
+    },
+    "sao-paulo": {
+      "shortName": "São Paulo",
+      "hook": "Transporte Ejecutivo en São Paulo — Atención Corporativa y Financiera"
+    },
+    "rio-de-janeiro": {
+      "shortName": "Río",
+      "hook": "Transporte Ejecutivo en Río de Janeiro — Eventos, Autoridades y Turismo Premium"
+    },
+    "belo-horizonte": {
+      "shortName": "BH",
+      "hook": "Transporte Ejecutivo en Belo Horizonte — Atención Corporativa en Minas Gerais"
+    },
+    "manaus": {
+      "shortName": "Manaos",
+      "hook": "Transporte Ejecutivo en Manaos — Operación Ejecutiva en la Región Norte"
+    },
+    "belem": {
+      "shortName": "Belém",
+      "hook": "Transporte Ejecutivo en Belém — Ciudad Estratégica para Grandes Operaciones"
+    }
   }
 }

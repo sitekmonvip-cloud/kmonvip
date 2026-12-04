@@ -755,5 +755,18 @@
       "manaus": "Manaus",
       "belem": "Belém"
     }
+  },
+  "servicePages": {
+    "labels": {
+      "standard": "O padrão KMON VIP",
+      "citiesHeading": "Cidades onde atendemos",
+      "otherSolutions": "Outras soluções",
+      "faqHeading": "Perguntas Frequentes",
+      "ctaSubtitle": "Fale com a equipe KMON VIP e estruture sua próxima operação.",
+      "crossCtaSubtitle": "A equipe KMON VIP atende 24 horas com cobertura local.",
+      "otherServicesIn": "Outros serviços em {city}",
+      "imageAltCity": "{service} em {city}",
+      "seeAlso": "Veja também"
+    }
   }
 }
