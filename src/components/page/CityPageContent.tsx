@@ -1,3 +1,4 @@
+import { getLocale, getTranslations } from "next-intl/server";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
@@ -8,19 +9,28 @@ import RelatedLinks from "./RelatedLinks";
 import PageCTA from "./PageCTA";
 import JsonLd from "@/components/seo/JsonLd";
 import { citySchema } from "@/components/seo/schemas";
-import { services, cities, serviceCityHref, type City } from "@/lib/seo/constants";
+import { serviceCityHref } from "@/lib/seo/constants";
+import { getCityViews, getServiceViews } from "@/lib/seo/localized";
+import type { Locale } from "@/i18n/routing";
 
-type Props = { city: City };
+type Props = { slug: string };
 
-export default function CityPageContent({ city }: Props) {
-  const serviceLinks = services.map((s) => ({
+export default async function CityPageContent({ slug }: Props) {
+  const locale = (await getLocale()) as Locale;
+  const t = await getTranslations("cityPages.labels");
+  const tp = await getTranslations("pageShared");
+  const ta = await getTranslations("atuacao");
+  const [allServices, allCities] = await Promise.all([getServiceViews(locale), getCityViews(locale)]);
+  const city = allCities.find((c) => c.slug === slug)!;
+
+  const serviceLinks = allServices.map((s) => ({
     href: serviceCityHref(s.slug, city.slug, `/servicos/${s.slug}`),
     title: s.name,
     desc: s.hook,
     image: s.image,
   }));
 
-  const otherCities = cities
+  const otherCities = allCities
     .filter((c) => c.slug !== city.slug)
     .slice(0, 3)
     .map((c) => ({
@@ -36,14 +46,14 @@ export default function CityPageContent({ city }: Props) {
       <main className="flex-1">
         <BreadcrumbsNav
           crumbs={[
-            { name: "Início", path: "/" },
-            { name: "Atuação", path: "/atuacao" },
+            { name: tp("home"), path: "/" },
+            { name: ta("crumb"), path: "/atuacao" },
             { name: city.name, path: `/atuacao/${city.slug}` },
           ]}
         />
 
         <PageHero
-          eyebrow={`Atuação — ${city.region}${city.isHQ ? " · Sede" : ""}`}
+          eyebrow={`${t("eyebrow", { region: city.region })}${city.isHQ ? ` · ${tp("hq")}` : ""}`}
           title={city.hook}
           subtitle={city.meta.description}
           image={city.image}
@@ -73,15 +83,15 @@ export default function CityPageContent({ city }: Props) {
           </div>
         </section>
 
-        <RelatedLinks heading={`Soluções em ${city.shortName}`} links={serviceLinks} />
+        <RelatedLinks heading={t("solutionsIn", { city: city.shortName })} links={serviceLinks} />
 
         <FAQ faqs={city.faqs} />
 
-        <RelatedLinks heading="Outras cidades" links={otherCities} />
+        <RelatedLinks heading={t("otherCities")} links={otherCities} />
 
         <PageCTA
-          title={`Solicite cotação em ${city.shortName}`}
-          subtitle="Atendimento 24h pela equipe KMON VIP."
+          title={t("ctaTitle", { city: city.shortName })}
+          subtitle={t("ctaSubtitle")}
         />
 
         {/* JSON-LD LocalBusiness */}

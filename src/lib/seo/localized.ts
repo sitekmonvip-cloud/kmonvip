@@ -15,9 +15,11 @@ import {
   services,
   cities,
   crossPages,
+  fleet,
   type Service,
   type City,
   type CrossPage,
+  type FleetCategory,
 } from "./constants";
 
 export type ServiceView = Service & {
@@ -79,12 +81,64 @@ export async function getCityViews(locale: Locale): Promise<City[]> {
   if (isDefault(locale)) return cities;
   const tc = await getTranslations({ locale, namespace: "atuacao" });
   const tt = await getTranslations({ locale, namespace: "cityTexts" });
-  return cities.map((base) => ({
-    ...base,
-    name: tc.has(`cities.${base.slug}`) ? tc(`cities.${base.slug}`) : base.name,
-    shortName: tt.has(`${base.slug}.shortName`) ? tt(`${base.slug}.shortName`) : base.shortName,
-    hook: tt.has(`${base.slug}.hook`) ? tt(`${base.slug}.hook`) : base.hook,
-  }));
+  return cities.map((base) => {
+    const k = base.slug;
+    const text = (field: "shortName" | "hook" | "intro", fallback: string) =>
+      tt.has(`${k}.${field}`) ? tt(`${k}.${field}`) : fallback;
+    return {
+      ...base,
+      name: tc.has(`cities.${k}`) ? tc(`cities.${k}`) : base.name,
+      shortName: text("shortName", base.shortName),
+      hook: text("hook", base.hook),
+      intro: text("intro", base.intro),
+      meta: tt.has(`${k}.meta.title`)
+        ? {
+            title: tt(`${k}.meta.title`),
+            description: tt(`${k}.meta.description`),
+            keywords: tt.raw(`${k}.meta.keywords`) as string[],
+          }
+        : base.meta,
+      highlights: tt.has(`${k}.highlights`) ? (tt.raw(`${k}.highlights`) as string[]) : base.highlights,
+      faqs: tt.has(`${k}.faqs`) ? (tt.raw(`${k}.faqs`) as City["faqs"]) : base.faqs,
+    };
+  });
+}
+
+export async function getCityView(locale: Locale, slug: string): Promise<City> {
+  const all = await getCityViews(locale);
+  return all.find((c) => c.slug === slug)!;
+}
+
+/** Fleet categories: name and model come from frota.items (shared with the fleet hub); the rest from fleetPages. */
+export async function getFleetViews(locale: Locale): Promise<FleetCategory[]> {
+  if (isDefault(locale)) return fleet;
+  const tf = await getTranslations({ locale, namespace: "frota" });
+  const tp = await getTranslations({ locale, namespace: "fleetPages" });
+  return fleet.map((base) => {
+    const k = `items.${base.slug}`;
+    if (!tp.has(`${k}.hook`)) return base;
+    return {
+      ...base,
+      name: tf.has(`items.${base.slug}.name`) ? tf(`items.${base.slug}.name`) : base.name,
+      hook: tp(`${k}.hook`),
+      meta: {
+        title: tp(`${k}.meta.title`),
+        description: tp(`${k}.meta.description`),
+        keywords: tp.raw(`${k}.meta.keywords`) as string[],
+      },
+      intro: tp(`${k}.intro`),
+      specs: {
+        passengers: tp(`${k}.passengers`),
+        model: tf.has(`items.${base.slug}.model`) ? tf(`items.${base.slug}.model`) : base.specs.model,
+      },
+      features: tp.raw(`${k}.features`) as string[],
+    };
+  });
+}
+
+export async function getFleetView(locale: Locale, slug: string): Promise<FleetCategory> {
+  const all = await getFleetViews(locale);
+  return all.find((f) => f.slug === slug)!;
 }
 
 export async function getCrossView(

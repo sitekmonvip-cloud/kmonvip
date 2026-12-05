@@ -768,5 +768,24 @@
       "imageAltCity": "{service} em {city}",
       "seeAlso": "Veja também"
     }
+  },
+  "fleetPages": {
+    "labels": {
+      "passengersLabel": "Passageiros",
+      "featuresHeading": "Características da frota",
+      "relatedSolutions": "Soluções relacionadas",
+      "otherCategories": "Outras categorias de frota",
+      "ctaTitle": "Cotar {name}",
+      "ctaSubtitle": "Consulte disponibilidade e valores com a equipe KMON VIP."
+    }
+  },
+  "cityPages": {
+    "labels": {
+      "eyebrow": "Atuação — {region}",
+      "solutionsIn": "Soluções em {city}",
+      "otherCities": "Outras cidades",
+      "ctaTitle": "Solicite cotação em {city}",
+      "ctaSubtitle": "Atendimento 24h pela equipe KMON VIP."
+    }
   }
 }

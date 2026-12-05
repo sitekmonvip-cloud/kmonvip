@@ -1433,27 +1433,474 @@
   "cityTexts": {
     "brasilia": {
       "shortName": "Brasília",
-      "hook": "Executive Transportation in Brasília — 35 Years Serving the Public and Diplomatic Sectors"
+      "hook": "Executive Transportation in Brasília — 35 Years Serving the Public and Diplomatic Sectors",
+      "meta": {
+        "title": "Executive Transportation in Brasília — KMON VIP",
+        "description": "Executive, armored and diplomatic transportation in Brasília. 35 years serving embassies, officials, public agencies and corporate events in the Federal District.",
+        "keywords": [
+          "executive transportation Brasília",
+          "executive chauffeur Federal District",
+          "armored transportation Brasília",
+          "diplomatic transportation Brasília",
+          "executive car Brasília",
+          "Brasília JK airport transfer",
+          "embassy transportation Brasília",
+          "corporate transportation Brasília",
+          "VIP transportation Federal District",
+          "executive fleet Brasília",
+          "transportation for officials Federal District",
+          "bilingual chauffeur Brasília",
+          "transportation to the Esplanada dos Ministérios",
+          "transportation to the Planalto Palace",
+          "executive transportation Lago Sul"
+        ]
+      },
+      "intro": "Brasília is KMON VIP's operational headquarters. For 35 years we have served the diplomatic corps, federal officials, public agencies, embassies and the corporate sector in the federal capital. Our fleet — executive, armored and dedicated to delegations — operates 24 hours a day with bilingual chauffeurs trained in executive and diplomatic protocol. We cover every region: the Esplanada dos Ministérios, Hotel Sector, Lago Sul, Lago Norte, Asa Norte, Asa Sul, JK International Airport and Park Way.",
+      "highlights": [
+        "KMON VIP operational headquarters",
+        "Service to the diplomatic corps and embassies",
+        "24-hour coverage across the Federal District",
+        "JK International Airport transfers",
+        "Armored fleet based locally"
+      ],
+      "faqs": [
+        {
+          "q": "Is KMON VIP headquartered in Brasília?",
+          "a": "Yes. Brasília has been our operational base since 1990. We serve embassies, officials, federal agencies and companies in the Federal District every day."
+        },
+        {
+          "q": "Do you serve Brasília International Airport?",
+          "a": "Yes. Executive transfers at JK Airport with gate-side reception, flight monitoring and 24-hour coverage."
+        },
+        {
+          "q": "Is there a local armored fleet in Brasília?",
+          "a": "Yes. We operate an armored fleet permanently based in Brasília, available to officials, executives and diplomats in the Federal District."
+        }
+      ]
     },
     "sao-paulo": {
       "shortName": "São Paulo",
-      "hook": "Executive Transportation in São Paulo — Corporate and Financial Service"
+      "hook": "Executive Transportation in São Paulo — Corporate and Financial Service",
+      "meta": {
+        "title": "Executive Transportation in São Paulo — KMON VIP",
+        "description": "Executive and armored transportation with chauffeur in São Paulo. Service for the financial market, multinationals, corporate events and airport transfers.",
+        "keywords": [
+          "executive transportation São Paulo",
+          "armored transportation São Paulo",
+          "executive chauffeur SP",
+          "executive car São Paulo",
+          "Guarulhos executive transfer",
+          "Congonhas executive transfer",
+          "corporate transportation SP",
+          "transportation to Faria Lima",
+          "transportation to Avenida Paulista",
+          "VIP transportation São Paulo",
+          "executive fleet SP",
+          "transportation for multinationals SP",
+          "transportation to Itaim Bibi",
+          "transportation to Vila Olímpia",
+          "bilingual chauffeur São Paulo"
+        ]
+      },
+      "intro": "In São Paulo, KMON VIP serves executives, multinationals, corporate events and the financial market with executive and armored transportation. Coverage across the main corporate districts — Faria Lima, Itaim Bibi, Vila Olímpia, Berrini, Paulista, Jardins — and at Guarulhos (GRU) and Congonhas (CGH) airports. Premium fleet, trained chauffeurs and bilingual service for meetings, strategic itineraries, events and ongoing operations.",
+      "highlights": [
+        "Coverage of Faria Lima, Paulista, Itaim and Vila Olímpia",
+        "GRU (Guarulhos) and CGH (Congonhas) transfers",
+        "Service for the financial market",
+        "Armored fleet available",
+        "Corporate event operations"
+      ],
+      "faqs": [
+        {
+          "q": "Do you serve Guarulhos and Congonhas airports?",
+          "a": "Yes. Executive transfers with reception at both São Paulo airports, with flight monitoring and bilingual service."
+        },
+        {
+          "q": "Is there an armored fleet in São Paulo?",
+          "a": "Yes. An armored fleet is available in São Paulo for itineraries that require enhanced security."
+        },
+        {
+          "q": "Do you serve the main corporate districts?",
+          "a": "Yes. Full coverage in Faria Lima, Itaim Bibi, Vila Olímpia, Berrini, Paulista, Jardins and other areas of São Paulo."
+        }
+      ]
     },
     "rio-de-janeiro": {
       "shortName": "Rio",
-      "hook": "Executive Transportation in Rio de Janeiro — Events, Authorities and Premium Tourism"
+      "hook": "Executive Transportation in Rio de Janeiro — Events, Authorities and Premium Tourism",
+      "meta": {
+        "title": "Executive Transportation in Rio de Janeiro — KMON VIP",
+        "description": "Executive, armored and VIP transportation in Rio de Janeiro. Service for officials, artists, premium tourism, events and corporate operations in RJ.",
+        "keywords": [
+          "executive transportation Rio de Janeiro",
+          "armored transportation Rio",
+          "executive chauffeur RJ",
+          "executive car Rio",
+          "Galeão executive transfer",
+          "Santos Dumont executive transfer",
+          "VIP transportation Rio de Janeiro",
+          "transportation for artists Rio",
+          "executive tourism Rio",
+          "event transportation Rio",
+          "executive fleet Rio",
+          "transportation to Copacabana",
+          "transportation to Ipanema",
+          "transportation to Barra da Tijuca",
+          "bilingual chauffeur Rio"
+        ]
+      },
+      "intro": "In Rio de Janeiro, KMON VIP runs high-end executive tourism and serves officials, international artists and corporate operations. Coverage at Galeão (GIG) and Santos Dumont (SDU) airports, in the South Zone, Downtown and Barra da Tijuca, and at the city's main hotels and convention centers. Track record at major events such as the 2016 Olympics, the 2014 World Cup, Formula 1 and international tours.",
+      "highlights": [
+        "Galeão (GIG) and Santos Dumont (SDU) transfers",
+        "Coverage of Copacabana, Ipanema, Leblon and Barra",
+        "Service for international artists and celebrities",
+        "Operations at major events (Olympics, F1, World Cup)",
+        "Premium executive tourism"
+      ],
+      "faqs": [
+        {
+          "q": "Do you serve Rio's airports?",
+          "a": "Yes. Executive transfers at Galeão (GIG) and Santos Dumont (SDU), with gate-side reception and 24-hour coverage."
+        },
+        {
+          "q": "Have you served international celebrities and artists in Rio?",
+          "a": "Yes. We have served tours such as The Killers and Red Hot Chili Peppers and personalities such as Mike Tyson, among others."
+        },
+        {
+          "q": "Which areas of Rio do you serve?",
+          "a": "Full coverage of the South Zone (Copacabana, Ipanema, Leblon, Lagoa), Downtown, Barra da Tijuca and the main tourist and corporate hubs."
+        }
+      ]
     },
     "belo-horizonte": {
       "shortName": "BH",
-      "hook": "Executive Transportation in Belo Horizonte — Corporate Service in Minas Gerais"
+      "hook": "Executive Transportation in Belo Horizonte — Corporate Service in Minas Gerais",
+      "meta": {
+        "title": "Executive Transportation in Belo Horizonte — KMON VIP",
+        "description": "Executive transportation with chauffeur in Belo Horizonte. Service for companies, corporate events and strategic itineraries in BH and the metropolitan area.",
+        "keywords": [
+          "executive transportation Belo Horizonte",
+          "executive transportation BH",
+          "executive chauffeur Minas Gerais",
+          "executive car BH",
+          "Confins executive transfer",
+          "corporate transportation Belo Horizonte",
+          "VIP transportation BH",
+          "executive fleet Belo Horizonte",
+          "event transportation BH",
+          "transportation to Savassi",
+          "transportation to Funcionários BH",
+          "bilingual chauffeur BH",
+          "transportation for mining companies",
+          "transportation to FIEMG",
+          "executive transportation Minas"
+        ]
+      },
+      "intro": "In Belo Horizonte, KMON VIP serves companies, corporate events and strategic itineraries with executive transportation and professional chauffeurs. Coverage across the state capital and metropolitan area, with transfers at Confins International Airport (CNF). Service for sectors such as mining, industry and finance, with an executive fleet and flexible operations for meetings, receptions and ongoing operations.",
+      "highlights": [
+        "Confins International Airport (CNF) transfers",
+        "Coverage of BH and the metropolitan area",
+        "Service for the mining and industrial sector",
+        "Corporate event operations",
+        "Professional, trained chauffeurs"
+      ],
+      "faqs": [
+        {
+          "q": "Do you serve Confins Airport?",
+          "a": "Yes. Executive transfers at Tancredo Neves International Airport (Confins/CNF) and Pampulha Airport."
+        },
+        {
+          "q": "Do you serve the BH metropolitan area?",
+          "a": "Yes. Coverage in the capital and the main cities of Greater BH, such as Contagem, Nova Lima and Betim."
+        },
+        {
+          "q": "Do you serve the mining sector?",
+          "a": "Yes. We serve executives and delegations from the mining and industrial sectors, with technical itineraries and field visits."
+        }
+      ]
     },
     "manaus": {
       "shortName": "Manaus",
-      "hook": "Executive Transportation in Manaus — Executive Operation in the North Region"
+      "hook": "Executive Transportation in Manaus — Executive Operation in the North Region",
+      "meta": {
+        "title": "Executive Transportation in Manaus — KMON VIP",
+        "description": "Executive transportation with chauffeur in Manaus. Service for executives, officials and corporate operations in the Industrial Hub and the Amazon.",
+        "keywords": [
+          "executive transportation Manaus",
+          "executive chauffeur Manaus",
+          "executive car Manaus",
+          "Eduardo Gomes executive transfer",
+          "VIP transportation Manaus",
+          "corporate transportation Manaus",
+          "executive fleet Manaus",
+          "transportation to Manaus Industrial Hub",
+          "transportation to the Free Trade Zone",
+          "executive transportation Amazonas",
+          "transportation for officials Manaus",
+          "event transportation Manaus",
+          "bilingual chauffeur Manaus",
+          "executive transportation Amazon",
+          "transportation to Ponta Negra"
+        ]
+      },
+      "intro": "In Manaus, KMON VIP serves executive, corporate and institutional operations with professional executive transportation. Coverage at Eduardo Gomes International Airport, the Manaus Industrial Hub, the Free Trade Zone and the main corporate and hotel districts. Strategic service for the industrial sector, officials on missions in the North region and international visitors.",
+      "highlights": [
+        "Eduardo Gomes International Airport transfers",
+        "Service to the Manaus Industrial Hub",
+        "Coverage of the Free Trade Zone and corporate districts",
+        "Service for the industrial sector",
+        "Operations for missions in the Amazon"
+      ],
+      "faqs": [
+        {
+          "q": "Do you serve the Manaus Industrial Hub?",
+          "a": "Yes. We serve executives and corporate operations at the Industrial Hub and the Manaus Free Trade Zone."
+        },
+        {
+          "q": "Are there transfers at Eduardo Gomes International Airport?",
+          "a": "Yes. Executive transfers with gate-side reception at Manaus International Airport."
+        },
+        {
+          "q": "Do you support operations in the Amazon?",
+          "a": "Yes. We support corporate and institutional missions in the Amazon region with integrated logistics from Manaus."
+        }
+      ]
     },
     "belem": {
       "shortName": "Belém",
-      "hook": "Executive Transportation in Belém — A Strategic City for Large Operations"
+      "hook": "Executive Transportation in Belém — A Strategic City for Large Operations",
+      "meta": {
+        "title": "Executive Transportation in Belém — KMON VIP",
+        "description": "Executive, diplomatic and event transportation in Belém. Service for COP 30 and major international operations in the Amazon.",
+        "keywords": [
+          "executive transportation Belém",
+          "executive chauffeur Belém",
+          "COP 30 transportation Belém",
+          "Belém airport transfer",
+          "VIP transportation Belém",
+          "delegation transportation Belém",
+          "event transportation Belém",
+          "executive fleet Belém",
+          "corporate transportation Belém",
+          "transportation for officials Belém",
+          "executive transportation Pará",
+          "transportation to Hangar Belém",
+          "diplomatic transportation Belém",
+          "transportation Amazon Pará",
+          "transportation to Val de Cans"
+        ]
+      },
+      "intro": "Belém is a strategic city for major international events and corporate operations. KMON VIP serves the capital of Pará with executive, diplomatic and event transportation — including COP 30 and other international summits hosted in the Amazon. Coverage at Val de Cans International Airport, the Hangar Convention Center, the main hotels and throughout the Belém area.",
+      "highlights": [
+        "Service for COP 30 and international summits",
+        "Val de Cans International Airport transfers",
+        "Coverage of the Hangar Convention Center",
+        "Operations for international delegations",
+        "Executive and armored fleet on demand"
+      ],
+      "faqs": [
+        {
+          "q": "Did you serve COP 30 in Belém?",
+          "a": "Yes. We worked at COP 30 with an executive fleet for international delegations and officials on missions in the Amazon."
+        },
+        {
+          "q": "Are there transfers at Val de Cans Airport?",
+          "a": "Yes. Executive transfers with reception at Val de Cans International Airport in Belém."
+        },
+        {
+          "q": "Do you serve events at the Hangar Convention Center?",
+          "a": "Yes. Dedicated operations for events at the Hangar and at other convention centers and hotels in Belém."
+        }
+      ]
+    }
+  },
+  "fleetPages": {
+    "labels": {
+      "passengersLabel": "Passengers",
+      "featuresHeading": "Fleet features",
+      "relatedSolutions": "Related solutions",
+      "otherCategories": "Other fleet categories",
+      "ctaTitle": "Request a quote: {name}",
+      "ctaSubtitle": "Check availability and rates with the KMON VIP team."
+    },
+    "items": {
+      "sedan-executivo": {
+        "hook": "Executive Sedan with Chauffeur — Toyota Corolla or Similar",
+        "meta": {
+          "title": "Executive Sedan with Chauffeur — Rental",
+          "description": "Executive Toyota Corolla sedan or similar with chauffeur, for 1 to 4 passengers. Premium mobility for executives and individual itineraries.",
+          "keywords": [
+            "executive sedan with chauffeur",
+            "executive Toyota Corolla",
+            "executive sedan rental",
+            "executive car Brasília",
+            "executive sedan São Paulo",
+            "VIP sedan with chauffeur",
+            "executive sedan transportation",
+            "corporate sedan",
+            "sedan with chauffeur Rio de Janeiro",
+            "executive sedan Brasília"
+          ]
+        },
+        "intro": "Executive sedans with chauffeur for corporate travel, meetings, client receptions and individual itineraries. Toyota Corolla or similar fleet, with premium finish, air conditioning, uniformed chauffeur and bilingual service.",
+        "passengers": "1 to 4 passengers",
+        "features": [
+          "Premium finish",
+          "Air conditioning",
+          "Wi-Fi available",
+          "Uniformed chauffeur",
+          "Bilingual service"
+        ]
+      },
+      "sedan-blindado": {
+        "hook": "Armored Sedan with Chauffeur — Armored Mercedes-Benz E-Class",
+        "meta": {
+          "title": "Armored Sedan with Chauffeur — Rental",
+          "description": "Armored Mercedes-Benz E-Class sedan or similar with a trained chauffeur. Enhanced security with discretion and executive comfort for 1 to 4 passengers.",
+          "keywords": [
+            "armored sedan with chauffeur",
+            "armored Mercedes E-Class",
+            "armored sedan Brasília",
+            "armored sedan São Paulo",
+            "armored sedan rental",
+            "discreet armored car",
+            "executive armored sedan",
+            "armored car with trained driver",
+            "armored sedan Rio de Janeiro",
+            "armored sedan with driver"
+          ]
+        },
+        "intro": "Armored sedans with a chauffeur trained in defensive and evasive driving. Armored Mercedes-Benz E-Class or similar — enhanced security with absolute discretion and high-end comfort, for executives and officials who demand protection without giving up elegance.",
+        "passengers": "1 to 4 passengers",
+        "features": [
+          "Certified armoring",
+          "Security-trained chauffeur",
+          "Absolute discretion",
+          "Dual-zone air conditioning",
+          "Route planning"
+        ]
+      },
+      "suv-blindado": {
+        "hook": "Armored SUV with Chauffeur — Armored Jeep Commander",
+        "meta": {
+          "title": "Armored SUV with Chauffeur — Rental",
+          "description": "Armored Jeep Commander SUV or similar with a chauffeur trained in defensive driving. For 1 to 4 passengers. Maximum protection for executives, officials and diplomats.",
+          "keywords": [
+            "armored SUV with chauffeur",
+            "armored Jeep Commander",
+            "armored SUV Brasília",
+            "armored SUV São Paulo",
+            "armored SUV rental",
+            "armored vehicle for diplomats",
+            "certified armored SUV",
+            "VIP armored transportation",
+            "armored SUV Rio de Janeiro",
+            "armored SUV with trained chauffeur"
+          ]
+        },
+        "intro": "Armored SUVs with a chauffeur trained in defensive and evasive driving. Armored Jeep Commander or similar — more space and protection for delegations and officials who require enhanced security on high-risk journeys.",
+        "passengers": "1 to 4 passengers",
+        "features": [
+          "Certified armoring",
+          "Security-trained chauffeur",
+          "Secure communications",
+          "Sealed windows",
+          "Route planning"
+        ]
+      },
+      "minivan-executiva": {
+        "hook": "Executive Minivan with Chauffeur — Mercedes-Benz Vito or Similar",
+        "meta": {
+          "title": "Executive Minivan with Chauffeur — Rental",
+          "description": "Executive Mercedes-Benz Vito minivan or similar for 1 to 7 passengers. Comfort and privacy for small groups, VIP transfers and corporate travel.",
+          "keywords": [
+            "executive minivan with chauffeur",
+            "executive Mercedes Vito",
+            "VIP minivan Brasília",
+            "executive minivan rental",
+            "small van with chauffeur",
+            "VIP transfer small group",
+            "corporate minivan",
+            "minivan with chauffeur São Paulo",
+            "executive Vito rental",
+            "executive transportation small group"
+          ]
+        },
+        "intro": "Executive minivans with a professional chauffeur for small groups, VIP transfers, corporate dinners and discreet travel with comfort and privacy. Mercedes-Benz Vito or similar fleet, with executive finish and bilingual service.",
+        "passengers": "1 to 7 passengers",
+        "features": [
+          "Executive finish",
+          "Privacy for groups",
+          "Air conditioning",
+          "Uniformed chauffeur",
+          "Bilingual service"
+        ]
+      },
+      "van-executiva": {
+        "hook": "Executive Mercedes-Benz Sprinter Van — 8 to 15 Passengers",
+        "meta": {
+          "title": "Executive Van with Chauffeur — Mercedes Sprinter",
+          "description": "Executive Mercedes-Benz Sprinter van for 8 to 15 passengers. Premium comfort, Wi-Fi, air conditioning and a professional chauffeur for groups and delegations.",
+          "keywords": [
+            "executive van with chauffeur",
+            "executive Mercedes Sprinter",
+            "executive van rental",
+            "van for groups",
+            "VIP van with chauffeur",
+            "delegation transportation van",
+            "corporate van",
+            "van for event staff",
+            "15-passenger Sprinter",
+            "executive Sprinter rental"
+          ]
+        },
+        "intro": "Executive Mercedes-Benz Sprinter vans with a professional chauffeur for groups, delegations, corporate events and collective transfer operations. Configured for 8 to 15 passengers, with executive finish, air conditioning, Wi-Fi and comfortable seats.",
+        "passengers": "8 to 15 passengers",
+        "features": [
+          "Executive finish",
+          "On-board Wi-Fi",
+          "Air conditioning",
+          "Reclining seats",
+          "Luggage compartment"
+        ]
+      },
+      "onibus-premium": {
+        "hook": "Premium Executive Bus — 30 to 50 Passengers",
+        "meta": {
+          "title": "Premium Executive Bus with Driver — Rental",
+          "description": "Premium executive bus for 30 to 50 passengers. Reclining seats, air conditioning and a professional driver for congresses and delegations.",
+          "keywords": [
+            "executive bus with driver",
+            "premium bus for events",
+            "executive bus rental",
+            "Marcopolo Paradiso rental",
+            "bus for congress",
+            "bus for delegation",
+            "VIP bus",
+            "corporate bus",
+            "50-passenger bus",
+            "bus for staff"
+          ]
+        },
+        "intro": "Premium executive buses for congresses, delegations, entourages and large-volume operations. Marcopolo Paradiso or similar fleet, with reclining seats, air conditioning, audio and a premium comfort standard for 30 to 50 passengers.",
+        "passengers": "30 to 50 passengers",
+        "features": [
+          "Reclining seats",
+          "Central air conditioning",
+          "Audio and microphone system",
+          "Large luggage compartment",
+          "On-board restroom"
+        ]
+      }
+    }
+  },
+  "cityPages": {
+    "labels": {
+      "eyebrow": "Coverage — {region}",
+      "solutionsIn": "Solutions in {city}",
+      "otherCities": "Other cities",
+      "ctaTitle": "Request a quote in {city}",
+      "ctaSubtitle": "24-hour service from the KMON VIP team."
     }
   }
 }

@@ -20,6 +20,22 @@ const SERVICE_PAGE_PATHS = [
   "/servicos/transporte-diplomatico/brasilia",
   "/servicos/eventos-e-congressos/brasilia",
 ];
+const FLEET_PAGE_PATHS = [
+  "/frota/sedan-executivo",
+  "/frota/sedan-blindado",
+  "/frota/suv-blindado",
+  "/frota/minivan-executiva",
+  "/frota/van-executiva",
+  "/frota/onibus-premium",
+];
+const CITY_PAGE_PATHS = [
+  "/atuacao/brasilia",
+  "/atuacao/sao-paulo",
+  "/atuacao/rio-de-janeiro",
+  "/atuacao/belo-horizonte",
+  "/atuacao/manaus",
+  "/atuacao/belem",
+];
 
 // Single source of truth for which locales have real, reviewed translated
 // content per path. Absence of a path here means only the default locale
@@ -47,6 +63,10 @@ export const INDEXABLE_LOCALES_BY_PATH: Record<string, readonly Locale[]> = {
   // (all 98 page/locale combinations return 200 with no Portuguese left in the visible text);
   // ja/zh stay noindex until a human reviews them.
   ...Object.fromEntries(SERVICE_PAGE_PATHS.map((path) => [path, VERIFIED_LOCALES])),
+  // Fleet pages (6) and city pages (6): same rule. Verified in pt/en/es/de/fr (all 84 page/locale
+  // combinations return 200 with no Portuguese left in the visible text, meta description included);
+  // ja/zh stay noindex until a human reviews them.
+  ...Object.fromEntries([...FLEET_PAGE_PATHS, ...CITY_PAGE_PATHS].map((path) => [path, VERIFIED_LOCALES])),
 };
 
 export function getIndexableLocales(path: string): readonly Locale[] {

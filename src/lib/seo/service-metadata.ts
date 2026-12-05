@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import type { Locale } from "@/i18n/routing";
 import { buildMetadata } from "./metadata";
-import { getServiceView, getCrossView } from "./localized";
+import { getServiceView, getCrossView, getFleetView, getCityView } from "./localized";
 
 type Params = { params: Promise<{ locale: string }> };
 
@@ -32,6 +32,38 @@ export function crossMetadata(serviceSlug: string, citySlug: string) {
       description: cross.meta.description,
       path: `/servicos/${serviceSlug}/${citySlug}`,
       keywords: cross.meta.keywords,
+    });
+  };
+}
+
+/** generateMetadata for /frota/<slug>. */
+export function fleetMetadata(slug: string) {
+  return async ({ params }: Params): Promise<Metadata> => {
+    const locale = (await params).locale as Locale;
+    const item = await getFleetView(locale, slug);
+    return buildMetadata({
+      locale,
+      title: item.meta.title,
+      description: item.meta.description,
+      path: `/frota/${slug}`,
+      image: item.image,
+      keywords: item.meta.keywords,
+    });
+  };
+}
+
+/** generateMetadata for /atuacao/<slug>. */
+export function cityMetadata(slug: string) {
+  return async ({ params }: Params): Promise<Metadata> => {
+    const locale = (await params).locale as Locale;
+    const city = await getCityView(locale, slug);
+    return buildMetadata({
+      locale,
+      title: city.meta.title,
+      description: city.meta.description,
+      path: `/atuacao/${slug}`,
+      image: city.image,
+      keywords: city.meta.keywords,
     });
   };
 }

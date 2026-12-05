@@ -1,17 +1,12 @@
-import { localizedMetadata } from "@/lib/seo/metadata";
-import { cities } from "@/lib/seo/constants";
+import { setRequestLocale } from "next-intl/server";
 import CityPageContent from "@/components/page/CityPageContent";
+import { cityMetadata } from "@/lib/seo/service-metadata";
+import type { Locale } from "@/i18n/routing";
 
-const city = cities.find((c) => c.slug === "rio-de-janeiro")!;
+export const generateMetadata = cityMetadata("rio-de-janeiro");
 
-export const generateMetadata = localizedMetadata({
-  title: city.meta.title,
-  description: city.meta.description,
-  path: `/atuacao/${city.slug}`,
-  image: city.image,
-  keywords: city.meta.keywords,
-});
-
-export default function Page() {
-  return <CityPageContent city={city} />;
+export default async function Page({ params }: { params: Promise<{ locale: Locale }> }) {
+  const { locale } = await params;
+  setRequestLocale(locale);
+  return <CityPageContent slug="rio-de-janeiro" />;
 }
