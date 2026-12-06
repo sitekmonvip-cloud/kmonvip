@@ -1902,5 +1902,375 @@
       "ctaTitle": "Request a quote in {city}",
       "ctaSubtitle": "24-hour service from the KMON VIP team."
     }
+  },
+  "gpSaoPaulo": {
+    "meta": {
+      "title": "Official Armored Transport — São Paulo GP 2026",
+      "description": "Official armored transport for the São Paulo Grand Prix, November 6–8, 2026, at Interlagos. Armored sedans and SUVs with a trained chauffeur.",
+      "keywords": [
+        "official transport São Paulo GP",
+        "armored transport São Paulo GP",
+        "armored car with chauffeur Interlagos",
+        "Formula 1 transport São Paulo 2026",
+        "chauffeur Interlagos"
+      ]
+    },
+    "crumbEvents": "Events & Conferences",
+    "crumbGp": "São Paulo GP",
+    "heroImgAlt": "Black armored sedan at night next to the grandstand of a race track",
+    "heroEyebrow1": "Official transport",
+    "heroEyebrow2": "São Paulo GP 2026",
+    "h1": "Official <em>armored</em> transport for the São Paulo GP",
+    "lead": "Armored sedans and SUVs with a chauffeur trained in defensive and evasive driving. From your hotel or the airport to Interlagos and back, on all three days of the event.",
+    "ctaQuote": "Request a quote",
+    "ctaWhatsApp": "Talk on WhatsApp",
+    "dateLine": "November 6 — 8, 2026 · José Carlos Pace Racetrack, Interlagos",
+    "facts": [
+      {
+        "title": "Armored only",
+        "desc": "Armored sedans and SUVs, with a trained chauffeur."
+      },
+      {
+        "title": "24-hour operation",
+        "desc": "Support throughout the entire GP weekend."
+      },
+      {
+        "title": "Planned route",
+        "desc": "Routes and schedules designed around event traffic."
+      }
+    ],
+    "fleet": {
+      "eyebrow": "The weekend fleet",
+      "title": "Two models, both armored",
+      "lead": "Choose the vehicle in your quote, or ask for our recommendation based on the number of passengers and your schedule.",
+      "items": [
+        {
+          "name": "Armored Sedan",
+          "model": "Mercedes-Benz E-Class Armored or similar",
+          "pax": "1 to 4 passengers",
+          "alt": "Black armored Mercedes-Benz E-Class",
+          "desc": "Armored sedan with chauffeur for itineraries that demand enhanced security with discretion and executive comfort."
+        },
+        {
+          "name": "Armored SUV",
+          "model": "Jeep Commander Armored or similar",
+          "pax": "1 to 4 passengers",
+          "alt": "Armored Jeep Commander",
+          "desc": "Armored SUV with chauffeur for officials, diplomats and executives who demand enhanced protection and more capacity."
+        }
+      ]
+    },
+    "how": {
+      "eyebrow": "How it works",
+      "title": "On GP weekend, the whole city heads to Interlagos",
+      "lead": "That is why we arrange everything beforehand: schedules, routes and meeting points.",
+      "steps": [
+        {
+          "title": "Quote",
+          "desc": "You tell us the days, the number of passengers and where you start: hotel, address or airport."
+        },
+        {
+          "title": "Route planning",
+          "desc": "We set schedules and routes taking weekend traffic and the event's drop-off points into account."
+        },
+        {
+          "title": "On the day",
+          "desc": "A chauffeur trained in defensive and evasive driving, with the armored vehicle at your disposal for the contracted period."
+        },
+        {
+          "title": "Return",
+          "desc": "We pick you up at the agreed point at the racetrack exit and take you to your destination."
+        }
+      ]
+    },
+    "schedule": {
+      "eyebrow": "Schedule",
+      "title": "The weekend at Interlagos",
+      "days": [
+        {
+          "day": "Friday",
+          "date": "Nov 6",
+          "items": [
+            {
+              "name": "Free Practice 1",
+              "time": "12:30"
+            },
+            {
+              "name": "Free Practice 2",
+              "time": "16:00"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "date": "Nov 7",
+          "items": [
+            {
+              "name": "Free Practice 3",
+              "time": "11:30"
+            },
+            {
+              "name": "Qualifying",
+              "time": "15:00"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "date": "Nov 8",
+          "items": [
+            {
+              "name": "Race",
+              "time": "14:00"
+            }
+          ]
+        }
+      ],
+      "note": "Brasília time, subject to change by the event organizers."
+    },
+    "quote": {
+      "eyebrow": "Quote",
+      "title": "Book official armored transport",
+      "lead": "Fill in the form and we will get back to you with a proposal. If you prefer, talk to the team on WhatsApp, 24 hours a day.",
+      "chauffeurAlt": "Chauffeur opening the rear door of an armored SUV",
+      "bullets": [
+        "Reception at Guarulhos (GRU) and Congonhas (CGH)",
+        "Hire by the day, by the trip or for the whole weekend",
+        "Escort available on request"
+      ]
+    },
+    "faq": {
+      "heading": "Frequently asked questions",
+      "items": [
+        {
+          "q": "Are all vehicles in this operation armored?",
+          "a": "Yes. At the São Paulo GP we serve with armored vehicles only: the Mercedes-Benz E-Class Armored sedan or the Jeep Commander Armored SUV, or similar, always with a chauffeur trained in defensive and evasive driving."
+        },
+        {
+          "q": "Does the car enter the Interlagos racetrack?",
+          "a": "Vehicle access to the racetrack follows the event organizers' rules. We plan pick-up and drop-off at the points defined for your access and agree with you on the meeting point at the exit."
+        },
+        {
+          "q": "Do you serve guests arriving at Guarulhos and Congonhas airports?",
+          "a": "Yes. We provide reception at Guarulhos (GRU) and Congonhas (CGH), with flight monitoring, and continue to your hotel or straight to Interlagos."
+        },
+        {
+          "q": "Can I hire for just one day of the weekend?",
+          "a": "Yes. You can hire by the day, by the trip or for the entire weekend. The quote is based on the days, the times and the vehicle you choose."
+        },
+        {
+          "q": "How far in advance should I book?",
+          "a": "GP weekend is a period of high demand in São Paulo. We recommend requesting your quote as early as possible to secure the vehicle and the times you want."
+        }
+      ]
+    },
+    "footerLine": "KMON VIP · Official transport of the São Paulo GP 2026",
+    "schemaServiceName": "Official armored transport for the São Paulo GP 2026",
+    "schemaServiceType": "Armored transport with chauffeur"
+  },
+  "gpQuoteForm": {
+    "whatsappMessage": "Hello! I came through the KMON VIP website and would like a quote for the official armored transport for the São Paulo GP (November 6–8).",
+    "labels": {
+      "fullName": "Full name",
+      "whatsapp": "WhatsApp",
+      "email": "Email",
+      "company": "Company",
+      "optional": "(optional)",
+      "days": "Event days",
+      "vehicle": "Armored vehicle",
+      "passengers": "Passengers",
+      "pickup": "Pickup",
+      "notes": "Notes"
+    },
+    "placeholders": {
+      "phone": "(11) 90000-0000",
+      "pickup": "Hotel, address or airport",
+      "notes": "Times, ticket section, passenger's language, escort…"
+    },
+    "days": {
+      "fri": "Friday, Nov 6",
+      "sat": "Saturday, Nov 7",
+      "sun": "Sunday, Nov 8"
+    },
+    "vehicles": {
+      "sedan": "Armored sedan",
+      "suv": "Armored SUV",
+      "recommend": "Recommend the best one for me"
+    },
+    "passengers": {
+      "1": "1",
+      "2": "2",
+      "3": "3",
+      "4": "4",
+      "5plus": "5 or more (more than one vehicle)"
+    },
+    "errors": {
+      "fullName": "Please enter your name.",
+      "phone": "Please enter a phone number with area code.",
+      "email": "Please enter a valid email address.",
+      "days": "Choose at least one day.",
+      "pickup": "Please enter the hotel, address or airport."
+    },
+    "success": {
+      "title": "Request received",
+      "text": "Our team will get back to you with a proposal through the WhatsApp number or email you provided. If you would rather move faster, talk to a consultant now.",
+      "whatsapp": "Talk on WhatsApp"
+    },
+    "submitError": "We could not send your request right now. Please try again or reach us directly on WhatsApp.",
+    "sending": "Sending…",
+    "submit": "Request a quote",
+    "whatsappAlt": "I prefer WhatsApp",
+    "privacy": "Your data is used only to respond to this quote request."
+  },
+  "pousadaInacia": {
+    "meta": {
+      "title": "Pousada Inácia — Official Transport in the Chapada",
+      "description": "Official transport for Pousada Inácia. Executive fleet with chauffeur to Alto Paraíso de Goiás and 4x4 vehicles for the waterfalls of the Chapada dos Veadeiros.",
+      "keywords": [
+        "Pousada Inácia transport",
+        "Chapada dos Veadeiros transfer",
+        "Brasília Alto Paraíso transfer",
+        "Goiânia Chapada dos Veadeiros transfer",
+        "4x4 tour Chapada dos Veadeiros",
+        "executive transfer Alto Paraíso de Goiás",
+        "private chauffeur Chapada dos Veadeiros",
+        "Salto do Rio Preto tour"
+      ]
+    },
+    "whatsappMessage": "Hello! I came through the KMON VIP website and would like information about transport to Pousada Inácia, in the Chapada dos Veadeiros.",
+    "ctaWhatsApp": "Talk on WhatsApp",
+    "ctaQuote": "Request a quote",
+    "crumb": "Pousada Inácia",
+    "hero": {
+      "imgAlt": "KMON VIP fleet at the entrance of Pousada Inácia, in the Chapada dos Veadeiros, at sunset",
+      "eyebrow": "Official transport · Pousada Inácia",
+      "h1a": "An arrival worthy",
+      "h1b": "of the Chapada dos Veadeiros.",
+      "lead": "Executive fleet with chauffeur to Pousada Inácia and 4x4 vehicles for the waterfalls. All you have to do is look out the window."
+    },
+    "band": {
+      "logoAlt": "Pousada Inácia",
+      "text": "<b>KMON VIP</b> is the official transport of <b>Pousada Inácia</b> — Alto Paraíso de Goiás, Chapada dos Veadeiros."
+    },
+    "landscape": {
+      "eyebrow": "The landscape",
+      "title": "One of the most beautiful places in Brazil.",
+      "lead": "Emerald waters, falls that plunge dozens of meters and viewpoints that open up the entire valley. All of it a few kilometers from Pousada Inácia — at whatever pace you like.",
+      "items": [
+        {
+          "alt": "Salto do Rio Preto falling in two streams in the Chapada dos Veadeiros National Park",
+          "title": "Salto do Rio Preto",
+          "caption": "Two falls side by side, inside the National Park."
+        },
+        {
+          "alt": "Emerald pool of the Santa Bárbara waterfall, in the Chapada dos Veadeiros",
+          "title": "Santa Bárbara",
+          "caption": "The bluest water in the Chapada, in a pool all your own."
+        },
+        {
+          "alt": "Mirante da Janela, with the rock framing the valley and the waterfalls of the Chapada dos Veadeiros",
+          "title": "Mirante da Janela",
+          "caption": "The rock opens and the whole valley appears."
+        }
+      ]
+    },
+    "experience": {
+      "eyebrow": "The experience",
+      "title": "Comfort from the first kilometer to the last.",
+      "items": [
+        {
+          "title": "Executive fleet",
+          "desc": "Sedans, SUVs and vans with space, climate control and silence. The kind of car where the hours pass without you noticing."
+        },
+        {
+          "title": "Dedicated chauffeur",
+          "desc": "A professional who knows the region and takes care of the luggage, the stops and the schedule. You don't have to worry about a thing."
+        },
+        {
+          "title": "From wherever you are",
+          "desc": "We pick you up in Brasília, in Goiânia or at the airport where you land. The car is there when you arrive."
+        }
+      ]
+    },
+    "destination": {
+      "eyebrow": "The destination",
+      "title": "Pousada Inácia",
+      "imgAlt": "Pool and main house of Pousada Inácia, surrounded by native cerrado forest",
+      "p1": "Ten suites on Fazenda Almécegas, at the point where the river descends in a sequence of waterfalls that made the region famous.",
+      "p2": "A pool facing the native forest, a spa, and L’Alcofa serving signature cuisine with cerrado ingredients. Five stars in the heart of the Chapada.",
+      "p3a": "You take care of the booking.",
+      "p3b": "We take care of getting you there.",
+      "link": "Visit Pousada Inácia"
+    },
+    "offroad": {
+      "eyebrow": "4x4 tours",
+      "title": "The most beautiful waterfalls lie at the end of dirt roads.",
+      "p1": "Our 4x4 fleet takes you to them — with a chauffeur who knows the access, the best time for the light and the best way back.",
+      "p2": "You step out of the car ready for the trail.",
+      "img1Alt": "KMON VIP Toyota Hilux 4x4 on a dirt road in the Chapada dos Veadeiros",
+      "img2Alt": "Toyota Hilux 4x4 parked in front of the rock formations of the Chapada dos Veadeiros",
+      "bullets": [
+        "Full-day and half-day tours, departing straight from the pousada",
+        "Chauffeur with local knowledge of the trails and access roads",
+        "Itineraries arranged together with the Inácia team",
+        "Vehicles prepared for dirt roads and mountain terrain"
+      ]
+    },
+    "departures": {
+      "eyebrow": "Departures",
+      "title": "From wherever you prefer to leave.",
+      "lead": "Most guests arrive by plane and take the car right at arrivals. If you are coming from another city or prefer a different meeting point, we will arrange it with you.",
+      "items": [
+        {
+          "origin": "Brasília",
+          "time": "≈ 3 h drive",
+          "desc": "From the airport, the hotel or wherever you prefer. The departure most used by those arriving by plane."
+        },
+        {
+          "origin": "Goiânia",
+          "time": "≈ 5.5 h drive",
+          "desc": "From Santa Genoveva airport or any point in the city, with planned stops along the way."
+        }
+      ]
+    },
+    "band2": {
+      "title": "Already have dates booked at Inácia?",
+      "lead": "Send us the date and where you are leaving from. We reply with the vehicle, the time and the price — no long form, no waiting."
+    },
+    "faq": {
+      "heading": "Frequently asked questions",
+      "items": [
+        {
+          "q": "I'm not from Brasília or Goiânia. Do you still serve me?",
+          "a": "Yes — that is the case for most guests. You fly into Brasília or Goiânia and the car is already waiting at arrivals, timed to your flight. If you prefer another meeting point, we will arrange it with you."
+        },
+        {
+          "q": "Do you pick up at the airport?",
+          "a": "Yes. The chauffeur waits at arrivals with a name sign and goes straight to Alto Paraíso. We set the time based on your flight."
+        },
+        {
+          "q": "How many people fit?",
+          "a": "Executive sedans and SUVs for up to 4 passengers, minivans and vans for larger groups, and convoys when the group needs more than one car. Tell us how many you are and we will put the configuration together."
+        },
+        {
+          "q": "Can I book just the outbound trip, or just the return?",
+          "a": "Yes. Many guests drive their own car there and come back with us, or the other way around. We also operate only the return from the pousada to the airport, with a schedule calculated so you can board without rushing."
+        },
+        {
+          "q": "Is the 4x4 tour required along with the transport?",
+          "a": "No. They are independent services. You can book only the transport, only the tours during your stay, or both — the most popular choice, since it means you need no car of your own for the entire trip."
+        },
+        {
+          "q": "How does booking work?",
+          "a": "Talk to us on WhatsApp or send a quote request with your dates. We confirm availability, vehicle and price in writing before any payment. In high season, the sooner the better."
+        }
+      ]
+    },
+    "final": {
+      "eyebrow": "Chapada dos Veadeiros",
+      "title1": "The Chapada awaits you.",
+      "title2": "We will get you there.",
+      "lead": "Official transport of Pousada Inácia, with an executive fleet and 4x4 vehicles for the waterfalls."
+    }
   }
 }

@@ -787,5 +787,375 @@
       "ctaTitle": "Solicite cotação em {city}",
       "ctaSubtitle": "Atendimento 24h pela equipe KMON VIP."
     }
+  },
+  "gpSaoPaulo": {
+    "meta": {
+      "title": "Transporte Oficial Blindado — GP de São Paulo 2026",
+      "description": "Transporte oficial blindado para o GP de São Paulo, de 6 a 8 de novembro de 2026, em Interlagos. Sedans e SUVs blindados com motorista treinado.",
+      "keywords": [
+        "transporte oficial GP São Paulo",
+        "transporte blindado GP São Paulo",
+        "carro blindado com motorista Interlagos",
+        "transporte Fórmula 1 São Paulo 2026",
+        "motorista Interlagos"
+      ]
+    },
+    "crumbEvents": "Eventos & Congressos",
+    "crumbGp": "GP de São Paulo",
+    "heroImgAlt": "Sedan blindado preto à noite ao lado da arquibancada de um autódromo",
+    "heroEyebrow1": "Transporte oficial",
+    "heroEyebrow2": "GP de São Paulo 2026",
+    "h1": "Transporte oficial <em>blindado</em> para o GP de São Paulo",
+    "lead": "Sedans e SUVs blindados com motorista treinado em direção defensiva e evasiva. Do hotel ou do aeroporto até Interlagos e de volta, nos três dias do evento.",
+    "ctaQuote": "Solicitar cotação",
+    "ctaWhatsApp": "Falar no WhatsApp",
+    "dateLine": "6 — 8 de novembro de 2026 · Autódromo José Carlos Pace, Interlagos",
+    "facts": [
+      {
+        "title": "Somente blindados",
+        "desc": "Sedans e SUVs blindados, com motorista treinado."
+      },
+      {
+        "title": "Operação 24h",
+        "desc": "Suporte durante todo o fim de semana do GP."
+      },
+      {
+        "title": "Rota planejada",
+        "desc": "Trajetos e horários pensados para o trânsito do evento."
+      }
+    ],
+    "fleet": {
+      "eyebrow": "Frota do fim de semana",
+      "title": "Dois modelos, ambos blindados",
+      "lead": "Escolha o veículo na cotação ou peça nossa indicação conforme o número de passageiros e a agenda.",
+      "items": [
+        {
+          "name": "Sedan blindado",
+          "model": "Mercedes-Benz Classe E Blindado ou similar",
+          "pax": "1 a 4 passageiros",
+          "alt": "Mercedes-Benz Classe E blindado preto",
+          "desc": "Sedan blindado com motorista para agendas que exigem segurança elevada com discrição e conforto executivo."
+        },
+        {
+          "name": "SUV blindado",
+          "model": "Jeep Commander Blindado ou similar",
+          "pax": "1 a 4 passageiros",
+          "alt": "Jeep Commander blindado",
+          "desc": "SUV blindado com motorista para autoridades, diplomatas e executivos que exigem proteção elevada e maior capacidade."
+        }
+      ]
+    },
+    "how": {
+      "eyebrow": "Como funciona",
+      "title": "No fim de semana do GP, a cidade inteira vai para Interlagos",
+      "lead": "Por isso combinamos tudo antes: horários, trajetos e pontos de encontro.",
+      "steps": [
+        {
+          "title": "Cotação",
+          "desc": "Você informa os dias, o número de passageiros e de onde sai: hotel, endereço ou aeroporto."
+        },
+        {
+          "title": "Planejamento de rota",
+          "desc": "Definimos horários e trajetos considerando o trânsito do fim de semana e os pontos de embarque do evento."
+        },
+        {
+          "title": "No dia",
+          "desc": "Motorista treinado em direção defensiva e evasiva, com o veículo blindado à disposição no período contratado."
+        },
+        {
+          "title": "Retorno",
+          "desc": "Buscamos você no ponto combinado na saída do autódromo e levamos ao destino."
+        }
+      ]
+    },
+    "schedule": {
+      "eyebrow": "Programação",
+      "title": "O fim de semana em Interlagos",
+      "days": [
+        {
+          "day": "Sexta",
+          "date": "6 nov",
+          "items": [
+            {
+              "name": "Treino livre 1",
+              "time": "12h30"
+            },
+            {
+              "name": "Treino livre 2",
+              "time": "16h"
+            }
+          ]
+        },
+        {
+          "day": "Sábado",
+          "date": "7 nov",
+          "items": [
+            {
+              "name": "Treino livre 3",
+              "time": "11h30"
+            },
+            {
+              "name": "Classificação",
+              "time": "15h"
+            }
+          ]
+        },
+        {
+          "day": "Domingo",
+          "date": "8 nov",
+          "items": [
+            {
+              "name": "Corrida",
+              "time": "14h"
+            }
+          ]
+        }
+      ],
+      "note": "Horários de Brasília, sujeitos a alteração pela organização do evento."
+    },
+    "quote": {
+      "eyebrow": "Cotação",
+      "title": "Reserve o transporte oficial blindado",
+      "lead": "Preencha o formulário e retornamos com a proposta. Se preferir, fale com a equipe pelo WhatsApp, 24 horas.",
+      "chauffeurAlt": "Motorista abrindo a porta traseira de um SUV blindado",
+      "bullets": [
+        "Receptivo em Guarulhos (GRU) e Congonhas (CGH)",
+        "Contratação por dia, por trecho ou para o fim de semana",
+        "Escolta disponível sob demanda"
+      ]
+    },
+    "faq": {
+      "heading": "Perguntas frequentes",
+      "items": [
+        {
+          "q": "Todos os veículos desta operação são blindados?",
+          "a": "Sim. No GP de São Paulo atendemos somente com veículos blindados: sedan Mercedes-Benz Classe E Blindado ou SUV Jeep Commander Blindado, ou similares, sempre com motorista treinado em direção defensiva e evasiva."
+        },
+        {
+          "q": "O carro entra no autódromo de Interlagos?",
+          "a": "O acesso de veículos ao autódromo segue as regras da organização do evento. Planejamos o embarque e o desembarque nos pontos definidos para o seu acesso e combinamos com você o ponto de encontro na saída."
+        },
+        {
+          "q": "Atendem quem chega pelos aeroportos de Guarulhos e Congonhas?",
+          "a": "Sim. Fazemos o receptivo em Guarulhos (GRU) e Congonhas (CGH), com monitoramento do voo, e seguimos para o hotel ou direto para Interlagos."
+        },
+        {
+          "q": "Posso contratar só um dia do fim de semana?",
+          "a": "Sim. A contratação pode ser por dia, por trecho ou para o fim de semana inteiro. A cotação é feita conforme os dias, os horários e o veículo escolhido."
+        },
+        {
+          "q": "Com quanto tempo de antecedência devo reservar?",
+          "a": "O fim de semana do GP é de alta demanda em São Paulo. Recomendamos solicitar a cotação o quanto antes para garantir o veículo e os horários desejados."
+        }
+      ]
+    },
+    "footerLine": "KMON VIP · Transporte oficial do GP de São Paulo 2026",
+    "schemaServiceName": "Transporte oficial blindado para o GP de São Paulo 2026",
+    "schemaServiceType": "Transporte blindado com motorista"
+  },
+  "gpQuoteForm": {
+    "whatsappMessage": "Olá! Vim pelo site da KMON VIP e quero cotar o transporte oficial blindado para o GP de São Paulo (6 a 8 de novembro).",
+    "labels": {
+      "fullName": "Nome completo",
+      "whatsapp": "WhatsApp",
+      "email": "E-mail",
+      "company": "Empresa",
+      "optional": "(opcional)",
+      "days": "Dias do evento",
+      "vehicle": "Veículo blindado",
+      "passengers": "Passageiros",
+      "pickup": "Embarque",
+      "notes": "Observações"
+    },
+    "placeholders": {
+      "phone": "(11) 90000-0000",
+      "pickup": "Hotel, endereço ou aeroporto",
+      "notes": "Horários, setor do ingresso, idioma do passageiro, escolta…"
+    },
+    "days": {
+      "fri": "Sexta, 6/11",
+      "sat": "Sábado, 7/11",
+      "sun": "Domingo, 8/11"
+    },
+    "vehicles": {
+      "sedan": "Sedan blindado",
+      "suv": "SUV blindado",
+      "recommend": "Indiquem o melhor para mim"
+    },
+    "passengers": {
+      "1": "1",
+      "2": "2",
+      "3": "3",
+      "4": "4",
+      "5plus": "5 ou mais (mais de um veículo)"
+    },
+    "errors": {
+      "fullName": "Informe seu nome.",
+      "phone": "Informe um telefone com DDD.",
+      "email": "Informe um e-mail válido.",
+      "days": "Escolha pelo menos um dia.",
+      "pickup": "Informe o hotel, endereço ou aeroporto."
+    },
+    "success": {
+      "title": "Pedido recebido",
+      "text": "Nossa equipe vai retornar com a proposta pelo WhatsApp ou e-mail informados. Se preferir adiantar, fale agora com um consultor.",
+      "whatsapp": "Falar no WhatsApp"
+    },
+    "submitError": "Não conseguimos enviar agora. Tente de novo ou fale direto pelo WhatsApp.",
+    "sending": "Enviando…",
+    "submit": "Solicitar cotação",
+    "whatsappAlt": "Prefiro o WhatsApp",
+    "privacy": "Seus dados são usados só para responder a esta cotação."
+  },
+  "pousadaInacia": {
+    "meta": {
+      "title": "Pousada Inácia — Transporte Oficial na Chapada",
+      "description": "Transporte oficial da Pousada Inácia. Frota executiva com motorista até Alto Paraíso de Goiás e 4x4 para as cachoeiras da Chapada dos Veadeiros.",
+      "keywords": [
+        "transporte Pousada Inácia",
+        "transfer Chapada dos Veadeiros",
+        "transfer Brasília Alto Paraíso",
+        "transfer Goiânia Chapada dos Veadeiros",
+        "passeio 4x4 Chapada dos Veadeiros",
+        "transfer executivo Alto Paraíso de Goiás",
+        "motorista particular Chapada dos Veadeiros",
+        "Salto do Rio Preto passeio"
+      ]
+    },
+    "whatsappMessage": "Olá! Vim pelo site da KMON VIP e quero informações sobre o transporte para a Pousada Inácia, na Chapada dos Veadeiros.",
+    "ctaWhatsApp": "Falar no WhatsApp",
+    "ctaQuote": "Solicitar cotação",
+    "crumb": "Pousada Inácia",
+    "hero": {
+      "imgAlt": "Frota KMON VIP na entrada da Pousada Inácia, na Chapada dos Veadeiros, ao entardecer",
+      "eyebrow": "Transporte oficial · Pousada Inácia",
+      "h1a": "Uma chegada à altura",
+      "h1b": "da Chapada dos Veadeiros.",
+      "lead": "Frota executiva com motorista até a Pousada Inácia e 4x4 para as cachoeiras. Você só olha pela janela."
+    },
+    "band": {
+      "logoAlt": "Pousada Inácia",
+      "text": "A <b>KMON VIP</b> é o transporte oficial da <b>Pousada Inácia</b> — Alto Paraíso de Goiás, Chapada dos Veadeiros."
+    },
+    "landscape": {
+      "eyebrow": "A paisagem",
+      "title": "Um dos lugares mais bonitos do Brasil.",
+      "lead": "Águas cor de esmeralda, quedas que despencam por dezenas de metros e mirantes que abrem o vale inteiro. Tudo isso a poucos quilômetros da Pousada Inácia — e no ritmo que você quiser.",
+      "items": [
+        {
+          "alt": "Salto do Rio Preto despencando em dois filetes no Parque Nacional da Chapada dos Veadeiros",
+          "title": "Salto do Rio Preto",
+          "caption": "Duas quedas lado a lado, dentro do Parque Nacional."
+        },
+        {
+          "alt": "Poço de água esmeralda da Cachoeira Santa Bárbara, na Chapada dos Veadeiros",
+          "title": "Santa Bárbara",
+          "caption": "A água mais azul da Chapada, em um poço só seu."
+        },
+        {
+          "alt": "Mirante da Janela, com a rocha emoldurando o vale e as cachoeiras da Chapada dos Veadeiros",
+          "title": "Mirante da Janela",
+          "caption": "A rocha abre e o vale inteiro aparece."
+        }
+      ]
+    },
+    "experience": {
+      "eyebrow": "A experiência",
+      "title": "Conforto do primeiro ao último quilômetro.",
+      "items": [
+        {
+          "title": "Frota executiva",
+          "desc": "Sedans, SUVs e vans com espaço, climatização e silêncio. O tipo de carro em que as horas passam sem você perceber."
+        },
+        {
+          "title": "Motorista dedicado",
+          "desc": "Profissional que conhece a região, cuida da bagagem, das paradas e do horário. Você não se preocupa com nada."
+        },
+        {
+          "title": "De onde você estiver",
+          "desc": "Buscamos em Brasília, em Goiânia ou no aeroporto onde você desembarcar. O carro está lá quando você chega."
+        }
+      ]
+    },
+    "destination": {
+      "eyebrow": "O destino",
+      "title": "Pousada Inácia",
+      "imgAlt": "Piscina e sede da Pousada Inácia, cercada pela mata nativa do cerrado",
+      "p1": "Dez suítes na Fazenda Almécegas, no ponto onde as águas descem o rio em uma sequência de cachoeiras que fizeram a fama da região.",
+      "p2": "Piscina de frente para a mata nativa, SPA, e o L’Alcofa servindo cozinha autoral com ingredientes do cerrado. Cinco estrelas em plena Chapada.",
+      "p3a": "Você cuida da reserva.",
+      "p3b": "Nós cuidamos de te levar até lá.",
+      "link": "Conhecer a Pousada Inácia"
+    },
+    "offroad": {
+      "eyebrow": "Passeios 4x4",
+      "title": "As cachoeiras mais bonitas ficam no fim de estradas de terra.",
+      "p1": "Nossa frota 4x4 leva você até elas — com motorista que conhece o acesso, a hora certa da luz e o melhor caminho de volta.",
+      "p2": "Você desce do carro pronto para a trilha.",
+      "img1Alt": "Toyota Hilux 4x4 da KMON VIP em estrada de terra na Chapada dos Veadeiros",
+      "img2Alt": "Toyota Hilux 4x4 parada diante das formações rochosas da Chapada dos Veadeiros",
+      "bullets": [
+        "Diárias e meias-diárias, com saída direto da pousada",
+        "Motorista com conhecimento local das trilhas e acessos",
+        "Roteiros combinados junto com a equipe da Inácia",
+        "Veículos preparados para estrada de terra e serra"
+      ]
+    },
+    "departures": {
+      "eyebrow": "Saídas",
+      "title": "De onde você preferir sair.",
+      "lead": "A maioria dos hóspedes chega de avião e pega o carro já no desembarque. Se você vem de outra cidade ou prefere outro ponto de encontro, combinamos com você.",
+      "items": [
+        {
+          "origin": "Brasília",
+          "time": "≈ 3h de viagem",
+          "desc": "Do aeroporto, do hotel ou de onde você preferir. A saída mais usada por quem chega de avião."
+        },
+        {
+          "origin": "Goiânia",
+          "time": "≈ 5h30 de viagem",
+          "desc": "Do aeroporto Santa Genoveva ou de qualquer ponto da cidade, com paradas planejadas no caminho."
+        }
+      ]
+    },
+    "band2": {
+      "title": "Já tem data marcada na Inácia?",
+      "lead": "Manda a data e de onde você sai. Respondemos com veículo, horário e valor — sem formulário longo, sem espera."
+    },
+    "faq": {
+      "heading": "Perguntas frequentes",
+      "items": [
+        {
+          "q": "Não sou de Brasília nem de Goiânia. Vocês atendem mesmo assim?",
+          "a": "Sim — é o caso da maioria dos hóspedes. Você chega de avião em Brasília ou Goiânia e o carro já está no desembarque, no horário do seu voo. Se preferir outro ponto de encontro, combinamos com você."
+        },
+        {
+          "q": "Vocês buscam no aeroporto?",
+          "a": "Sim. O motorista aguarda no desembarque com identificação e segue direto para Alto Paraíso. Combinamos o horário a partir do seu voo."
+        },
+        {
+          "q": "Quantas pessoas cabem?",
+          "a": "Sedans e SUVs executivos para até 4 passageiros, minivans e vans para grupos maiores, e comboios quando o grupo ocupa mais de um carro. Nos diga quantos são e montamos a configuração."
+        },
+        {
+          "q": "Posso contratar só a ida, ou só a volta?",
+          "a": "Pode. Muitos hóspedes vão de carro próprio e voltam conosco, ou o contrário. Também operamos apenas o retorno da pousada para o aeroporto, com horário calculado para você embarcar sem correr."
+        },
+        {
+          "q": "O passeio 4x4 é obrigatório junto com o transporte?",
+          "a": "Não. São serviços independentes. Você pode contratar apenas o transporte, apenas os passeios durante a estadia, ou os dois — o formato mais escolhido, já que dispensa carro próprio na viagem inteira."
+        },
+        {
+          "q": "Como funciona a reserva?",
+          "a": "Fale com a gente pelo WhatsApp ou envie uma cotação com as datas. Confirmamos disponibilidade, veículo e valor por escrito antes de qualquer pagamento. Em alta temporada, quanto antes melhor."
+        }
+      ]
+    },
+    "final": {
+      "eyebrow": "Chapada dos Veadeiros",
+      "title1": "A Chapada te espera.",
+      "title2": "A gente te leva.",
+      "lead": "Transporte oficial da Pousada Inácia, com frota executiva e 4x4 para as cachoeiras."
+    }
   }
 }

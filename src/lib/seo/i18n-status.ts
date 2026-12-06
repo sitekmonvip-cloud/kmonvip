@@ -20,6 +20,7 @@ const SERVICE_PAGE_PATHS = [
   "/servicos/transporte-diplomatico/brasilia",
   "/servicos/eventos-e-congressos/brasilia",
 ];
+const EVENT_PARTNER_PAGE_PATHS = ["/eventos/gp-sao-paulo", "/parcerias/pousada-inacia"];
 const FLEET_PAGE_PATHS = [
   "/frota/sedan-executivo",
   "/frota/sedan-blindado",
@@ -67,6 +68,11 @@ export const INDEXABLE_LOCALES_BY_PATH: Record<string, readonly Locale[]> = {
   // combinations return 200 with no Portuguese left in the visible text, meta description included);
   // ja/zh stay noindex until a human reviews them.
   ...Object.fromEntries([...FLEET_PAGE_PATHS, ...CITY_PAGE_PATHS].map((path) => [path, VERIFIED_LOCALES])),
+  // Event page (GP São Paulo, with the quote form) and partner page (Pousada Inácia): same rule.
+  // Verified in pt/en/es/de/fr (all 14 page/locale combinations return 200 with no Portuguese left
+  // in the visible text, alts, meta description or WhatsApp prefill; the form's option values sent
+  // to the backend stay Portuguese on purpose). ja/zh stay noindex until a human reviews them.
+  ...Object.fromEntries(EVENT_PARTNER_PAGE_PATHS.map((path) => [path, VERIFIED_LOCALES])),
 };
 
 export function getIndexableLocales(path: string): readonly Locale[] {

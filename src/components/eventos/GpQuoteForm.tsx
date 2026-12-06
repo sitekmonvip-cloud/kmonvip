@@ -1,13 +1,30 @@
 "use client";
 
 import { useState } from "react";
+import { useTranslations } from "next-intl";
 import { getAttribution } from "@/lib/tracking/attribution";
 import { gtmEvent } from "@/lib/tracking/gtm";
 import WhatsAppCTA from "@/components/page/WhatsAppCTA";
 
-const DAYS = ["Sexta, 6/11", "Sábado, 7/11", "Domingo, 8/11"];
-const VEHICLES = ["Sedan blindado", "SUV blindado", "Indiquem o melhor para mim"];
-const PASSENGERS = ["1", "2", "3", "4", "5 ou mais (mais de um veículo)"];
+// `value` is what goes into the quote e-mail / CRM (Portuguese, read by the KMON VIP team) and must not
+// change per locale; `key` only selects the label shown to the visitor.
+const DAYS = [
+  { value: "Sexta, 6/11", key: "fri" },
+  { value: "Sábado, 7/11", key: "sat" },
+  { value: "Domingo, 8/11", key: "sun" },
+] as const;
+const VEHICLES = [
+  { value: "Sedan blindado", key: "sedan" },
+  { value: "SUV blindado", key: "suv" },
+  { value: "Indiquem o melhor para mim", key: "recommend" },
+] as const;
+const PASSENGERS = [
+  { value: "1", key: "1" },
+  { value: "2", key: "2" },
+  { value: "3", key: "3" },
+  { value: "4", key: "4" },
+  { value: "5 ou mais (mais de um veículo)", key: "5plus" },
+] as const;
 
 type Fields = {
   fullName: string;
@@ -27,14 +44,11 @@ const EMPTY: Fields = {
   email: "",
   company: "",
   days: [],
-  vehicle: VEHICLES[0],
+  vehicle: VEHICLES[0].value,
   passengers: "1",
   pickup: "",
   notes: "",
 };
-
-const WA_MESSAGE =
-  "Olá! Vim pelo site da KMON VIP e quero cotar o transporte oficial blindado para o GP de São Paulo (6 a 8 de novembro).";
 
 function escapeHtml(s: string) {
   return s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
@@ -68,8 +82,11 @@ const inputCls =
 const labelCls = "block text-[11px] font-medium uppercase tracking-[0.14em] text-[#A7A29A] mb-2";
 
 export default function GpQuoteForm() {
+  const t = useTranslations("gpQuoteForm");
+  const waMessage = t("whatsappMessage");
   const [f, setF] = useState<Fields>(EMPTY);
-  const [errors, setErrors] = useState<Partial<Record<keyof Fields, string>>>({});
+  // Only the invalid fields are stored; the message is resolved at render so it follows the page language.
+  const [errors, setErrors] = useState<Partial<Record<keyof Fields, true>>>({});
   const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
 
   const set = <K extends keyof Fields>(k: K, v: Fields[K]) => setF((prev) => ({ ...prev, [k]: v }));
@@ -77,12 +94,12 @@ export default function GpQuoteForm() {
     set("days", f.days.includes(d) ? f.days.filter((x) => x !== d) : [...f.days, d]);
 
   function validate(): boolean {
-    const e: Partial<Record<keyof Fields, string>> = {};
-    if (f.fullName.trim().length < 2) e.fullName = "Informe seu nome.";
-    if (f.phone.replace(/\D/g, "").length < 10) e.phone = "Informe um telefone com DDD.";
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email.trim())) e.email = "Informe um e-mail válido.";
-    if (f.days.length === 0) e.days = "Escolha pelo menos um dia.";
-    if (f.pickup.trim().length < 3) e.pickup = "Informe o hotel, endereço ou aeroporto.";
+    const e: Partial<Record<keyof Fields, true>> = {};
+    if (f.fullName.trim().length < 2) e.fullName = true;
+    if (f.phone.replace(/\D/g, "").length < 10) e.phone = true;
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email.trim())) e.email = true;
+    if (f.days.length === 0) e.days = true;
+    if (f.pickup.trim().length < 3) e.pickup = true;
     setErrors(e);
     return Object.keys(e).length === 0;
   }
@@ -129,17 +146,17 @@ export default function GpQuoteForm() {
     return (
       <div className="rounded-2xl border border-white/10 bg-[#141416] p-8 md:p-10">
         <span className="mb-4 block h-px w-12 bg-[#BFB08A]" />
-        <h3 className="text-2xl font-medium tracking-tight text-[#F3F1EC]">Pedido recebido</h3>
+        <h3 className="text-2xl font-medium tracking-tight text-[#F3F1EC]">{t("success.title")}</h3>
         <p className="mt-3 text-[15px] leading-relaxed text-[#A7A29A]">
-          Nossa equipe vai retornar com a proposta pelo WhatsApp ou e-mail informados. Se preferir adiantar, fale agora com um consultor.
+          {t("success.text")}
         </p>
         <WhatsAppCTA
-          message={WA_MESSAGE}
+          message={waMessage}
           buttonId="gp-sp-form-success-whatsapp"
           buttonLocation="gp-sp-form-success"
           className="mt-6 inline-flex items-center gap-2 rounded-full bg-[#BFB08A] px-6 py-3 text-sm font-medium text-[#0B0B0C] transition-transform hover:-translate-y-0.5"
         >
-          Falar no WhatsApp
+          {t("success.whatsapp")}
         </WhatsAppCTA>
       </div>
     );
@@ -149,74 +166,74 @@ export default function GpQuoteForm() {
     <form onSubmit={onSubmit} noValidate className="rounded-2xl border border-white/10 bg-[#141416] p-6 md:p-8">
       <div className="grid gap-5 sm:grid-cols-2">
         <div className="sm:col-span-2">
-          <label htmlFor="gp-name" className={labelCls}>Nome completo</label>
+          <label htmlFor="gp-name" className={labelCls}>{t("labels.fullName")}</label>
           <input id="gp-name" className={inputCls} value={f.fullName} onChange={(e) => set("fullName", e.target.value)} autoComplete="name" />
-          {errors.fullName && <p className="mt-1.5 text-xs text-[#E0786B]">{errors.fullName}</p>}
+          {errors.fullName && <p className="mt-1.5 text-xs text-[#E0786B]">{t("errors.fullName")}</p>}
         </div>
         <div>
-          <label htmlFor="gp-phone" className={labelCls}>WhatsApp</label>
-          <input id="gp-phone" type="tel" inputMode="tel" className={inputCls} placeholder="(11) 90000-0000" value={f.phone} onChange={(e) => set("phone", e.target.value)} autoComplete="tel" />
-          {errors.phone && <p className="mt-1.5 text-xs text-[#E0786B]">{errors.phone}</p>}
+          <label htmlFor="gp-phone" className={labelCls}>{t("labels.whatsapp")}</label>
+          <input id="gp-phone" type="tel" inputMode="tel" className={inputCls} placeholder={t("placeholders.phone")} value={f.phone} onChange={(e) => set("phone", e.target.value)} autoComplete="tel" />
+          {errors.phone && <p className="mt-1.5 text-xs text-[#E0786B]">{t("errors.phone")}</p>}
         </div>
         <div>
-          <label htmlFor="gp-email" className={labelCls}>E-mail</label>
+          <label htmlFor="gp-email" className={labelCls}>{t("labels.email")}</label>
           <input id="gp-email" type="email" className={inputCls} value={f.email} onChange={(e) => set("email", e.target.value)} autoComplete="email" />
-          {errors.email && <p className="mt-1.5 text-xs text-[#E0786B]">{errors.email}</p>}
+          {errors.email && <p className="mt-1.5 text-xs text-[#E0786B]">{t("errors.email")}</p>}
         </div>
         <div className="sm:col-span-2">
-          <label htmlFor="gp-company" className={labelCls}>Empresa <span className="normal-case tracking-normal text-[#7d786f]">(opcional)</span></label>
+          <label htmlFor="gp-company" className={labelCls}>{t("labels.company")} <span className="normal-case tracking-normal text-[#7d786f]">{t("labels.optional")}</span></label>
           <input id="gp-company" className={inputCls} value={f.company} onChange={(e) => set("company", e.target.value)} autoComplete="organization" />
         </div>
 
         <fieldset className="sm:col-span-2">
-          <legend className={labelCls}>Dias do evento</legend>
+          <legend className={labelCls}>{t("labels.days")}</legend>
           <div className="flex flex-wrap gap-2">
             {DAYS.map((d) => {
-              const on = f.days.includes(d);
+              const on = f.days.includes(d.value);
               return (
                 <button
-                  key={d}
+                  key={d.value}
                   type="button"
                   aria-pressed={on}
-                  onClick={() => toggleDay(d)}
+                  onClick={() => toggleDay(d.value)}
                   className={`rounded-full border px-4 py-2 text-sm transition-colors ${
                     on ? "border-[#BFB08A] bg-[#BFB08A] text-[#0B0B0C]" : "border-white/15 text-[#D9D5CD] hover:border-white/30"
                   }`}
                 >
-                  {d}
+                  {t(`days.${d.key}`)}
                 </button>
               );
             })}
           </div>
-          {errors.days && <p className="mt-1.5 text-xs text-[#E0786B]">{errors.days}</p>}
+          {errors.days && <p className="mt-1.5 text-xs text-[#E0786B]">{t("errors.days")}</p>}
         </fieldset>
 
         <div>
-          <label htmlFor="gp-vehicle" className={labelCls}>Veículo blindado</label>
+          <label htmlFor="gp-vehicle" className={labelCls}>{t("labels.vehicle")}</label>
           <select id="gp-vehicle" className={inputCls} value={f.vehicle} onChange={(e) => set("vehicle", e.target.value)}>
-            {VEHICLES.map((v) => <option key={v} value={v} className="bg-[#141416]">{v}</option>)}
+            {VEHICLES.map((v) => <option key={v.value} value={v.value} className="bg-[#141416]">{t(`vehicles.${v.key}`)}</option>)}
           </select>
         </div>
         <div>
-          <label htmlFor="gp-pax" className={labelCls}>Passageiros</label>
+          <label htmlFor="gp-pax" className={labelCls}>{t("labels.passengers")}</label>
           <select id="gp-pax" className={inputCls} value={f.passengers} onChange={(e) => set("passengers", e.target.value)}>
-            {PASSENGERS.map((p) => <option key={p} value={p} className="bg-[#141416]">{p}</option>)}
+            {PASSENGERS.map((p) => <option key={p.value} value={p.value} className="bg-[#141416]">{t(`passengers.${p.key}`)}</option>)}
           </select>
         </div>
         <div className="sm:col-span-2">
-          <label htmlFor="gp-pickup" className={labelCls}>Embarque</label>
-          <input id="gp-pickup" className={inputCls} placeholder="Hotel, endereço ou aeroporto" value={f.pickup} onChange={(e) => set("pickup", e.target.value)} />
-          {errors.pickup && <p className="mt-1.5 text-xs text-[#E0786B]">{errors.pickup}</p>}
+          <label htmlFor="gp-pickup" className={labelCls}>{t("labels.pickup")}</label>
+          <input id="gp-pickup" className={inputCls} placeholder={t("placeholders.pickup")} value={f.pickup} onChange={(e) => set("pickup", e.target.value)} />
+          {errors.pickup && <p className="mt-1.5 text-xs text-[#E0786B]">{t("errors.pickup")}</p>}
         </div>
         <div className="sm:col-span-2">
-          <label htmlFor="gp-notes" className={labelCls}>Observações <span className="normal-case tracking-normal text-[#7d786f]">(opcional)</span></label>
-          <textarea id="gp-notes" rows={3} className={inputCls} placeholder="Horários, setor do ingresso, idioma do passageiro, escolta…" value={f.notes} onChange={(e) => set("notes", e.target.value)} />
+          <label htmlFor="gp-notes" className={labelCls}>{t("labels.notes")} <span className="normal-case tracking-normal text-[#7d786f]">{t("labels.optional")}</span></label>
+          <textarea id="gp-notes" rows={3} className={inputCls} placeholder={t("placeholders.notes")} value={f.notes} onChange={(e) => set("notes", e.target.value)} />
         </div>
       </div>
 
       {status === "error" && (
         <p className="mt-5 rounded-lg border border-[#E0786B]/30 bg-[#E0786B]/10 px-4 py-3 text-sm text-[#F0B4AA]">
-          Não conseguimos enviar agora. Tente de novo ou fale direto pelo WhatsApp.
+          {t("submitError")}
         </p>
       )}
 
@@ -226,18 +243,18 @@ export default function GpQuoteForm() {
           disabled={status === "sending"}
           className="inline-flex items-center justify-center gap-2 rounded-full bg-[#BFB08A] px-7 py-3.5 text-sm font-medium text-[#0B0B0C] transition-transform hover:-translate-y-0.5 disabled:opacity-60 disabled:hover:translate-y-0"
         >
-          {status === "sending" ? "Enviando…" : "Solicitar cotação"}
+          {status === "sending" ? t("sending") : t("submit")}
         </button>
         <WhatsAppCTA
-          message={WA_MESSAGE}
+          message={waMessage}
           buttonId="gp-sp-form-whatsapp"
           buttonLocation="gp-sp-form"
           className="inline-flex items-center justify-center rounded-full border border-white/15 px-7 py-3.5 text-sm text-[#F3F1EC] transition-colors hover:border-white/40"
         >
-          Prefiro o WhatsApp
+          {t("whatsappAlt")}
         </WhatsAppCTA>
       </div>
-      <p className="mt-4 text-xs text-[#7d786f]">Seus dados são usados só para responder a esta cotação.</p>
+      <p className="mt-4 text-xs text-[#7d786f]">{t("privacy")}</p>
     </form>
   );
 }

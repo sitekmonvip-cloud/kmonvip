@@ -1,4 +1,6 @@
+import type { Metadata } from "next";
 import Image from "next/image";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
@@ -6,31 +8,25 @@ import BreadcrumbsNav from "@/components/page/BreadcrumbsNav";
 import FAQ from "@/components/page/FAQ";
 import WhatsAppCTA from "@/components/page/WhatsAppCTA";
 import { QuoteButton } from "@/components/QuoteModal";
-import { localizedMetadata } from "@/lib/seo/metadata";
+import { buildMetadata } from "@/lib/seo/metadata";
+import type { Locale } from "@/i18n/routing";
 
 const IMG = "/images/parcerias/pousada-inacia";
 
-/** Pre-filled so every lead from this page self-identifies in the WhatsApp inbox. */
-const WA_MESSAGE =
-  "Olá! Vim pelo site da KMON VIP e quero informações sobre o transporte para a Pousada Inácia, na Chapada dos Veadeiros.";
+type Props = { params: Promise<{ locale: Locale }> };
 
-export const generateMetadata = localizedMetadata({
-  title: "Pousada Inácia — Transporte Oficial na Chapada",
-  description:
-    "Transporte oficial da Pousada Inácia. Frota executiva com motorista até Alto Paraíso de Goiás e 4x4 para as cachoeiras da Chapada dos Veadeiros.",
-  path: "/parcerias/pousada-inacia",
-  image: `${IMG}/hero-desktop.webp`,
-  keywords: [
-    "transporte Pousada Inácia",
-    "transfer Chapada dos Veadeiros",
-    "transfer Brasília Alto Paraíso",
-    "transfer Goiânia Chapada dos Veadeiros",
-    "passeio 4x4 Chapada dos Veadeiros",
-    "transfer executivo Alto Paraíso de Goiás",
-    "motorista particular Chapada dos Veadeiros",
-    "Salto do Rio Preto passeio",
-  ],
-});
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "pousadaInacia" });
+  return buildMetadata({
+    locale,
+    title: t("meta.title"),
+    description: t("meta.description"),
+    path: "/parcerias/pousada-inacia",
+    image: `${IMG}/hero-desktop.webp`,
+    keywords: t.raw("meta.keywords") as string[],
+  });
+}
 
 function WhatsAppIcon() {
   return (
@@ -40,93 +36,27 @@ function WhatsAppIcon() {
   );
 }
 
-const PAISAGEM = [
-  {
-    src: `${IMG}/salto-rio-preto.webp`,
-    alt: "Salto do Rio Preto despencando em dois filetes no Parque Nacional da Chapada dos Veadeiros",
-    title: "Salto do Rio Preto",
-    caption: "Duas quedas lado a lado, dentro do Parque Nacional.",
-  },
-  {
-    src: `${IMG}/santa-barbara.webp`,
-    alt: "Poço de água esmeralda da Cachoeira Santa Bárbara, na Chapada dos Veadeiros",
-    title: "Santa Bárbara",
-    caption: "A água mais azul da Chapada, em um poço só seu.",
-  },
-  {
-    src: `${IMG}/mirante-janela.webp`,
-    alt: "Mirante da Janela, com a rocha emoldurando o vale e as cachoeiras da Chapada dos Veadeiros",
-    title: "Mirante da Janela",
-    caption: "A rocha abre e o vale inteiro aparece.",
-  },
-];
+// Images stay here (not translated); the texts of each card come from messages in the same order.
+const PAISAGEM_IMAGES = [`${IMG}/salto-rio-preto.webp`, `${IMG}/santa-barbara.webp`, `${IMG}/mirante-janela.webp`];
 
-const EXPERIENCIA = [
-  {
-    n: "01",
-    title: "Frota executiva",
-    desc: "Sedans, SUVs e vans com espaço, climatização e silêncio. O tipo de carro em que as horas passam sem você perceber.",
-  },
-  {
-    n: "02",
-    title: "Motorista dedicado",
-    desc: "Profissional que conhece a região, cuida da bagagem, das paradas e do horário. Você não se preocupa com nada.",
-  },
-  {
-    n: "03",
-    title: "De onde você estiver",
-    desc: "Buscamos em Brasília, em Goiânia ou no aeroporto onde você desembarcar. O carro está lá quando você chega.",
-  },
-];
+type Landscape = { alt: string; title: string; caption: string };
+type Card = { title: string; desc: string };
+type Departure = { origin: string; time: string; desc: string };
+type Faq = { q: string; a: string };
 
-const QUATRO_X_QUATRO = [
-  "Diárias e meias-diárias, com saída direto da pousada",
-  "Motorista com conhecimento local das trilhas e acessos",
-  "Roteiros combinados junto com a equipe da Inácia",
-  "Veículos preparados para estrada de terra e serra",
-];
+export default async function PousadaInaciaPage({ params }: Props) {
+  const { locale } = await params;
+  setRequestLocale(locale);
+  const t = await getTranslations("pousadaInacia");
+  const tp = await getTranslations("pageShared");
+  // Pre-filled so every lead from this page self-identifies in the WhatsApp inbox.
+  const waMessage = t("whatsappMessage");
+  const landscape = t.raw("landscape.items") as Landscape[];
+  const experience = t.raw("experience.items") as Card[];
+  const offroad = t.raw("offroad.bullets") as string[];
+  const departures = t.raw("departures.items") as Departure[];
+  const faqs = t.raw("faq.items") as Faq[];
 
-const SAIDAS = [
-  {
-    origem: "Brasília",
-    tempo: "≈ 3h",
-    desc: "Do aeroporto, do hotel ou de onde você preferir. A saída mais usada por quem chega de avião.",
-  },
-  {
-    origem: "Goiânia",
-    tempo: "≈ 5h30",
-    desc: "Do aeroporto Santa Genoveva ou de qualquer ponto da cidade, com paradas planejadas no caminho.",
-  },
-];
-
-const FAQS = [
-  {
-    q: "Não sou de Brasília nem de Goiânia. Vocês atendem mesmo assim?",
-    a: "Sim — é o caso da maioria dos hóspedes. Você chega de avião em Brasília ou Goiânia e o carro já está no desembarque, no horário do seu voo. Se preferir outro ponto de encontro, combinamos com você.",
-  },
-  {
-    q: "Vocês buscam no aeroporto?",
-    a: "Sim. O motorista aguarda no desembarque com identificação e segue direto para Alto Paraíso. Combinamos o horário a partir do seu voo.",
-  },
-  {
-    q: "Quantas pessoas cabem?",
-    a: "Sedans e SUVs executivos para até 4 passageiros, minivans e vans para grupos maiores, e comboios quando o grupo ocupa mais de um carro. Nos diga quantos são e montamos a configuração.",
-  },
-  {
-    q: "Posso contratar só a ida, ou só a volta?",
-    a: "Pode. Muitos hóspedes vão de carro próprio e voltam conosco, ou o contrário. Também operamos apenas o retorno da pousada para o aeroporto, com horário calculado para você embarcar sem correr.",
-  },
-  {
-    q: "O passeio 4x4 é obrigatório junto com o transporte?",
-    a: "Não. São serviços independentes. Você pode contratar apenas o transporte, apenas os passeios durante a estadia, ou os dois — o formato mais escolhido, já que dispensa carro próprio na viagem inteira.",
-  },
-  {
-    q: "Como funciona a reserva?",
-    a: "Fale com a gente pelo WhatsApp ou envie uma cotação com as datas. Confirmamos disponibilidade, veículo e valor por escrito antes de qualquer pagamento. Em alta temporada, quanto antes melhor.",
-  },
-];
-
-export default function PousadaInaciaPage() {
   return (
     <>
       <Header />
@@ -141,7 +71,7 @@ export default function PousadaInaciaPage() {
             <source media="(min-width: 768px)" srcSet={`${IMG}/hero-desktop.webp`} />
             <img
               src={`${IMG}/hero-mobile.webp`}
-              alt="Frota KMON VIP na entrada da Pousada Inácia, na Chapada dos Veadeiros, ao entardecer"
+              alt={t("hero.imgAlt")}
               fetchPriority="high"
               className="absolute inset-0 h-full w-full object-cover"
             />
@@ -163,39 +93,38 @@ export default function PousadaInaciaPage() {
                 style={{ color: "var(--brand-champagne)" }}
               >
                 <span className="h-px w-6 sm:w-8" style={{ background: "var(--brand-champagne)" }} />
-                Transporte oficial · Pousada Inácia
+                {t("hero.eyebrow")}
               </span>
 
               <h1
                 className="text-[2.3rem] leading-[1.04] sm:text-5xl md:text-6xl lg:text-7xl font-medium tracking-tight text-paper mb-5 md:mb-6"
                 style={{ letterSpacing: "-0.03em" }}
               >
-                Uma chegada à altura
-                <br className="hidden sm:block" /> da Chapada dos Veadeiros.
+                {t("hero.h1a")}
+                <br className="hidden sm:block" />{" "}{t("hero.h1b")}
               </h1>
 
               <p className="text-[15px] sm:text-lg md:text-xl text-white/75 leading-relaxed max-w-2xl mb-7 md:mb-9">
-                Frota executiva com motorista até a Pousada Inácia e 4x4 para as cachoeiras.
-                Você só olha pela janela.
+                {t("hero.lead")}
               </p>
 
               <div className="flex flex-col sm:flex-row gap-3">
                 <WhatsAppCTA
-                  message={WA_MESSAGE}
+                  message={waMessage}
                   buttonId="pousada-inacia-hero-whatsapp"
                   buttonLocation="pousada-inacia-hero"
                   className="inline-flex items-center justify-center gap-2.5 rounded-full px-8 py-4 text-[15px] sm:text-sm font-medium transition-all hover:-translate-y-0.5 hover:shadow-2xl active:scale-[0.97]"
                   style={{ background: "var(--brand-champagne)", color: "var(--c-ink-900)" }}
                 >
                   <WhatsAppIcon />
-                  Falar no WhatsApp
+                  {t("ctaWhatsApp")}
                 </WhatsAppCTA>
 
                 <QuoteButton
                   className="inline-flex items-center justify-center gap-2 rounded-full px-8 py-4 text-[15px] sm:text-sm font-medium border transition-all hover:-translate-y-0.5 active:scale-[0.97]"
                   style={{ borderColor: "rgba(255,255,255,0.32)", color: "var(--c-paper)" }}
                 >
-                  Solicitar cotação
+                  {t("ctaQuote")}
                   <span style={{ color: "var(--brand-champagne)" }}>&rarr;</span>
                 </QuoteButton>
               </div>
@@ -208,16 +137,14 @@ export default function PousadaInaciaPage() {
           <div className="mx-auto max-w-7xl px-5 py-5 md:py-6 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-8 text-center sm:text-left">
             <Image
               src={`${IMG}/logo-pousada-inacia.webp`}
-              alt="Pousada Inácia"
+              alt={t("band.logoAlt")}
               width={110}
               height={80}
               className="h-11 md:h-12 w-auto object-contain shrink-0"
             />
             <div className="hidden sm:block h-10 w-px bg-ink-200" />
             <p className="text-[13px] sm:text-sm text-ink-500 leading-relaxed max-w-xl">
-              A <strong className="font-medium text-ink-900">KMON VIP</strong> é o transporte oficial da{" "}
-              <strong className="font-medium text-ink-900">Pousada Inácia</strong> — Alto Paraíso de Goiás,
-              Chapada dos Veadeiros.
+              {t.rich("band.text", { b: (chunks) => <strong className="font-medium text-ink-900">{chunks}</strong> })}
             </p>
           </div>
         </section>
@@ -226,8 +153,8 @@ export default function PousadaInaciaPage() {
          * landings land, and a crumb linking to a 404 is worse than no crumb. */}
         <BreadcrumbsNav
           crumbs={[
-            { name: "Início", path: "/" },
-            { name: "Pousada Inácia", path: "/parcerias/pousada-inacia" },
+            { name: tp("home"), path: "/" },
+            { name: t("crumb"), path: "/parcerias/pousada-inacia" },
           ]}
         />
 
@@ -236,27 +163,26 @@ export default function PousadaInaciaPage() {
           <div className="mx-auto max-w-7xl px-5">
             <div className="max-w-3xl mb-8 md:mb-14">
               <span className="text-[10px] sm:text-[11px] font-medium uppercase tracking-[0.14em] text-ink-500 mb-3 md:mb-4 block">
-                A paisagem
+                {t("landscape.eyebrow")}
               </span>
               <h2
                 className="text-[1.9rem] leading-[1.12] sm:text-4xl md:text-5xl font-medium tracking-tight mb-5"
                 style={{ letterSpacing: "-0.025em" }}
               >
-                Um dos lugares mais bonitos do Brasil.
+                {t("landscape.title")}
               </h2>
               <p className="text-[15px] md:text-lg text-ink-500 leading-relaxed">
-                Águas cor de esmeralda, quedas que despencam por dezenas de metros e mirantes que abrem o
-                vale inteiro. Tudo isso a poucos quilômetros da Pousada Inácia — e no ritmo que você quiser.
+                {t("landscape.lead")}
               </p>
             </div>
 
             {/* Horizontal snap-scroll on phones (the majority here), grid on desktop */}
             <div className="flex md:grid md:grid-cols-3 gap-4 md:gap-6 overflow-x-auto md:overflow-visible snap-x snap-mandatory -mx-5 px-5 md:mx-0 md:px-0 pb-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
-              {PAISAGEM.map((p) => (
-                <figure key={p.title} className="snap-center shrink-0 w-[78vw] sm:w-[55vw] md:w-auto">
+              {landscape.map((p, i) => (
+                <figure key={PAISAGEM_IMAGES[i]} className="snap-center shrink-0 w-[78vw] sm:w-[55vw] md:w-auto">
                   <div className="relative aspect-[3/4] rounded-2xl overflow-hidden bg-ink-100">
                     <Image
-                      src={p.src}
+                      src={PAISAGEM_IMAGES[i]}
                       alt={p.alt}
                       fill
                       sizes="(max-width: 768px) 78vw, 33vw"
@@ -278,24 +204,24 @@ export default function PousadaInaciaPage() {
           <div className="mx-auto max-w-7xl px-5">
             <div className="max-w-2xl mb-9 md:mb-14">
               <span className="text-[10px] sm:text-[11px] font-medium uppercase tracking-[0.14em] text-ink-500 mb-3 md:mb-4 block">
-                A experiência
+                {t("experience.eyebrow")}
               </span>
               <h2
                 className="text-[1.9rem] leading-[1.12] sm:text-4xl md:text-5xl font-medium tracking-tight"
                 style={{ letterSpacing: "-0.025em" }}
               >
-                Conforto do primeiro ao último quilômetro.
+                {t("experience.title")}
               </h2>
             </div>
 
             <div className="grid md:grid-cols-3 gap-px bg-ink-100 rounded-2xl overflow-hidden border border-ink-100">
-              {EXPERIENCIA.map((d) => (
-                <div key={d.n} className="bg-white p-7 md:p-10">
+              {experience.map((d, i) => (
+                <div key={i} className="bg-white p-7 md:p-10">
                   <span
                     className="block text-xs font-medium tracking-[0.1em] mb-4 md:mb-6"
                     style={{ color: "var(--brand-champagne-ink)" }}
                   >
-                    {d.n}
+                    {String(i + 1).padStart(2, "0")}
                   </span>
                   <h3 className="text-lg font-medium tracking-tight text-ink-900 mb-2.5 leading-snug">
                     {d.title}
@@ -313,7 +239,7 @@ export default function PousadaInaciaPage() {
             <div className="relative aspect-[4/3] rounded-2xl overflow-hidden bg-ink-100 order-2 lg:order-1">
               <Image
                 src={`${IMG}/pousada-piscina.webp`}
-                alt="Piscina e sede da Pousada Inácia, cercada pela mata nativa do cerrado"
+                alt={t("destination.imgAlt")}
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
                 className="object-cover"
@@ -322,26 +248,20 @@ export default function PousadaInaciaPage() {
 
             <div className="order-1 lg:order-2">
               <span className="text-[10px] sm:text-[11px] font-medium uppercase tracking-[0.14em] text-ink-500 mb-3 md:mb-4 block">
-                O destino
+                {t("destination.eyebrow")}
               </span>
               <h2
                 className="text-[1.9rem] leading-[1.12] sm:text-4xl font-medium tracking-tight mb-5"
                 style={{ letterSpacing: "-0.025em" }}
               >
-                Pousada Inácia
+                {t("destination.title")}
               </h2>
               <div className="space-y-4 text-[15px] md:text-lg text-ink-500 leading-relaxed">
-                <p>
-                  Dez suítes na Fazenda Almécegas, no ponto onde as águas descem o rio em uma sequência de
-                  cachoeiras que fizeram a fama da região.
-                </p>
-                <p>
-                  Piscina de frente para a mata nativa, SPA, e o L&rsquo;Alcofa servindo cozinha autoral com
-                  ingredientes do cerrado. Cinco estrelas em plena Chapada.
-                </p>
+                <p>{t("destination.p1")}</p>
+                <p>{t("destination.p2")}</p>
                 <p className="text-ink-900">
-                  Você cuida da reserva.{" "}
-                  <span className="font-medium">Nós cuidamos de te levar até lá.</span>
+                  {t("destination.p3a")}{" "}
+                  <span className="font-medium">{t("destination.p3b")}</span>
                 </p>
               </div>
 
@@ -351,7 +271,7 @@ export default function PousadaInaciaPage() {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 mt-7 text-sm font-medium text-ink-900 border-b border-ink-300 pb-1 hover:border-ink-900 transition-colors"
               >
-                Conhecer a Pousada Inácia
+                {t("destination.link")}
                 <span style={{ color: "var(--brand-champagne-ink)" }}>&rarr;</span>
               </a>
             </div>
@@ -366,21 +286,18 @@ export default function PousadaInaciaPage() {
                 className="text-[10px] sm:text-[11px] font-medium uppercase tracking-[0.14em] mb-3 md:mb-4 block"
                 style={{ color: "var(--brand-champagne)" }}
               >
-                Passeios 4x4
+                {t("offroad.eyebrow")}
               </span>
               <h2
                 className="text-[1.9rem] leading-[1.1] sm:text-4xl md:text-5xl font-medium tracking-tight text-paper mb-5 md:mb-7"
                 style={{ letterSpacing: "-0.03em" }}
               >
-                As cachoeiras mais bonitas ficam no fim de estradas de terra.
+                {t("offroad.title")}
               </h2>
               <div className="space-y-4 text-[15px] md:text-lg text-white/65 leading-relaxed">
-                <p>
-                  Nossa frota 4x4 leva você até elas — com motorista que conhece o acesso, a hora certa da
-                  luz e o melhor caminho de volta.
-                </p>
+                <p>{t("offroad.p1")}</p>
                 <p className="text-paper font-medium text-base md:text-xl">
-                  Você desce do carro pronto para a trilha.
+                  {t("offroad.p2")}
                 </p>
               </div>
             </div>
@@ -389,7 +306,7 @@ export default function PousadaInaciaPage() {
               <div className="lg:col-span-8 relative aspect-[16/10] lg:aspect-[16/9] rounded-2xl overflow-hidden bg-ink-800">
                 <Image
                   src={`${IMG}/hilux-trilha.webp`}
-                  alt="Toyota Hilux 4x4 da KMON VIP em estrada de terra na Chapada dos Veadeiros"
+                  alt={t("offroad.img1Alt")}
                   fill
                   sizes="(max-width: 1024px) 100vw, 66vw"
                   className="object-cover"
@@ -398,7 +315,7 @@ export default function PousadaInaciaPage() {
               <div className="lg:col-span-4 relative aspect-[16/10] lg:aspect-auto rounded-2xl overflow-hidden bg-ink-800">
                 <Image
                   src={`${IMG}/hilux-mirante.webp`}
-                  alt="Toyota Hilux 4x4 parada diante das formações rochosas da Chapada dos Veadeiros"
+                  alt={t("offroad.img2Alt")}
                   fill
                   sizes="(max-width: 1024px) 100vw, 33vw"
                   className="object-cover"
@@ -407,7 +324,7 @@ export default function PousadaInaciaPage() {
             </div>
 
             <ul className="grid sm:grid-cols-2 gap-x-10 gap-y-3.5 mt-9 md:mt-12 max-w-4xl">
-              {QUATRO_X_QUATRO.map((item) => (
+              {offroad.map((item) => (
                 <li key={item} className="flex items-start gap-3 text-[15px] md:text-base text-white/70">
                   <span
                     className="mt-2 h-1.5 w-1.5 rounded-full shrink-0"
@@ -425,32 +342,31 @@ export default function PousadaInaciaPage() {
           <div className="mx-auto max-w-7xl px-5">
             <div className="max-w-2xl mb-8 md:mb-12">
               <span className="text-[10px] sm:text-[11px] font-medium uppercase tracking-[0.14em] text-ink-500 mb-3 md:mb-4 block">
-                Saídas
+                {t("departures.eyebrow")}
               </span>
               <h2
                 className="text-[1.9rem] leading-[1.12] sm:text-4xl font-medium tracking-tight mb-4"
                 style={{ letterSpacing: "-0.025em" }}
               >
-                De onde você preferir sair.
+                {t("departures.title")}
               </h2>
               <p className="text-[15px] md:text-lg text-ink-500 leading-relaxed">
-                A maioria dos hóspedes chega de avião e pega o carro já no desembarque. Se você vem de
-                outra cidade ou prefere outro ponto de encontro, combinamos com você.
+                {t("departures.lead")}
               </p>
             </div>
 
             <div className="grid md:grid-cols-2 gap-4 md:gap-5">
-              {SAIDAS.map((r) => (
+              {departures.map((r) => (
                 <article
-                  key={r.origem}
+                  key={r.origin}
                   className="rounded-2xl border border-ink-100 bg-white p-7 md:p-10 hover:border-ink-300 transition-colors"
                 >
                   {/* Stacked on phones — side by side the time gets clipped at 390px */}
                   <div className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1 sm:gap-4 mb-5 pb-5 border-b border-ink-100">
                     <h3 className="text-2xl md:text-3xl font-medium tracking-tight text-ink-900">
-                      {r.origem}
+                      {r.origin}
                     </h3>
-                    <span className="text-sm text-ink-500 sm:shrink-0">{r.tempo} de viagem</span>
+                    <span className="text-sm text-ink-500 sm:shrink-0">{r.time}</span>
                   </div>
                   <p className="text-[15px] sm:text-sm text-ink-500 leading-relaxed">{r.desc}</p>
                 </article>
@@ -471,35 +387,34 @@ export default function PousadaInaciaPage() {
                   className="text-[1.6rem] leading-tight md:text-3xl font-medium tracking-tight mb-3"
                   style={{ letterSpacing: "-0.02em" }}
                 >
-                  Já tem data marcada na Inácia?
+                  {t("band2.title")}
                 </h2>
                 <p className="text-[15px] md:text-base text-ink-500 leading-relaxed max-w-xl">
-                  Manda a data e de onde você sai. Respondemos com veículo, horário e valor — sem
-                  formulário longo, sem espera.
+                  {t("band2.lead")}
                 </p>
               </div>
 
               <div className="flex flex-col sm:flex-row gap-3 shrink-0">
                 <WhatsAppCTA
-                  message={WA_MESSAGE}
+                  message={waMessage}
                   buttonId="pousada-inacia-band-whatsapp"
                   buttonLocation="pousada-inacia-band"
                   className="inline-flex items-center justify-center gap-2.5 rounded-full px-8 py-4 text-[15px] sm:text-sm font-medium transition-all hover:-translate-y-0.5 hover:shadow-xl active:scale-[0.97]"
                   style={{ background: "var(--c-ink-900)", color: "var(--c-paper)" }}
                 >
                   <WhatsAppIcon />
-                  Falar no WhatsApp
+                  {t("ctaWhatsApp")}
                 </WhatsAppCTA>
 
                 <QuoteButton className="inline-flex items-center justify-center gap-2 rounded-full px-8 py-4 text-[15px] sm:text-sm font-medium border border-ink-200 bg-white text-ink-700 transition-all hover:border-ink-900 hover:text-ink-900 active:scale-[0.97]">
-                  Solicitar cotação
+                  {t("ctaQuote")}
                 </QuoteButton>
               </div>
             </div>
           </div>
         </section>
 
-        <FAQ faqs={FAQS} heading="Perguntas frequentes" />
+        <FAQ faqs={faqs} heading={t("faq.heading")} />
 
         {/* ─── CTA FINAL ────────────────────────────────────────── */}
         <section className="py-16 md:py-28" style={{ background: "var(--c-ink-900)" }}>
@@ -508,36 +423,36 @@ export default function PousadaInaciaPage() {
               className="text-[10px] sm:text-[11px] font-medium uppercase tracking-[0.14em] mb-4 md:mb-5 block"
               style={{ color: "var(--brand-champagne)" }}
             >
-              Chapada dos Veadeiros
+              {t("final.eyebrow")}
             </span>
             <h2
               className="text-[2rem] leading-[1.08] md:text-5xl font-medium tracking-tight text-paper mb-4 md:mb-5"
               style={{ letterSpacing: "-0.03em" }}
             >
-              A Chapada te espera.
-              <br />A gente te leva.
+              {t("final.title1")}
+              <br />{t("final.title2")}
             </h2>
             <p className="text-[15px] md:text-lg text-white/60 mb-8 md:mb-10 max-w-xl mx-auto leading-relaxed">
-              Transporte oficial da Pousada Inácia, com frota executiva e 4x4 para as cachoeiras.
+              {t("final.lead")}
             </p>
 
             <div className="flex flex-col sm:flex-row gap-3 sm:justify-center">
               <WhatsAppCTA
-                message={WA_MESSAGE}
+                message={waMessage}
                 buttonId="pousada-inacia-final-whatsapp"
                 buttonLocation="pousada-inacia-final"
                 className="inline-flex items-center justify-center gap-2.5 rounded-full px-8 py-4 text-[15px] sm:text-sm font-medium transition-all hover:-translate-y-0.5 hover:shadow-2xl active:scale-[0.97]"
                 style={{ background: "var(--brand-champagne)", color: "var(--c-ink-900)" }}
               >
                 <WhatsAppIcon />
-                Falar no WhatsApp
+                {t("ctaWhatsApp")}
               </WhatsAppCTA>
 
               <QuoteButton
                 className="inline-flex items-center justify-center gap-2 rounded-full px-8 py-4 text-[15px] sm:text-sm font-medium border transition-all hover:-translate-y-0.5 active:scale-[0.97]"
                 style={{ borderColor: "rgba(255,255,255,0.32)", color: "var(--c-paper)" }}
               >
-                Solicitar cotação
+                {t("ctaQuote")}
                 <span style={{ color: "var(--brand-champagne)" }}>&rarr;</span>
               </QuoteButton>
             </div>
