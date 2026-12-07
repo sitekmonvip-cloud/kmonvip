@@ -114,6 +114,7 @@ const vehicleModels = [
 export default function QuoteModal() {
   const t = useTranslations("quoteModal");
   const tc = useTranslations("common");
+  const ta = useTranslations("a11y");
   const { isOpen, close } = useQuoteModal();
   const [step, setStep]   = useState(1);
   const [data, setData]   = useState<FormData>(initialData);
@@ -394,7 +395,7 @@ export default function QuoteModal() {
             <button
               onClick={close}
               className="flex h-9 w-9 items-center justify-center rounded-full bg-ink-50 hover:bg-ink-100 transition-colors text-ink-700"
-              aria-label="Fechar"
+              aria-label={ta("close")}
             >
               <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" strokeWidth="1.5">
                 <path d="M1 1l12 12M13 1L1 13" />

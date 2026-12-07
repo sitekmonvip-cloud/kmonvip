@@ -9,6 +9,7 @@ export default function Hero() {
   const t = useTranslations("hero");
   const tc = useTranslations("common");
   const ts = useTranslations("stats");
+  const ta = useTranslations("a11y");
   const { open: openQuote } = useQuoteModal();
   const videoRef = useRef<HTMLVideoElement>(null);
 
@@ -153,7 +154,7 @@ export default function Hero() {
               fades in on top once it actually renders a frame. */}
           <Image
             src="/images/hero/mercedes-hero.webp"
-            alt="Mercedes Classe E — KMON VIP Transporte Executivo Blindado"
+            alt={ta("heroAlt")}
             width={1024}
             height={441}
             priority
@@ -171,7 +172,7 @@ export default function Hero() {
             disablePictureInPicture
             className="absolute top-0 inset-x-0 w-full h-auto object-contain pointer-events-none"
             style={{ maxHeight: "78vh" }}
-            aria-label="Mercedes Classe E — KMON VIP Transporte Executivo Blindado"
+            aria-label={ta("heroAlt")}
           >
             <source src="/videos/car-hero.mp4"  type="video/mp4" />
             <source src="/videos/car-hero.webm" type="video/webm" />

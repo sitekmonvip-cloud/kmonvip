@@ -20,6 +20,7 @@ export default function Header() {
   const tNav = useTranslations("nav");
   const tCommon = useTranslations("common");
   const tLang = useTranslations("languages");
+  const tA = useTranslations("a11y");
   const locale = useLocale();
   const pathname = usePathname();
   const router = useRouter();
@@ -127,7 +128,7 @@ export default function Header() {
             <button
               onClick={() => setOpen(!open)}
               className="lg:hidden flex h-10 w-10 items-center justify-center rounded-full border border-ink-200 bg-white"
-              aria-label={open ? "Fechar menu" : "Abrir menu"}
+              aria-label={open ? tA("closeMenu") : tA("openMenu")}
               aria-expanded={open}
               aria-controls="mobile-drawer"
             >
@@ -168,7 +169,7 @@ export default function Header() {
         id="mobile-drawer"
         role="dialog"
         aria-modal="true"
-        aria-label="Menu principal"
+        aria-label={tA("mainMenu")}
         className={`fixed inset-y-0 right-0 z-[60] flex flex-col w-full max-w-sm transition-transform duration-500 ease-out lg:hidden ${
           open ? "translate-x-0" : "translate-x-full"
         }`}
@@ -190,7 +191,7 @@ export default function Header() {
           <button
             onClick={() => setOpen(false)}
             className="flex h-10 w-10 items-center justify-center rounded-full border border-white/15 transition-colors hover:bg-white/10"
-            aria-label="Fechar menu"
+            aria-label={tA("closeMenu")}
           >
             <svg
               width="14"

@@ -17,6 +17,7 @@ const services = [
 export default function Services() {
   const t = useTranslations("services");
   const tc = useTranslations("common");
+  const ta = useTranslations("a11y");
   const trackRef = useRef<HTMLDivElement>(null);
   const [activeIdx, setActiveIdx] = useState(0);
 
@@ -67,7 +68,7 @@ export default function Services() {
               disabled={activeIdx === 0}
               className="flex h-10 w-10 items-center justify-center rounded-full border transition-all disabled:opacity-30 hover:bg-ink-900 hover:text-paper hover:border-ink-900"
               style={{ borderColor: "var(--c-ink-200)", color: "var(--c-ink-700)" }}
-              aria-label="Anterior"
+              aria-label={ta("previous")}
             >
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round"><polyline points="15 18 9 12 15 6"/></svg>
             </button>
@@ -76,7 +77,7 @@ export default function Services() {
               disabled={activeIdx === services.length - 1}
               className="flex h-10 w-10 items-center justify-center rounded-full border transition-all disabled:opacity-30 hover:bg-ink-900 hover:text-paper hover:border-ink-900"
               style={{ borderColor: "var(--c-ink-200)", color: "var(--c-ink-700)" }}
-              aria-label="Próximo"
+              aria-label={ta("next")}
             >
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round"><polyline points="9 18 15 12 9 6"/></svg>
             </button>
@@ -183,7 +184,7 @@ export default function Services() {
               borderRadius: "999px",
               background: i === activeIdx ? "var(--c-ink-900)" : "var(--c-ink-200)",
             }}
-            aria-label={`Serviço ${i + 1}`}
+            aria-label={ta("serviceN", { n: i + 1 })}
           />
         ))}
       </div>

@@ -1157,5 +1157,120 @@
       "title2": "A gente te leva.",
       "lead": "Transporte oficial da Pousada Inácia, com frota executiva e 4x4 para as cachoeiras."
     }
+  },
+  "privacy": {
+    "meta": {
+      "title": "Política de Privacidade — KMON VIP",
+      "description": "Como a KMON VIP coleta, armazena, utiliza e protege seus dados pessoais. Política de privacidade em conformidade com a LGPD.",
+      "keywords": [
+        "política de privacidade KMON VIP",
+        "privacidade dados KMON VIP",
+        "LGPD KMON VIP",
+        "tratamento de dados KMON VIP"
+      ]
+    },
+    "crumb": "Política de Privacidade",
+    "h1": "Política de Privacidade",
+    "updated": "Última atualização: junho de 2026",
+    "s1": {
+      "title": "1. Quem somos",
+      "text": "A KMON VIP é uma empresa brasileira sediada em Brasília que oferece serviços de transporte executivo, blindado e diplomático. Esta política descreve como tratamos os dados pessoais coletados em nosso site e em nossas operações."
+    },
+    "s2": {
+      "title": "2. Dados que coletamos",
+      "text": "Coletamos apenas os dados necessários para responder solicitações de cotação, formalizar contratos e operar o serviço contratado, incluindo nome, e-mail, telefone, empresa, cargo e detalhes da agenda de transporte solicitada."
+    },
+    "s3": {
+      "title": "3. Como usamos seus dados",
+      "text": "Seus dados são utilizados exclusivamente para: (i) responder a solicitações de cotação; (ii) formalizar e executar contratos de prestação de serviço; (iii) cumprir obrigações legais e regulatórias; (iv) prevenir fraudes e garantir segurança operacional."
+    },
+    "s4": {
+      "title": "4. Compartilhamento",
+      "text": "Não comercializamos dados. Compartilhamos informações apenas com fornecedores estritamente necessários à operação (ex.: motoristas designados ao seu atendimento) e quando exigido por autoridade competente."
+    },
+    "s5": {
+      "title": "5. Cookies",
+      "text": "Utilizamos cookies essenciais para o funcionamento do site e cookies analíticos para entender o uso geral das páginas. Você pode gerenciar cookies nas configurações do seu navegador."
+    },
+    "s6": {
+      "title": "6. Seus direitos",
+      "text": "Conforme a LGPD, você tem direito de acessar, corrigir, anonimizar, portar e excluir seus dados pessoais, bem como revogar consentimentos. Para exercer seus direitos, entre em contato pelo e-mail <mail>{email}</mail>."
+    },
+    "s7": {
+      "title": "7. Retenção",
+      "text": "Mantemos seus dados pelo tempo necessário para atender às finalidades descritas ou conforme exigido por obrigação legal. Após esse período, os dados são anonimizados ou eliminados."
+    },
+    "s8": {
+      "title": "8. Contato",
+      "text": "Dúvidas sobre esta política podem ser direcionadas ao DPO da KMON VIP pelo e-mail <mail>{email}</mail>."
+    }
+  },
+  "lgpd": {
+    "meta": {
+      "title": "LGPD — Encarregado de Dados KMON VIP",
+      "description": "Informações sobre o tratamento de dados pessoais pela KMON VIP em conformidade com a Lei Geral de Proteção de Dados (LGPD).",
+      "keywords": [
+        "LGPD KMON VIP",
+        "encarregado de dados KMON VIP",
+        "DPO KMON VIP",
+        "Lei Geral de Proteção de Dados KMON VIP",
+        "titular de dados KMON VIP"
+      ]
+    },
+    "crumb": "LGPD",
+    "h1": "LGPD — Proteção de Dados",
+    "updated": "Última atualização: junho de 2026",
+    "commitment": {
+      "title": "Compromisso com a LGPD",
+      "text": "A KMON VIP atua em conformidade com a Lei nº 13.709/2018 (Lei Geral de Proteção de Dados — LGPD), aplicando boas práticas de governança, segurança da informação e respeito aos direitos dos titulares de dados."
+    },
+    "rights": {
+      "title": "Direitos do titular",
+      "intro": "Como titular de dados pessoais tratados pela KMON VIP, você tem direito a:",
+      "items": [
+        "Confirmação da existência de tratamento",
+        "Acesso aos dados",
+        "Correção de dados incompletos, inexatos ou desatualizados",
+        "Anonimização, bloqueio ou eliminação de dados desnecessários",
+        "Portabilidade dos dados",
+        "Eliminação de dados tratados com consentimento",
+        "Informação sobre compartilhamento",
+        "Revogação do consentimento"
+      ]
+    },
+    "dpo": {
+      "title": "Encarregado de Dados (DPO)",
+      "intro": "Para exercer seus direitos ou esclarecer dúvidas sobre o tratamento de dados pessoais, entre em contato com nosso Encarregado de Dados:",
+      "emailLabel": "E-mail:",
+      "response": "Responderemos em até 15 dias corridos."
+    },
+    "legalBasis": {
+      "title": "Base legal",
+      "text": "Tratamos dados pessoais com base em uma ou mais das seguintes hipóteses legais previstas no art. 7º da LGPD: consentimento do titular, execução de contrato, cumprimento de obrigação legal, exercício regular de direitos e legítimo interesse do controlador."
+    },
+    "security": {
+      "title": "Segurança",
+      "text": "Adotamos medidas técnicas e organizacionais para proteger dados pessoais contra acesso não autorizado, perda acidental ou divulgação indevida. Em caso de incidente que possa acarretar risco aos titulares, comunicaremos a ANPD e os afetados nos termos da lei."
+    }
+  },
+  "blog": {
+    "meta": {
+      "title": "Blog KMON VIP — Transporte Executivo, Blindado e Diplomático",
+      "description": "Bastidores, operações e bastões da KMON VIP: conteúdo sobre transporte executivo, blindado e diplomático no Brasil."
+    },
+    "crumb": "Blog",
+    "h1": "A revista digital da KMON VIP",
+    "intro": "Operações, bastidores e conteúdo sobre transporte executivo, blindado e diplomático.",
+    "empty": "Em breve, novos conteúdos."
+  },
+  "a11y": {
+    "openMenu": "Abrir menu",
+    "closeMenu": "Fechar menu",
+    "mainMenu": "Menu principal",
+    "previous": "Anterior",
+    "next": "Próximo",
+    "close": "Fechar",
+    "serviceN": "Serviço {n}",
+    "heroAlt": "Mercedes Classe E — KMON VIP Transporte Executivo Blindado"
   }
 }

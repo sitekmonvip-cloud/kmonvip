@@ -39,6 +39,7 @@ const CARDS_VISIBLE = 4;
 
 export default function Authority() {
   const t = useTranslations("authority");
+  const ta = useTranslations("a11y");
   const [activeIdx, setActiveIdx] = useState(events.length - 1);
   const [isPaused, setIsPaused] = useState(false);
   const userInteractedRef = useRef(false);
@@ -235,7 +236,7 @@ export default function Authority() {
               onClick={() => handleUserPickIdx(Math.max(0, activeIdx - 1))}
               disabled={activeIdx === 0}
               className="flex h-11 w-11 items-center justify-center rounded-full border border-ink-200 bg-white text-ink-900 transition-all hover:bg-ink-900 hover:text-paper hover:border-ink-900 disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:bg-white disabled:hover:text-ink-900"
-              aria-label="Anterior"
+              aria-label={ta("previous")}
             >
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
                 <polyline points="15 18 9 12 15 6" />
@@ -248,7 +249,7 @@ export default function Authority() {
               onClick={() => handleUserPickIdx(Math.min(events.length - 1, activeIdx + 1))}
               disabled={activeIdx === events.length - 1}
               className="flex h-11 w-11 items-center justify-center rounded-full border border-ink-200 bg-white text-ink-900 transition-all hover:bg-ink-900 hover:text-paper hover:border-ink-900 disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:bg-white disabled:hover:text-ink-900"
-              aria-label="Próximo"
+              aria-label={ta("next")}
             >
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
                 <polyline points="9 18 15 12 9 6" />

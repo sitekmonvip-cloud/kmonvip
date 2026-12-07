@@ -2269,5 +2269,120 @@
       "title2": "Wir bringen Sie hin.",
       "lead": "Offizieller Transport der Pousada Inácia, mit Executive-Flotte und 4x4-Fahrzeugen zu den Wasserfällen."
     }
+  },
+  "privacy": {
+    "meta": {
+      "title": "Datenschutzerklärung — KMON VIP",
+      "description": "Wie KMON VIP Ihre personenbezogenen Daten erhebt, speichert, verwendet und schützt. Datenschutzerklärung im Einklang mit dem brasilianischen Datenschutzgesetz LGPD.",
+      "keywords": [
+        "Datenschutzerklärung KMON VIP",
+        "Datenschutz KMON VIP",
+        "LGPD KMON VIP",
+        "Datenverarbeitung KMON VIP"
+      ]
+    },
+    "crumb": "Datenschutzerklärung",
+    "h1": "Datenschutzerklärung",
+    "updated": "Zuletzt aktualisiert: Juni 2026",
+    "s1": {
+      "title": "1. Wer wir sind",
+      "text": "KMON VIP ist ein brasilianisches Unternehmen mit Sitz in Brasília, das Executive-, gepanzerte und diplomatische Transportdienstleistungen anbietet. Diese Erklärung beschreibt, wie wir die auf unserer Website und im Rahmen unseres Betriebs erhobenen personenbezogenen Daten verarbeiten."
+    },
+    "s2": {
+      "title": "2. Welche Daten wir erheben",
+      "text": "Wir erheben nur die Daten, die erforderlich sind, um Angebotsanfragen zu beantworten, Verträge abzuschließen und die beauftragte Leistung zu erbringen, darunter Name, E-Mail-Adresse, Telefonnummer, Unternehmen, Position und Details des gewünschten Transportplans."
+    },
+    "s3": {
+      "title": "3. Wie wir Ihre Daten verwenden",
+      "text": "Ihre Daten werden ausschließlich verwendet, um: (i) Angebotsanfragen zu beantworten; (ii) Dienstleistungsverträge abzuschließen und zu erfüllen; (iii) gesetzliche und regulatorische Pflichten zu erfüllen; (iv) Betrug zu verhindern und die betriebliche Sicherheit zu gewährleisten."
+    },
+    "s4": {
+      "title": "4. Weitergabe",
+      "text": "Wir verkaufen keine Daten. Wir geben Informationen nur an Dienstleister weiter, die für den Betrieb unbedingt erforderlich sind (z. B. die Ihnen zugewiesenen Chauffeure), sowie wenn eine zuständige Behörde dies verlangt."
+    },
+    "s5": {
+      "title": "5. Cookies",
+      "text": "Wir verwenden essenzielle Cookies, damit die Website funktioniert, sowie Analyse-Cookies, um die allgemeine Nutzung der Seiten zu verstehen. Sie können Cookies in den Einstellungen Ihres Browsers verwalten."
+    },
+    "s6": {
+      "title": "6. Ihre Rechte",
+      "text": "Nach der LGPD haben Sie das Recht, auf Ihre personenbezogenen Daten zuzugreifen, sie zu berichtigen, zu anonymisieren, zu übertragen und zu löschen sowie erteilte Einwilligungen zu widerrufen. Um Ihre Rechte auszuüben, schreiben Sie uns an <mail>{email}</mail>."
+    },
+    "s7": {
+      "title": "7. Speicherdauer",
+      "text": "Wir speichern Ihre Daten so lange, wie es zur Erfüllung der beschriebenen Zwecke erforderlich ist oder eine gesetzliche Pflicht es verlangt. Danach werden die Daten anonymisiert oder gelöscht."
+    },
+    "s8": {
+      "title": "8. Kontakt",
+      "text": "Fragen zu dieser Erklärung können Sie an den Datenschutzbeauftragten (DPO) von KMON VIP unter <mail>{email}</mail> richten."
+    }
+  },
+  "lgpd": {
+    "meta": {
+      "title": "LGPD — Datenschutzbeauftragter von KMON VIP",
+      "description": "Informationen zur Verarbeitung personenbezogener Daten durch KMON VIP im Einklang mit dem brasilianischen Datenschutzgesetz (Lei Geral de Proteção de Dados, LGPD).",
+      "keywords": [
+        "LGPD KMON VIP",
+        "Datenschutzbeauftragter KMON VIP",
+        "DPO KMON VIP",
+        "Brasilianisches Datenschutzgesetz KMON VIP",
+        "betroffene Person KMON VIP"
+      ]
+    },
+    "crumb": "LGPD",
+    "h1": "LGPD — Datenschutz",
+    "updated": "Zuletzt aktualisiert: Juni 2026",
+    "commitment": {
+      "title": "Bekenntnis zur LGPD",
+      "text": "KMON VIP handelt im Einklang mit dem Gesetz Nr. 13.709/2018 (brasilianisches Datenschutzgesetz — LGPD), wendet bewährte Verfahren der Governance und Informationssicherheit an und achtet die Rechte der betroffenen Personen."
+    },
+    "rights": {
+      "title": "Rechte der betroffenen Person",
+      "intro": "Als betroffene Person, deren personenbezogene Daten von KMON VIP verarbeitet werden, haben Sie das Recht auf:",
+      "items": [
+        "Bestätigung, dass eine Verarbeitung stattfindet",
+        "Zugang zu den Daten",
+        "Berichtigung unvollständiger, unrichtiger oder veralteter Daten",
+        "Anonymisierung, Sperrung oder Löschung nicht erforderlicher Daten",
+        "Datenübertragbarkeit",
+        "Löschung von Daten, die auf Grundlage einer Einwilligung verarbeitet wurden",
+        "Auskunft über die Weitergabe von Daten",
+        "Widerruf der Einwilligung"
+      ]
+    },
+    "dpo": {
+      "title": "Datenschutzbeauftragter (DPO)",
+      "intro": "Um Ihre Rechte auszuüben oder Fragen zur Verarbeitung personenbezogener Daten zu klären, wenden Sie sich bitte an unseren Datenschutzbeauftragten:",
+      "emailLabel": "E-Mail:",
+      "response": "Wir antworten innerhalb von 15 Kalendertagen."
+    },
+    "legalBasis": {
+      "title": "Rechtsgrundlage",
+      "text": "Wir verarbeiten personenbezogene Daten auf Grundlage einer oder mehrerer der folgenden Rechtsgrundlagen gemäß Art. 7 LGPD: Einwilligung der betroffenen Person, Vertragserfüllung, Erfüllung einer rechtlichen Verpflichtung, ordnungsgemäße Ausübung von Rechten und berechtigtes Interesse des Verantwortlichen."
+    },
+    "security": {
+      "title": "Sicherheit",
+      "text": "Wir treffen technische und organisatorische Maßnahmen, um personenbezogene Daten vor unbefugtem Zugriff, versehentlichem Verlust oder unrechtmäßiger Offenlegung zu schützen. Bei einem Vorfall, der ein Risiko für die betroffenen Personen mit sich bringen kann, informieren wir die ANPD (die brasilianische Datenschutzbehörde) und die Betroffenen nach Maßgabe des Gesetzes."
+    }
+  },
+  "blog": {
+    "meta": {
+      "title": "KMON VIP Blog — Executive-, Panzer- und Diplomatentransport",
+      "description": "Einblicke hinter die Kulissen, Einsätze und Beiträge von KMON VIP rund um Executive-, Panzer- und Diplomatentransport in Brasilien."
+    },
+    "crumb": "Blog",
+    "h1": "Das digitale Magazin von KMON VIP",
+    "intro": "Einsätze, Blicke hinter die Kulissen und Inhalte rund um Executive-, Panzer- und Diplomatentransport.",
+    "empty": "Neue Inhalte folgen in Kürze."
+  },
+  "a11y": {
+    "openMenu": "Menü öffnen",
+    "closeMenu": "Menü schließen",
+    "mainMenu": "Hauptmenü",
+    "previous": "Zurück",
+    "next": "Weiter",
+    "close": "Schließen",
+    "serviceN": "Leistung {n}",
+    "heroAlt": "Mercedes E-Klasse — KMON VIP Gepanzerter Executive-Transport"
   }
 }
