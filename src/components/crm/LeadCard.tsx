@@ -50,6 +50,8 @@ export default function LeadCard({
   // Enter and blur both end the edit; this keeps a single save (or cancel) per edit.
   const nameEditDone = useRef(true);
   const isMeta = lead.source === "meta";
+  // Matches utm_source=linkedin in any casing (e.g. "LinkedIn", "linkedin_ads").
+  const isLinkedIn = /linkedin/i.test(lead.source ?? "");
   const extra = lead.extra;
   const answers = Object.entries(extra?.respostas ?? {});
   const represents = answers.find(([question]) => /representa/i.test(question))?.[1];
@@ -115,10 +117,14 @@ export default function LeadCard({
             >
               <Pencil size={12} />
             </button>
-            {/* Every lead that doesn't come from Meta Lead Ads is a Google lead. */}
+            {/* Every lead that doesn't come from Meta Lead Ads or LinkedIn is a Google lead. */}
             {isMeta ? (
               <span className="ml-1 inline-block rounded-full bg-blue-50 px-2 py-0.5 align-middle text-[11px] font-medium text-blue-700">
                 Meta
+              </span>
+            ) : isLinkedIn ? (
+              <span className="ml-1 inline-block rounded-full bg-violet-50 px-2 py-0.5 align-middle text-[11px] font-medium text-violet-700">
+                LinkedIn
               </span>
             ) : (
               <span className="ml-1 inline-block rounded-full bg-amber-50 px-2 py-0.5 align-middle text-[11px] font-medium text-amber-700">

@@ -136,7 +136,7 @@ export type LeadRow = {
 export type LeadFilters = {
   search?: string;
   /** "meta" = leads from Meta Lead Ads; "site" = everything else. */
-  origin?: "meta" | "site";
+  origin?: "meta" | "site" | "linkedin";
   status?: LeadStatus;
   source?: string;
   from?: string; // ISO date

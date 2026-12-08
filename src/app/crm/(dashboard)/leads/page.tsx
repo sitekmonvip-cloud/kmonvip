@@ -16,7 +16,7 @@ function formatDate(iso: string) {
   return new Date(iso).toLocaleDateString("pt-BR");
 }
 
-type Origin = "" | "site" | "meta";
+type Origin = "" | "site" | "meta" | "linkedin";
 
 function CrmLeadsContent() {
   const searchParams = useSearchParams();
@@ -24,7 +24,7 @@ function CrmLeadsContent() {
   const [rows, setRows] = useState<LeadRow[]>([]);
   const [search, setSearch] = useState("");
   const [status, setStatus] = useState("");
-  const [origin, setOrigin] = useState<Origin>(initialOrigin === "meta" || initialOrigin === "site" ? initialOrigin : "");
+  const [origin, setOrigin] = useState<Origin>(initialOrigin === "meta" || initialOrigin === "site" || initialOrigin === "linkedin" ? initialOrigin : "");
   const [from, setFrom] = useState("");
   const [to, setTo] = useState("");
   const [loading, setLoading] = useState(true);
@@ -166,9 +166,10 @@ function CrmLeadsContent() {
           aria-label="Origem do lead"
         >
           <option value="">Todas as origens</option>
-          {/* Stored/API value stays "site" (= every lead that isn't from Meta); only the label says Google. */}
+          {/* Stored/API value stays "site" (= every lead that isn't from Meta or LinkedIn); only the label says Google. */}
           <option value="site">Google</option>
           <option value="meta">Meta (anúncios)</option>
+          <option value="linkedin">LinkedIn</option>
         </select>
         <input type="date" className={`${inputCls()} max-w-[160px]`} value={from} onChange={(e) => setFrom(e.target.value)} />
         <input type="date" className={`${inputCls()} max-w-[160px]`} value={to} onChange={(e) => setTo(e.target.value)} />

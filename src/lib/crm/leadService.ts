@@ -161,7 +161,7 @@ export const LeadService = {
       WHERE (${search}::text IS NULL OR name ILIKE ${search} OR phone ILIKE ${search} OR company_name ILIKE ${search})
         AND (${filters.status ?? null}::text IS NULL OR status = ${filters.status ?? null})
         AND (${filters.source ?? null}::text IS NULL OR source = ${filters.source ?? null})
-        AND (${filters.origin ?? null}::text IS NULL OR (${filters.origin ?? null} = 'meta' AND source = 'meta') OR (${filters.origin ?? null} = 'site' AND source IS DISTINCT FROM 'meta'))
+        AND (${filters.origin ?? null}::text IS NULL OR (${filters.origin ?? null} = 'meta' AND source = 'meta') OR (${filters.origin ?? null} = 'linkedin' AND source ILIKE '%linkedin%') OR (${filters.origin ?? null} = 'site' AND source IS DISTINCT FROM 'meta' AND COALESCE(source, '') NOT ILIKE '%linkedin%'))
         AND (${filters.from ?? null}::text IS NULL OR created_at >= ${filters.from ?? null}::timestamptz)
         AND (${filters.to ?? null}::text IS NULL OR created_at <= ${filters.to ?? null}::timestamptz)
       ORDER BY created_at DESC
@@ -173,7 +173,7 @@ export const LeadService = {
       WHERE (${search}::text IS NULL OR name ILIKE ${search} OR phone ILIKE ${search} OR company_name ILIKE ${search})
         AND (${filters.status ?? null}::text IS NULL OR status = ${filters.status ?? null})
         AND (${filters.source ?? null}::text IS NULL OR source = ${filters.source ?? null})
-        AND (${filters.origin ?? null}::text IS NULL OR (${filters.origin ?? null} = 'meta' AND source = 'meta') OR (${filters.origin ?? null} = 'site' AND source IS DISTINCT FROM 'meta'))
+        AND (${filters.origin ?? null}::text IS NULL OR (${filters.origin ?? null} = 'meta' AND source = 'meta') OR (${filters.origin ?? null} = 'linkedin' AND source ILIKE '%linkedin%') OR (${filters.origin ?? null} = 'site' AND source IS DISTINCT FROM 'meta' AND COALESCE(source, '') NOT ILIKE '%linkedin%'))
         AND (${filters.from ?? null}::text IS NULL OR created_at >= ${filters.from ?? null}::timestamptz)
         AND (${filters.to ?? null}::text IS NULL OR created_at <= ${filters.to ?? null}::timestamptz)
     `) as { count: number }[];
