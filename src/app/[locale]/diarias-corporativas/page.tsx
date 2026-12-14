@@ -4,6 +4,7 @@ import JsonLd from "@/components/seo/JsonLd";
 import WhatsAppCTA from "@/components/page/WhatsAppCTA";
 import LpHeader from "@/components/diarias/LpHeader";
 import LazyBackgroundVideos from "@/components/LazyBackgroundVideos";
+import Authority from "@/components/Authority";
 import ProposalButton from "@/components/diarias/ProposalButton";
 import { LP_PATH, MIN_HOURS } from "@/components/diarias/config";
 import { breadcrumbSchema, faqSchema, ORG_ID } from "@/components/seo/schemas";
@@ -73,13 +74,6 @@ const YES = [
   "Embaixadas, órgãos públicos e delegações",
 ];
 const NO = ["Corridas avulsas", "Deslocamentos de um único trecho", "Pessoa física"];
-
-const OPS = [
-  { year: "2024", title: "Visita do Presidente Biden", desc: "Comitiva presidencial dos Estados Unidos." },
-  { year: "2024", title: "NFL Brasil", desc: "Primeira partida oficial da NFL no Brasil." },
-  { year: "2025", title: "COP 30, Belém", desc: "Delegações em missão na Amazônia." },
-  { year: "2026", title: "Lançamento Nike", desc: "Evento da nova camisa da Seleção." },
-];
 
 const CLIENTS = [
   { name: "ESPN", src: "/images/logos/espn.svg" },
@@ -275,24 +269,10 @@ export default function DiariasCorporativasPage() {
           </div>
         </section>
 
-        {/* ─── Operações e clientes ─── */}
-        <section className="bg-[#FAF9F5] py-20 text-[#111] md:py-28">
-          <div className="mx-auto max-w-7xl px-5">
-            <div className={s.reveal}>
-              <p className={`${eyebrow} text-[#7D6E49]`}>Operações</p>
-              <h2 className={h2} style={h2Style}>35 anos em agendas que não podem falhar</h2>
-            </div>
-            <div className="mt-12 grid gap-7 sm:grid-cols-2 lg:grid-cols-4">
-              {OPS.map((o) => (
-                <div key={o.title} className={`${s.reveal} border-t border-[#D9D5CC] pt-5`}>
-                  <p className="text-sm tabular-nums text-[#7D6E49]">{o.year}</p>
-                  <h3 className="mt-2 text-lg font-medium">{o.title}</h3>
-                  <p className="mt-2 text-[15px] text-[#5f5c56]">{o.desc}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
+        {/* ─── Grandes marcos (mesma seção da home) ─── */}
+        <div className="bg-[#FAF9F5] text-[#111]">
+          <Authority timelineOnly />
+        </div>
 
         {/* ─── CTA final ─── */}
         <section className="py-20 md:py-28">

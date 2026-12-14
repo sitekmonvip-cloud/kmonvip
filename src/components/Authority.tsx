@@ -37,7 +37,8 @@ const years = Array.from(new Set(events.map((e) => e.year))).sort((a, b) => a - 
 const AUTOPLAY_MS = 3000;
 const CARDS_VISIBLE = 4;
 
-export default function Authority() {
+/** `timelineOnly`: só o quadro de marcos (sem o texto de abertura nem os 3 pilares), usado na LP de diárias. */
+export default function Authority({ timelineOnly = false }: { timelineOnly?: boolean }) {
   const t = useTranslations("authority");
   const [activeIdx, setActiveIdx] = useState(events.length - 1);
   const [isPaused, setIsPaused] = useState(false);
@@ -80,8 +81,9 @@ export default function Authority() {
   };
 
   return (
-    <section id="sobre" className="py-24 md:py-32">
+    <section id={timelineOnly ? "marcos" : "sobre"} className={timelineOnly ? "py-16 md:py-24" : "py-24 md:py-32"}>
       <div className="mx-auto max-w-7xl px-5">
+        {!timelineOnly && (
         <div className="max-w-3xl">
           <span className="text-xs font-medium uppercase tracking-[0.08em] text-ink-500 mb-4 block">
             {t("eyebrow")}
@@ -93,10 +95,11 @@ export default function Authority() {
             {t("subtitle")}
           </p>
         </div>
+        )}
 
         {/* Timeline section */}
         <div
-          className="mt-12 rounded-3xl border border-ink-100 bg-paper p-6 md:p-12"
+          className={`${timelineOnly ? "" : "mt-12 "}rounded-3xl border border-ink-100 bg-paper p-6 md:p-12`}
           onMouseEnter={() => setIsPaused(true)}
           onMouseLeave={() => !userInteractedRef.current && setIsPaused(false)}
         >
@@ -258,6 +261,7 @@ export default function Authority() {
         </div>
 
         {/* 3 Cards below */}
+        {!timelineOnly && (
         <div className="mt-16 grid md:grid-cols-3 gap-6">
           {[
             {
@@ -297,6 +301,7 @@ export default function Authority() {
             </div>
           ))}
         </div>
+        )}
       </div>
     </section>
   );
