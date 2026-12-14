@@ -33,18 +33,36 @@ export const generateMetadata = localizedMetadata({
   ],
 });
 
+const iconProps = { width: 24, height: 24, viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: 1.5, strokeLinecap: "round", strokeLinejoin: "round", "aria-hidden": true } as const;
+
+// Diária: relógio. Evento: grupo de pessoas. Contrato mensal: calendário com confirmação.
+const ICONS = {
+  diaria: (
+    <svg {...iconProps}><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg>
+  ),
+  evento: (
+    <svg {...iconProps}><circle cx="9" cy="8" r="3" /><path d="M3 20v-1a5 5 0 0 1 5-5h2a5 5 0 0 1 5 5v1" /><circle cx="17" cy="9" r="2.5" /><path d="M17 14h1a4 4 0 0 1 4 4v2" /></svg>
+  ),
+  mensal: (
+    <svg {...iconProps}><rect x="3" y="5" width="18" height="16" rx="2" /><path d="M3 10h18M8 3v4M16 3v4M9 15l2 2 4-4" /></svg>
+  ),
+};
+
 const CONTRACTS = [
   {
+    icon: ICONS.diaria,
     tag: `A partir de ${MIN_HOURS} horas`,
     title: "Diária com motorista",
     items: ["Mesmo motorista o dia todo", "Esperas e trechos da agenda incluídos"],
   },
   {
+    icon: ICONS.evento,
     tag: "Vários veículos e dias",
     title: "Eventos e comitivas",
     items: ["Sedans, vans e ônibus na mesma operação", "Coordenação em campo"],
   },
   {
+    icon: ICONS.mensal,
     tag: "Contrato mensal",
     title: "Motorista dedicado",
     items: ["Motorista titular e reserva", "Relatório mensal de uso"],
@@ -209,6 +227,7 @@ export default function DiariasCorporativasPage() {
             <div className="mt-12 grid gap-4 md:grid-cols-3">
               {CONTRACTS.map((c) => (
                 <article key={c.title} className={`${s.reveal} flex flex-col gap-3 rounded-2xl border border-[#E4E1DA] bg-white p-7`}>
+                  <span className="mb-2 flex h-12 w-12 items-center justify-center rounded-full bg-[#F1EDE2] text-[#7D6E49]">{c.icon}</span>
                   <p className="text-sm font-medium text-[#7D6E49]">{c.tag}</p>
                   <h3 className="text-xl font-medium tracking-tight">{c.title}</h3>
                   <ul className="mt-1 space-y-2 border-t border-[#ECE9E2] pt-4 text-[15px] text-[#333]">
