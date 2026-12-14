@@ -150,7 +150,32 @@ export default function DiariasCorporativasPage() {
                 Solicitar proposta <span aria-hidden="true">&rarr;</span>
               </ProposalButton>
             </div>
-            <p className={`${s.rise} ${s.d4} mx-auto mt-6 max-w-xl text-sm leading-relaxed text-white/65`}>
+            <div className={`${s.rise} ${s.d4} mx-auto mt-10 w-full max-w-lg`} role="img" aria-label={`Diária a partir de ${MIN_HOURS} horas, com mais horas conforme a agenda`}>
+              <div className="relative h-2 rounded-full bg-white/15">
+                {/* trecho mínimo: 6 de 8 horas da escala */}
+                <div className="absolute inset-y-0 left-0 w-3/4 overflow-hidden rounded-full">
+                  <div className={`${s.hoursFill} h-full origin-left rounded-full bg-[#BFB08A]`} />
+                </div>
+                {/* horas adicionais, conforme a agenda */}
+                <div className={`${s.hoursExtra} absolute inset-y-0 right-0 w-1/4 rounded-r-full border-y border-r border-dashed border-[#BFB08A]/70`} />
+                {Array.from({ length: MIN_HOURS }, (_, i) => (
+                  <span
+                    key={i}
+                    style={{ left: `${((i + 1) / 8) * 100}%`, ["--i" as string]: i }}
+                    className={`${s.hoursTick} absolute top-1/2 h-3.5 w-3.5 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-[#BFB08A]`}
+                  />
+                ))}
+              </div>
+              <div className="relative mt-3 h-10 text-xs text-white/65">
+                <span className="absolute left-0">Início</span>
+                <span className="absolute right-1/4 pr-2 text-right">
+                  <strong className="block text-sm font-semibold text-[#BFB08A]">{MIN_HOURS} horas</strong>
+                  mínimo
+                </span>
+                <span className="absolute right-0 w-1/4 pl-2 text-left leading-tight">+ horas da agenda</span>
+              </div>
+            </div>
+            <p className={`${s.rise} ${s.d4} mx-auto mt-2 max-w-xl text-sm leading-relaxed text-white/65`}>
               <strong className="font-semibold text-white/85">Diária a partir de {MIN_HOURS} horas</strong>, com esperas e trechos da agenda incluídos.
               Atendemos somente empresas.
             </p>
