@@ -3,6 +3,7 @@ import { Link } from "@/i18n/navigation";
 import JsonLd from "@/components/seo/JsonLd";
 import WhatsAppCTA from "@/components/page/WhatsAppCTA";
 import LpHeader from "@/components/diarias/LpHeader";
+import LazyBackgroundVideos from "@/components/LazyBackgroundVideos";
 import ProposalButton from "@/components/diarias/ProposalButton";
 import { LP_PATH, MIN_HOURS } from "@/components/diarias/config";
 import { breadcrumbSchema, faqSchema, ORG_ID } from "@/components/seo/schemas";
@@ -131,10 +132,16 @@ export default function DiariasCorporativasPage() {
       <main className="flex-1 bg-[#0A0A0A] text-white">
         {/* ─── Hero ─── */}
         <section id="topo" className="relative isolate flex min-h-[88svh] items-center overflow-hidden">
-          <div className={`absolute inset-0 -z-20 ${s.heroImage}`}>
-            <Image src={`${IMG}/hero-sao-paulo.webp`} alt="" fill priority sizes="100vw" className="object-cover object-[50%_40%] saturate-75 brightness-75" />
+          <div className="absolute inset-0 -z-20">
+            {/* Mesmo vídeo da seção Diferenciais da home: poster imediato, vídeo carregado perto da viewport */}
+            <LazyBackgroundVideos
+              sources={[
+                { src: "/videos/diferenciais-desktop.mp4", poster: "/images/diferenciais-bg-desktop.webp", className: "hidden md:block absolute inset-0 h-full w-full object-cover pointer-events-none" },
+                { src: "/videos/diferenciais-mobile.mp4", poster: "/images/diferenciais-bg-mobile.webp", className: "md:hidden absolute inset-0 h-full w-full object-cover pointer-events-none" },
+              ]}
+            />
           </div>
-          <div className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_center,rgba(10,10,10,0.55)_0%,rgba(10,10,10,0.85)_100%)]" />
+          <div className="absolute inset-0 -z-10 bg-[linear-gradient(180deg,rgba(10,10,9,0.7)_0%,rgba(10,10,9,0.55)_50%,rgba(10,10,9,0.85)_100%)]" />
           <div className="absolute inset-x-0 bottom-0 -z-10 h-32 bg-gradient-to-t from-[#0A0A0A] to-transparent" />
 
           <div className="mx-auto max-w-4xl px-5 pb-20 pt-32 text-center">
