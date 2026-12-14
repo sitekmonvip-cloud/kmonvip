@@ -85,7 +85,7 @@ const CLIENTS = [
 ];
 
 const FAQS = [
-  { q: "Qual é o mínimo de contratação?", a: `A diária começa em ${MIN_HOURS} horas. Eventos e contratos mensais são avaliados conforme a operação. Envie a agenda e indicamos o formato ideal.` },
+  { q: `Como funciona a diária de ${MIN_HOURS} horas?`, a: `Você contrata no mínimo ${MIN_HOURS} horas com carro e motorista exclusivos. As esperas e os trajetos da agenda, dentro desse período, estão incluídos. Para jornadas maiores, a proposta considera as horas da sua agenda. Eventos e contratos mensais são avaliados conforme a operação.` },
   { q: "Quem pode contratar?", a: "Empresas, embaixadas, órgãos públicos e delegações, com nota fiscal. Não atendemos pessoa física." },
   { q: "Vocês fazem corridas avulsas?", a: "Não. Trabalhamos com operações planejadas: diária, evento ou contrato." },
   { q: "O que está incluído na diária?", a: "Veículo, motorista treinado em protocolo executivo, combustível, esperas e os trajetos da agenda na cidade contratada." },
@@ -142,13 +142,17 @@ export default function DiariasCorporativasPage() {
             <h1 className={`${s.rise} ${s.d1} text-4xl font-semibold leading-[1.06] sm:text-5xl md:text-[68px]`} style={h2Style}>
               Carro e motorista <em className="whitespace-nowrap text-[#BFB08A]">por diária</em> para a sua empresa
             </h1>
-            <div className={`${s.rise} ${s.d2} mt-10 flex justify-center`}>
+            <p className={`${s.rise} ${s.d2} mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-white/80 md:text-xl`}>
+              Veículo executivo ou blindado com motorista exclusivo, à disposição da agenda da sua diretoria durante todo o dia.
+            </p>
+            <div className={`${s.rise} ${s.d3} mt-9 flex justify-center`}>
               <ProposalButton className={`${pill} bg-[#BFB08A] text-[#0A0A0A]`}>
                 Solicitar proposta <span aria-hidden="true">&rarr;</span>
               </ProposalButton>
             </div>
-            <p className={`${s.rise} ${s.d3} mt-6 text-sm text-white/60`}>
-              Somente empresas · a partir de {MIN_HOURS} horas
+            <p className={`${s.rise} ${s.d4} mx-auto mt-6 max-w-xl text-sm leading-relaxed text-white/65`}>
+              <strong className="font-semibold text-white/85">Diária a partir de {MIN_HOURS} horas</strong>, com esperas e trechos da agenda incluídos.
+              Atendemos somente empresas.
             </p>
           </div>
         </section>
