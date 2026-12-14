@@ -5,6 +5,8 @@ import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { gtmEvent } from "@/lib/tracking/gtm";
 import { useQuoteModal } from "./QuoteModalProvider";
+import { CONTRACT_TYPES, HOURS_OPTIONS, MIN_HOURS } from "@/components/diarias/config";
+import { formatCnpj, isValidCnpj } from "@/components/diarias/cnpj";
 import { trackEvent } from "@/lib/tracking/events";
 import { getAttribution } from "@/lib/tracking/attribution";
 
@@ -57,6 +59,9 @@ const TOTAL_STEPS = 2;
 type FormData = {
   purpose: "empresa";
   serviceType: string;
+  hoursPerDay: string;
+  cnpj: string;
+  noCnpj: boolean;
   city: string;
   startDate: string;
   endDate: string;
@@ -75,6 +80,9 @@ type FormData = {
 const initialData: FormData = {
   purpose: "empresa",
   serviceType: "",
+  hoursPerDay: "",
+  cnpj: "",
+  noCnpj: false,
   city: "",
   startDate: "",
   endDate: "",
@@ -114,7 +122,9 @@ const vehicleModels = [
 export default function QuoteModal() {
   const t = useTranslations("quoteModal");
   const tc = useTranslations("common");
-  const { isOpen, close } = useQuoteModal();
+  const { isOpen, close, variant } = useQuoteModal();
+  const isD = variant === "diarias";
+  const purposeValue = isD ? "diarias-corporativas" : "empresa";
   const [step, setStep]   = useState(1);
   const [data, setData]   = useState<FormData>(initialData);
   const [errors, setErrors] = useState<Record<string, string>>({});
@@ -185,7 +195,21 @@ export default function QuoteModal() {
       if (!data.vehicleProtection) e.vehicleProtection = "Selecione um tipo de veículo.";
       if (!data.vehicleModel) e.vehicleModel = "Modelo do veículo é obrigatório.";
       if (!data.additionalInfo.trim()) e.additionalInfo = "Informações adicionais são obrigatórias.";
+      if (isD) {
+        if (!data.hoursPerDay) e.hoursPerDay = `Informe as horas por dia (mínimo ${MIN_HOURS}).`;
+        if (!data.endDate) e.endDate = "Informe a data de término.";
+        else if (data.startDate && data.endDate < data.startDate)
+          e.endDate = "O término não pode ser antes do início.";
+      }
     } else if (s === 2) {
+      if (isD) {
+        if (!data.company.trim()) e.company = "Informe o nome da empresa.";
+        if (data.noCnpj) {
+          if (!data.cnpj.trim()) e.cnpj = "Informe o documento da instituição.";
+        } else if (!isValidCnpj(data.cnpj)) {
+          e.cnpj = "Informe um CNPJ válido.";
+        }
+      }
       if (!data.fullName.trim()) e.fullName = "Nome é obrigatório.";
       if (!data.email.trim() || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email))
         e.email = "E-mail válido é obrigatório.";
@@ -203,7 +227,7 @@ export default function QuoteModal() {
   const goBack = () => setStep((s) => Math.max(1, s - 1));
 
   // ── Submit ────────────────────────────────────────────────────────
-  const purposeLabel = "Empresa / Empresário";
+  const purposeLabel = isD ? "Diárias corporativas (página de anúncios)" : "Empresa / Empresário";
 
   const buildMessage = () => {
     return [
@@ -214,6 +238,7 @@ export default function QuoteModal() {
       `*Cidade:* ${data.city}`,
       `*Início:* ${data.startDate}`,
       data.endDate ? `*Término:* ${data.endDate}` : "",
+      isD ? `*Horas por dia:* ${data.hoursPerDay}` : "",
       `*Motorista bilíngue:* ${data.bilingualDriver ? "Sim" : "Não"}`,
       `*Tipo de veículo:* ${data.vehicleProtection}`,
       `*Modelo:* ${data.vehicleModel}`,
@@ -227,6 +252,7 @@ export default function QuoteModal() {
       `Telefone: +${data.countryCode} ${data.phone}`,
       data.position ? `Cargo: ${data.position}` : "",
       data.company ? `Empresa: ${data.company}` : "",
+      isD ? `${data.noCnpj ? "Documento" : "CNPJ"}: ${data.cnpj}` : "",
     ]
       .filter(Boolean)
       .join("\n");
@@ -239,6 +265,7 @@ export default function QuoteModal() {
       ["Cidade", data.city],
       ["Início", formatDateBR(data.startDate)],
       ...(data.endDate ? ([["Término", formatDateBR(data.endDate)]] as [string, string][]) : []),
+      ...(isD ? ([["Horas por dia", data.hoursPerDay]] as [string, string][]) : []),
       ["Motorista bilíngue", data.bilingualDriver ? "Sim" : "Não"],
       ["Tipo de veículo", data.vehicleProtection === "blindado" ? "Blindado" : "Convencional"],
       ["Modelo", data.vehicleModel],
@@ -247,6 +274,7 @@ export default function QuoteModal() {
       ["Telefone", `+${data.countryCode} ${data.phone}`],
       ...(data.position ? ([["Cargo", data.position]] as [string, string][]) : []),
       ...(data.company ? ([["Empresa", data.company]] as [string, string][]) : []),
+      ...(isD ? ([[data.noCnpj ? "Documento" : "CNPJ", data.cnpj]] as [string, string][]) : []),
     ];
 
     const rowsHtml = rows
@@ -322,7 +350,7 @@ export default function QuoteModal() {
         countryCode: data.countryCode,
         company: data.company,
         position: data.position,
-        purpose: data.purpose,
+        purpose: purposeValue,
         serviceType: data.serviceType,
         city: data.city,
         vehicleProtection: data.vehicleProtection,
@@ -333,9 +361,10 @@ export default function QuoteModal() {
 
     gtmEvent("quote_submitted", {
       landing_page: window.location.pathname,
-      purpose: data.purpose,
+      purpose: purposeValue,
       service_type: data.serviceType,
       city: data.city,
+      ...(isD ? { hours_per_day: data.hoursPerDay } : {}),
     });
 
     setSubmitted(true);
@@ -420,9 +449,9 @@ export default function QuoteModal() {
                 onClose={close}
               />
             ) : step === 1 ? (
-              <StepDetails data={data} set={set} errors={errors} />
+              <StepDetails data={data} set={set} errors={errors} diarias={isD} />
             ) : (
-              <StepContact data={data} set={set} errors={errors} />
+              <StepContact data={data} set={set} errors={errors} diarias={isD} />
             )}
 
             {/* Subtle "scroll for more" hint — sticks to the bottom of the
@@ -482,11 +511,12 @@ export default function QuoteModal() {
 
 // ─── Step 1: Details ────────────────────────────────────────────────
 function StepDetails({
-  data, set, errors,
+  data, set, errors, diarias,
 }: {
   data: FormData;
   set: <K extends keyof FormData>(k: K, v: FormData[K]) => void;
   errors: Record<string, string>;
+  diarias: boolean;
 }) {
   const t = useTranslations("quoteModal");
   return (
@@ -501,9 +531,13 @@ function StepDetails({
           className={inputCls(!!errors.serviceType)}
         >
           <option value="">{t("step2.selectPlaceholder")}</option>
-          {serviceTypes.map((s) => (
-            <option key={s.key} value={s.value}>{t(`step2.serviceOptions.${s.key}`)}</option>
-          ))}
+          {diarias
+            ? CONTRACT_TYPES.map((c) => (
+                <option key={c.value} value={c.value}>{c.value}</option>
+              ))
+            : serviceTypes.map((s) => (
+                <option key={s.key} value={s.value}>{t(`step2.serviceOptions.${s.key}`)}</option>
+              ))}
         </select>
       </Field>
 
@@ -526,15 +560,32 @@ function StepDetails({
             className={inputCls(!!errors.startDate)}
           />
         </Field>
-        <Field label={t("step2.endDate")}>
+        <Field label={diarias ? `${t("step2.endDate")} *` : t("step2.endDate")} error={errors.endDate}>
           <input
             type="date"
             value={data.endDate}
+            min={data.startDate || undefined}
             onChange={(e) => set("endDate", e.target.value)}
-            className={inputCls(false)}
+            className={inputCls(!!errors.endDate)}
           />
         </Field>
       </div>
+
+      {diarias && (
+        <Field label="Horas por dia *" error={errors.hoursPerDay}>
+          <select
+            value={data.hoursPerDay}
+            onChange={(e) => set("hoursPerDay", e.target.value)}
+            className={inputCls(!!errors.hoursPerDay)}
+          >
+            <option value="">{t("step2.selectPlaceholder")}</option>
+            {HOURS_OPTIONS.map((h) => (
+              <option key={h} value={h}>{h}</option>
+            ))}
+          </select>
+          <p className="mt-1.5 text-xs text-ink-500">Atendemos somente empresas, com diárias a partir de {MIN_HOURS} horas.</p>
+        </Field>
+      )}
 
       {/* Toggle Motorista Bilíngue */}
       <label className="flex items-center gap-3 cursor-pointer select-none">
@@ -619,11 +670,12 @@ function StepDetails({
 
 // ─── Step 2: Contact ────────────────────────────────────────────────
 function StepContact({
-  data, set, errors,
+  data, set, errors, diarias,
 }: {
   data: FormData;
   set: <K extends keyof FormData>(k: K, v: FormData[K]) => void;
   errors: Record<string, string>;
+  diarias: boolean;
 }) {
   const t = useTranslations("quoteModal");
   return (
@@ -687,15 +739,35 @@ function StepContact({
         />
       </Field>
 
-      <Field label={t("step3.company")}>
+      <Field label={diarias ? `${t("step3.company")} *` : t("step3.company")} error={errors.company}>
         <input
           type="text"
           value={data.company}
           onChange={(e) => set("company", e.target.value)}
           placeholder={t("step3.placeholderCompany")}
-          className={inputCls(false)}
+          className={inputCls(!!errors.company)}
         />
       </Field>
+
+      {diarias && (
+        <Field label={`${data.noCnpj ? "Documento da instituição" : "CNPJ"} *`} error={errors.cnpj}>
+          <input
+            type="text"
+            inputMode={data.noCnpj ? "text" : "numeric"}
+            value={data.cnpj}
+            onChange={(e) => set("cnpj", data.noCnpj ? e.target.value : formatCnpj(e.target.value))}
+            placeholder={data.noCnpj ? "Ex.: embaixada, órgão público" : "00.000.000/0000-00"}
+            className={inputCls(!!errors.cnpj)}
+          />
+          <button
+            type="button"
+            onClick={() => { set("noCnpj", !data.noCnpj); set("cnpj", ""); }}
+            className="mt-2 text-xs text-ink-500 underline underline-offset-2 hover:text-ink-900"
+          >
+            {data.noCnpj ? "Tenho CNPJ" : "Não tenho CNPJ (embaixada ou órgão público)"}
+          </button>
+        </Field>
+      )}
     </div>
   );
 }

@@ -1,4 +1,5 @@
 import Image from "next/image";
+import ProposalButton from "./ProposalButton";
 
 const LINKS = [
   ["Contratação", "#formas"],
@@ -25,12 +26,11 @@ export default function LpHeader() {
             </li>
           ))}
         </ul>
-        <a
-          href="#proposta"
+        <ProposalButton
           className="ml-auto inline-flex min-h-11 items-center rounded-full bg-[#111] px-5 text-sm font-medium text-white transition-colors hover:bg-[#2a2a2a] md:ml-0"
         >
           Solicitar proposta
-        </a>
+        </ProposalButton>
       </nav>
     </header>
   );

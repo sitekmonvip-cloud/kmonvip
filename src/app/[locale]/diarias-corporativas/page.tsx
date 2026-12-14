@@ -3,7 +3,7 @@ import { Link } from "@/i18n/navigation";
 import JsonLd from "@/components/seo/JsonLd";
 import WhatsAppCTA from "@/components/page/WhatsAppCTA";
 import LpHeader from "@/components/diarias/LpHeader";
-import DiariasQuoteForm from "@/components/diarias/DiariasQuoteForm";
+import ProposalButton from "@/components/diarias/ProposalButton";
 import { LP_PATH, MIN_HOURS } from "@/components/diarias/config";
 import { breadcrumbSchema, faqSchema, ORG_ID } from "@/components/seo/schemas";
 import { BRAND_EMAIL, SITE_URL } from "@/lib/seo/constants";
@@ -165,9 +165,9 @@ export default function DiariasCorporativasPage() {
                 Sedans executivos e blindados, SUVs, vans e ônibus com motorista à disposição da diretoria, dos convidados e das comitivas. A agenda é planejada antes, não na hora.
               </p>
               <div className={`${s.rise} ${s.d4} mt-8 flex flex-col gap-3 sm:flex-row`}>
-                <a href="#proposta" className={`${pill} bg-white text-[#0A0A0A]`}>
+                <ProposalButton className={`${pill} bg-white text-[#0A0A0A]`}>
                   Solicitar proposta <span aria-hidden="true">&rarr;</span>
-                </a>
+                </ProposalButton>
                 <a href="#formas" className={`${pill} border border-white/40 text-white hover:border-white`}>Formas de contratação</a>
               </div>
               <p className={`${s.rise} ${s.d4} mt-8 text-sm text-white/60`}>
@@ -179,9 +179,23 @@ export default function DiariasCorporativasPage() {
                 <li>Motoristas bilíngues</li>
               </ul>
             </div>
-            <div id="proposta" className="scroll-mt-28">
-              <DiariasQuoteForm />
-            </div>
+            <aside id="proposta" className={`${s.rise} ${s.d4} rounded-3xl border border-white/15 bg-[#0A0A0A]/75 p-7 backdrop-blur sm:p-9`}>
+              <p className={`${eyebrow} text-[#BFB08A]`}>Como pedir uma proposta</p>
+              <h2 className="mt-3 text-2xl font-bold italic leading-tight sm:text-3xl" style={h2Style}>
+                Envie a agenda e devolvemos uma proposta montada para ela
+              </h2>
+              <ol className="mt-6 space-y-4 text-sm leading-relaxed text-white/75">
+                <li className="flex gap-4"><span className="font-semibold text-[#BFB08A]">1</span><span>Informe a operação: tipo de contratação, cidade, datas, horas por dia e veículo.</span></li>
+                <li className="flex gap-4"><span className="font-semibold text-[#BFB08A]">2</span><span>Identifique a empresa: nome, CNPJ e seus dados de contato.</span></li>
+                <li className="flex gap-4"><span className="font-semibold text-[#BFB08A]">3</span><span>Nossa equipe retorna com a proposta e confirma os detalhes da operação.</span></li>
+              </ol>
+              <ProposalButton className={`${pill} mt-8 w-full bg-[#BFB08A] text-[#0A0A0A]`}>
+                Solicitar proposta <span aria-hidden="true">&rarr;</span>
+              </ProposalButton>
+              <p className="mt-4 text-center text-xs text-white/50">
+                Atendemos somente empresas e instituições, com diárias a partir de {MIN_HOURS} horas.
+              </p>
+            </aside>
           </div>
         </section>
 
@@ -227,7 +241,7 @@ export default function DiariasCorporativasPage() {
               ))}
             </div>
             <div className="mt-10">
-              <a href="#proposta" className={`${pill} bg-[#111] text-white`}>Solicitar proposta <span aria-hidden="true">&rarr;</span></a>
+              <ProposalButton className={`${pill} bg-[#111] text-white`}>Solicitar proposta <span aria-hidden="true">&rarr;</span></ProposalButton>
             </div>
           </div>
         </section>
@@ -393,7 +407,7 @@ export default function DiariasCorporativasPage() {
               <h2 className={h2} style={h2Style}>Planeje a próxima agenda da sua diretoria</h2>
               <p className="mt-4 max-w-lg text-white/65">Envie datas, cidades e passageiros. Devolvemos uma proposta fechada, por diária, evento ou contrato mensal.</p>
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-                <a href="#proposta" className={`${pill} bg-white text-[#0A0A0A]`}>Solicitar proposta <span aria-hidden="true">&rarr;</span></a>
+                <ProposalButton className={`${pill} bg-white text-[#0A0A0A]`}>Solicitar proposta <span aria-hidden="true">&rarr;</span></ProposalButton>
                 <WhatsAppCTA message={WA_MESSAGE} buttonId="diarias-final-whatsapp" buttonLocation="diarias-final" className={`${pill} border border-white/30 text-white hover:border-white/70`}>
                   Falar com um consultor
                 </WhatsAppCTA>
