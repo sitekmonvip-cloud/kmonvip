@@ -35,79 +35,68 @@ const CONTRACTS = [
   {
     tag: `A partir de ${MIN_HOURS} horas`,
     title: "Diária com motorista",
-    desc: "Carro e motorista exclusivos para um executivo ou uma diretoria durante o dia.",
-    items: ["Mesmo motorista o dia todo", "Esperas e trechos da agenda incluídos", "Roteiro revisado antes da operação"],
+    items: ["Mesmo motorista o dia todo", "Esperas e trechos da agenda incluídos"],
   },
   {
     tag: "Vários veículos e dias",
     title: "Eventos e comitivas",
-    desc: "Congressos, lançamentos, roadshows e delegações com coordenação única.",
-    items: ["Sedans, vans e ônibus na mesma operação", "Coordenação da operação em campo", "Receptivo dos convidados"],
+    items: ["Sedans, vans e ônibus na mesma operação", "Coordenação em campo"],
   },
   {
     tag: "Contrato mensal",
     title: "Motorista dedicado",
-    desc: "Transporte contínuo para a diretoria, com frota e motorista fixos.",
-    items: ["Motorista titular e reserva", "Relatório mensal de uso", "Faturamento com nota fiscal"],
+    items: ["Motorista titular e reserva", "Relatório mensal de uso"],
   },
 ];
 
 const FLEET = [
-  { name: "Sedan executivo", model: "Toyota Corolla ou similar", pax: "1 a 4 passageiros", image: `${FLEET_IMG}/corola-sedan-executivo.webp`, alt: "Sedan executivo Toyota Corolla", desc: "Diária para a agenda de executivos e visitantes." },
-  { name: "Sedan blindado", model: "Mercedes-Benz Classe E Blindado ou similar", pax: "1 a 4 passageiros", image: `${FLEET_IMG}/classe-e.webp`, alt: "Mercedes-Benz Classe E blindado preto", desc: "Diretoria e autoridades que pedem proteção com discrição." },
-  { name: "SUV blindado", model: "Jeep Commander Blindado ou similar", pax: "1 a 4 passageiros", image: `${FLEET_IMG}/suv-commander.webp`, alt: "Jeep Commander blindado", desc: "Agendas de segurança elevada com mais espaço a bordo." },
-  { name: "Mini van executiva", model: "Mercedes-Benz Vito ou similar", pax: "Até 7 passageiros", image: `${FLEET_IMG}/mini-van-vito.webp`, alt: "Mini van executiva Mercedes-Benz Vito", desc: "Pequenas comitivas e equipes em roadshow." },
-  { name: "Van executiva", model: "Mercedes-Benz Sprinter ou similar", pax: "8 a 15 passageiros", image: `${FLEET_IMG}/sprinter.webp`, alt: "Van executiva Mercedes-Benz Sprinter", desc: "Grupos de convidados em eventos corporativos." },
-  { name: "Ônibus premium", model: "Marcopolo Paradiso ou similar", pax: "30 a 50 passageiros", image: `${FLEET_IMG}/onibus-executivo.webp`, alt: "Ônibus executivo premium", desc: "Delegações e deslocamentos de congresso." },
+  { name: "Sedan executivo", model: "Toyota Corolla ou similar", pax: "1 a 4 passageiros", image: `${FLEET_IMG}/corola-sedan-executivo.webp`, alt: "Sedan executivo Toyota Corolla" },
+  { name: "Sedan blindado", model: "Mercedes-Benz Classe E Blindado ou similar", pax: "1 a 4 passageiros", image: `${FLEET_IMG}/classe-e.webp`, alt: "Mercedes-Benz Classe E blindado preto" },
+  { name: "SUV blindado", model: "Jeep Commander Blindado ou similar", pax: "1 a 4 passageiros", image: `${FLEET_IMG}/suv-commander.webp`, alt: "Jeep Commander blindado" },
+  { name: "Mini van executiva", model: "Mercedes-Benz Vito ou similar", pax: "Até 7 passageiros", image: `${FLEET_IMG}/mini-van-vito.webp`, alt: "Mini van executiva Mercedes-Benz Vito" },
+  { name: "Van executiva", model: "Mercedes-Benz Sprinter ou similar", pax: "8 a 15 passageiros", image: `${FLEET_IMG}/sprinter.webp`, alt: "Van executiva Mercedes-Benz Sprinter" },
+  { name: "Ônibus premium", model: "Marcopolo Paradiso ou similar", pax: "30 a 50 passageiros", image: `${FLEET_IMG}/onibus-executivo.webp`, alt: "Ônibus executivo premium" },
 ];
 
 const STEPS = [
-  { title: "Agenda", desc: "Você informa os dias, as cidades, os passageiros e os compromissos." },
-  { title: "Proposta", desc: "Montamos a operação com veículos e motoristas e enviamos o valor fechado." },
-  { title: "Na diária", desc: "Motorista treinado em protocolo executivo, à disposição durante todo o período." },
-  { title: "Faturamento", desc: "Nota fiscal para a empresa, por diária, evento ou mês." },
-];
-
-const DAY = [
-  { part: "Manhã", who: "Diretoria", items: [["Retirada no hotel", "07h30"], ["Reunião na Faria Lima", "09h"]] },
-  { part: "Tarde", who: "Clientes", items: [["Almoço nos Jardins", "12h30"], ["Visita em Barueri", "15h"]] },
-  { part: "Noite", who: "Evento", items: [["Lançamento", "18h"], ["Jantar e retorno", "21h"]] },
+  { title: "Agenda", desc: "Você envia datas, cidades e passageiros." },
+  { title: "Proposta", desc: "Montamos a operação e enviamos o valor fechado." },
+  { title: "Operação", desc: "Motorista à disposição durante todo o período." },
+  { title: "Faturamento", desc: "Nota fiscal para a empresa." },
 ];
 
 const YES = [
-  "Empresas que precisam de carro e motorista por diária",
-  "Agendas de diretoria, conselho e visitantes internacionais",
-  "Eventos, congressos, roadshows e comitivas",
+  "Diárias para diretoria e visitantes",
+  "Eventos, congressos e comitivas",
   "Contratos mensais com motorista dedicado",
   "Embaixadas, órgãos públicos e delegações",
 ];
-const NO = ["Corridas avulsas e chamadas de última hora", "Deslocamentos de um único trecho", "Pessoa física", "Festas e cerimônias particulares"];
+const NO = ["Corridas avulsas", "Deslocamentos de um único trecho", "Pessoa física"];
 
 const OPS = [
-  { year: "2024", title: "Visita do Presidente Biden", desc: "Receptivo executivo e blindado para a comitiva presidencial dos Estados Unidos." },
-  { year: "2024", title: "NFL Brasil", desc: "Operação para a primeira partida oficial da NFL sediada no Brasil." },
-  { year: "2025", title: "COP 30, Belém", desc: "Frota executiva para delegações em missão na Amazônia." },
-  { year: "2026", title: "Lançamento Nike", desc: "Receptivo executivo para o evento de apresentação da nova camisa oficial da Seleção." },
+  { year: "2024", title: "Visita do Presidente Biden", desc: "Comitiva presidencial dos Estados Unidos." },
+  { year: "2024", title: "NFL Brasil", desc: "Primeira partida oficial da NFL no Brasil." },
+  { year: "2025", title: "COP 30, Belém", desc: "Delegações em missão na Amazônia." },
+  { year: "2026", title: "Lançamento Nike", desc: "Evento da nova camisa da Seleção." },
 ];
 
 const CLIENTS = [
+  { name: "ESPN", src: "/images/logos/espn.svg" },
   { name: "Google", src: "/images/logos/google.webp" },
+  { name: "Live ABA", src: "/images/logos/live-aba.webp" },
   { name: "Microsoft", src: "/images/logos/microsoft.webp" },
   { name: "Shell", src: "/images/logos/shell-.webp" },
   { name: "XP Investimentos", src: "/images/logos/xp.webp" },
 ];
 
 const FAQS = [
-  { q: "Como funciona a contratação?", a: `Atendemos por diária, a partir de ${MIN_HOURS} horas, por evento ou em contrato mensal. A proposta é montada a partir da agenda que você envia.` },
-  { q: "Qual é o mínimo de contratação?", a: `A diária começa em ${MIN_HOURS} horas. Eventos e contratos mensais são avaliados conforme a operação: número de veículos, dias e período. Envie a agenda e indicamos o formato ideal.` },
-  { q: "Quem pode contratar?", a: "Empresas, embaixadas, órgãos públicos e delegações, com faturamento e nota fiscal. Não atendemos pessoa física." },
-  { q: "Vocês fazem corridas avulsas?", a: "Não. Trabalhamos com operações planejadas para empresas. Traslados entram quando fazem parte de uma diária, evento ou contrato." },
-  { q: "O que está incluído na diária?", a: "Veículo, motorista treinado em protocolo executivo, combustível, esperas e os trajetos da agenda dentro da cidade contratada." },
-  { q: "Há veículos blindados e motorista bilíngue?", a: "Sim. Operamos sedans e SUVs blindados e contamos com motoristas bilíngues. Informe a preferência no formulário e confirmamos na proposta." },
-  { q: "Com quanto tempo de antecedência devo solicitar?", a: "Para uma diária com um veículo, 48 horas costuma ser suficiente. Para eventos, comitivas e operações com mais de dois veículos, recomendamos pelo menos duas semanas." },
-  { q: "Há suporte durante a operação?", a: "Sim. Durante o contrato, uma central acompanha a operação 24 horas e ajusta mudanças de agenda com o motorista." },
+  { q: "Qual é o mínimo de contratação?", a: `A diária começa em ${MIN_HOURS} horas. Eventos e contratos mensais são avaliados conforme a operação. Envie a agenda e indicamos o formato ideal.` },
+  { q: "Quem pode contratar?", a: "Empresas, embaixadas, órgãos públicos e delegações, com nota fiscal. Não atendemos pessoa física." },
+  { q: "Vocês fazem corridas avulsas?", a: "Não. Trabalhamos com operações planejadas: diária, evento ou contrato." },
+  { q: "O que está incluído na diária?", a: "Veículo, motorista treinado em protocolo executivo, combustível, esperas e os trajetos da agenda na cidade contratada." },
+  { q: "Há veículos blindados e motorista bilíngue?", a: "Sim. Informe a preferência no formulário e confirmamos na proposta." },
+  { q: "Com quanto tempo de antecedência devo solicitar?", a: "Para uma diária com um veículo, 48 horas costuma ser suficiente. Para eventos e comitivas, recomendamos duas semanas." },
   { q: "Em quais cidades vocês atendem?", a: "Brasília, São Paulo, Rio de Janeiro, Belo Horizonte, Manaus e Belém. Outras cidades sob consulta." },
-  { q: "Como é feito o faturamento?", a: "Por proposta aprovada, com nota fiscal para a empresa contratante." },
 ];
 
 const eyebrow = "text-[11px] font-medium uppercase tracking-[0.2em]";
@@ -140,79 +129,43 @@ export default function DiariasCorporativasPage() {
       />
 
       <main className="flex-1 bg-[#0A0A0A] text-white">
-        {/* ─── Hero + formulário ─── */}
-        <section id="topo" className="relative isolate overflow-hidden">
+        {/* ─── Hero ─── */}
+        <section id="topo" className="relative isolate flex min-h-[88svh] items-center overflow-hidden">
           <div className={`absolute inset-0 -z-20 ${s.heroImage}`}>
             <Image src={`${IMG}/hero-sao-paulo.webp`} alt="" fill priority sizes="100vw" className="object-cover object-[50%_40%] saturate-75 brightness-75" />
           </div>
-          <div className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(10,10,10,0.94)_0%,rgba(10,10,10,0.78)_42%,rgba(10,10,10,0.4)_72%,rgba(10,10,10,0.6)_100%)]" />
-          <div className="absolute inset-x-0 bottom-0 -z-10 h-40 bg-gradient-to-t from-[#0A0A0A] to-transparent" />
+          <div className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_center,rgba(10,10,10,0.55)_0%,rgba(10,10,10,0.85)_100%)]" />
+          <div className="absolute inset-x-0 bottom-0 -z-10 h-32 bg-gradient-to-t from-[#0A0A0A] to-transparent" />
 
-          <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 pb-16 pt-32 md:pt-40 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16 lg:pb-24">
-            <div>
-              <div className={`${s.rise} ${s.d1} mb-7 flex items-center gap-4`}>
-                <span className="text-[22px] font-bold italic" style={{ letterSpacing: "-0.03em" }}>KMON</span>
-                <span className={`${eyebrow} border-l border-white/35 pl-4 leading-relaxed text-white/80`}>
-                  Transporte executivo
-                  <br />
-                  para empresas
-                </span>
-              </div>
-              <h1 className={`${s.rise} ${s.d2} text-4xl font-bold italic leading-[1.03] sm:text-5xl md:text-[64px]`} style={h2Style}>
-                Carro e motorista <em className="text-[#BFB08A]">por diária</em> para a sua empresa
-              </h1>
-              <p className={`${s.rise} ${s.d3} mt-6 max-w-xl text-base leading-relaxed text-white/75 md:text-lg`}>
-                Sedans executivos e blindados, SUVs, vans e ônibus com motorista à disposição da diretoria, dos convidados e das comitivas. A agenda é planejada antes, não na hora.
-              </p>
-              <div className={`${s.rise} ${s.d4} mt-8 flex flex-col gap-3 sm:flex-row`}>
-                <ProposalButton className={`${pill} bg-white text-[#0A0A0A]`}>
-                  Solicitar proposta <span aria-hidden="true">&rarr;</span>
-                </ProposalButton>
-                <a href="#formas" className={`${pill} border border-white/40 text-white hover:border-white`}>Formas de contratação</a>
-              </div>
-              <p className={`${s.rise} ${s.d4} mt-8 text-sm text-white/60`}>
-                Diárias a partir de {MIN_HOURS} horas · eventos · contratos mensais · somente empresas
-              </p>
-              <ul className={`${s.rise} ${s.d4} mt-6 flex flex-wrap gap-x-6 gap-y-2 border-t border-white/15 pt-5 text-sm text-white/70`}>
-                <li><strong className="font-semibold text-white">35+ anos</strong> de operação</li>
-                <li>Frota executiva e blindada</li>
-                <li>Motoristas bilíngues</li>
-              </ul>
-            </div>
-            <aside id="proposta" className={`${s.rise} ${s.d4} rounded-3xl border border-white/15 bg-[#0A0A0A]/75 p-7 backdrop-blur sm:p-9`}>
-              <p className={`${eyebrow} text-[#BFB08A]`}>Como pedir uma proposta</p>
-              <h2 className="mt-3 text-2xl font-bold italic leading-tight sm:text-3xl" style={h2Style}>
-                Envie a agenda e devolvemos uma proposta montada para ela
-              </h2>
-              <ol className="mt-6 space-y-4 text-sm leading-relaxed text-white/75">
-                <li className="flex gap-4"><span className="font-semibold text-[#BFB08A]">1</span><span>Informe a operação: tipo de contratação, cidade, datas, horas por dia e veículo.</span></li>
-                <li className="flex gap-4"><span className="font-semibold text-[#BFB08A]">2</span><span>Identifique a empresa: nome, CNPJ e seus dados de contato.</span></li>
-                <li className="flex gap-4"><span className="font-semibold text-[#BFB08A]">3</span><span>Nossa equipe retorna com a proposta e confirma os detalhes da operação.</span></li>
-              </ol>
-              <ProposalButton className={`${pill} mt-8 w-full bg-[#BFB08A] text-[#0A0A0A]`}>
+          <div className="mx-auto max-w-4xl px-5 pb-20 pt-32 text-center">
+            <h1 className={`${s.rise} ${s.d1} text-4xl font-semibold leading-[1.06] sm:text-5xl md:text-[68px]`} style={h2Style}>
+              Carro e motorista <em className="whitespace-nowrap text-[#BFB08A]">por diária</em> para a sua empresa
+            </h1>
+            <div className={`${s.rise} ${s.d2} mt-10 flex justify-center`}>
+              <ProposalButton className={`${pill} bg-[#BFB08A] text-[#0A0A0A]`}>
                 Solicitar proposta <span aria-hidden="true">&rarr;</span>
               </ProposalButton>
-              <p className="mt-4 text-center text-xs text-white/50">
-                Atendemos somente empresas e instituições, com diárias a partir de {MIN_HOURS} horas.
-              </p>
-            </aside>
+            </div>
+            <p className={`${s.rise} ${s.d3} mt-6 text-sm text-white/60`}>
+              Somente empresas · a partir de {MIN_HOURS} horas
+            </p>
           </div>
         </section>
 
-        {/* ─── Diferenciais ─── */}
-        <section aria-label="Diferenciais" className="border-y border-white/10 bg-[#161616]">
-          <div className="mx-auto grid max-w-7xl sm:grid-cols-3">
-            {[
-              ["Somente empresas", "Diárias, eventos e contratos faturados para a empresa contratante."],
-              [`A partir de ${MIN_HOURS} horas`, "Carro e motorista exclusivos durante todo o período contratado."],
-              ["Agenda planejada", "Trajetos, esperas e horários definidos com a sua equipe antes da operação."],
-            ].map(([t, d], i) => (
-              <div key={t} className={`px-5 py-8 md:px-8 ${i > 0 ? "border-t border-white/10 sm:border-l sm:border-t-0" : ""}`}>
-                <p className="text-sm tabular-nums text-[#BFB08A]">0{i + 1}</p>
-                <p className="mt-2 text-base font-medium">{t}</p>
-                <p className="mt-1 text-sm text-white/55">{d}</p>
-              </div>
-            ))}
+        {/* ─── Clientes ─── */}
+        <section aria-label="Empresas atendidas" className="overflow-hidden border-b border-[#E4E1DA] bg-[#FAF9F5] py-8">
+          <p className="mb-6 text-center text-xs font-medium uppercase tracking-[0.18em] text-[#6d6a64]">Empresas que confiam na KMON VIP</p>
+          <div className="relative">
+            <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-24 bg-gradient-to-r from-[#FAF9F5] to-transparent md:w-40" />
+            <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-24 bg-gradient-to-l from-[#FAF9F5] to-transparent md:w-40" />
+            <ul className="flex w-max animate-marquee items-center">
+              {[...CLIENTS, ...CLIENTS].map((c, i) => (
+                <li key={`${c.name}-${i}`} aria-hidden={i >= CLIENTS.length ? true : undefined} className="mx-7 flex h-14 w-[140px] shrink-0 items-center justify-center md:mx-10">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={c.src} alt={i < CLIENTS.length ? c.name : ""} className="max-h-10 w-auto max-w-[130px] object-contain opacity-60 grayscale" />
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
 
@@ -222,17 +175,13 @@ export default function DiariasCorporativasPage() {
             <div className={`${s.reveal} max-w-2xl`}>
               <p className={`${eyebrow} text-[#7D6E49]`}>Contratação</p>
               <h2 className={h2} style={h2Style}>Três formas de contratar</h2>
-              <p className="mt-4 text-[#5f5c56]">
-                Toda contratação começa pela agenda: datas, cidades, passageiros e horários. A partir dela montamos a operação e enviamos uma proposta fechada.
-              </p>
             </div>
             <div className="mt-12 grid gap-4 md:grid-cols-3">
               {CONTRACTS.map((c) => (
                 <article key={c.title} className={`${s.reveal} flex flex-col gap-3 rounded-2xl border border-[#E4E1DA] bg-white p-7`}>
                   <p className="text-sm font-medium text-[#7D6E49]">{c.tag}</p>
                   <h3 className="text-xl font-medium tracking-tight">{c.title}</h3>
-                  <p className="text-[15px] text-[#5f5c56]">{c.desc}</p>
-                  <ul className="mt-2 space-y-2 border-t border-[#ECE9E2] pt-4 text-[15px] text-[#333]">
+                  <ul className="mt-1 space-y-2 border-t border-[#ECE9E2] pt-4 text-[15px] text-[#333]">
                     {c.items.map((it) => (
                       <li key={it} className="flex gap-2"><span className="text-[#7D6E49]" aria-hidden="true">—</span>{it}</li>
                     ))}
@@ -252,7 +201,6 @@ export default function DiariasCorporativasPage() {
             <div className={`${s.reveal} max-w-2xl`}>
               <p className={`${eyebrow} text-[#BFB08A]`}>Frota</p>
               <h2 className={h2} style={h2Style}>Um veículo para cada tipo de agenda</h2>
-              <p className="mt-4 text-white/60">Escolha o veículo na proposta ou peça nossa indicação conforme o número de passageiros e a operação.</p>
             </div>
             <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {FLEET.map((v) => (
@@ -266,7 +214,6 @@ export default function DiariasCorporativasPage() {
                       <li className="flex items-center gap-2.5"><span className="h-px w-4 bg-[#BFB08A]" aria-hidden="true" />{v.pax}</li>
                       <li className="flex items-center gap-2.5"><span className="h-px w-4 bg-[#BFB08A]" aria-hidden="true" />{v.model}</li>
                     </ul>
-                    <p className="mt-3 text-sm leading-relaxed text-white/55">{v.desc}</p>
                   </div>
                 </article>
               ))}
@@ -283,8 +230,7 @@ export default function DiariasCorporativasPage() {
           <div className="mx-auto max-w-7xl px-5">
             <div className={`${s.reveal} max-w-2xl`}>
               <p className={`${eyebrow} text-[#BFB08A]`}>Como funciona</p>
-              <h2 className={h2} style={h2Style}>Em uma agenda corporativa, nada é decidido na hora</h2>
-              <p className="mt-4 text-white/60">Por isso combinamos tudo antes: horários, trajetos, esperas e pontos de encontro.</p>
+              <h2 className={h2} style={h2Style}>Tudo combinado antes da operação</h2>
             </div>
             <ol className="mt-14 grid gap-10 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
               {STEPS.map((st, i) => (
@@ -298,59 +244,12 @@ export default function DiariasCorporativasPage() {
           </div>
         </section>
 
-        {/* ─── Exemplo de agenda ─── */}
-        <section className="bg-[#E8E6E1] py-20 text-[#111] md:py-28">
-          <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 lg:grid-cols-[1.25fr_0.75fr]">
-            <div>
-              <div className={s.reveal}>
-                <p className={`${eyebrow} text-[#7D6E49]`}>Exemplo de agenda</p>
-                <h2 className={h2} style={h2Style}>Um dia de diária em São Paulo</h2>
-              </div>
-              <div className="mt-10 grid gap-3.5 sm:grid-cols-3">
-                {DAY.map((d) => (
-                  <div key={d.part} className={`${s.reveal} rounded-2xl bg-white p-6`}>
-                    <p className="text-sm text-[#7D6E49]">{d.part}</p>
-                    <p className="mb-4 text-2xl font-medium tracking-tight">{d.who}</p>
-                    <ul className="space-y-2.5 border-t border-[#EBE8E1] pt-4 text-sm text-[#333]">
-                      {d.items.map(([name, time]) => (
-                        <li key={name} className="flex justify-between gap-3">
-                          <span>{name}</span>
-                          <span className="whitespace-nowrap font-semibold text-[#111]">{time}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                ))}
-              </div>
-              <p className="mt-4 text-sm text-[#6d6a64]">
-                Exemplo ilustrativo: 1 sedan executivo e 1 motorista bilíngue, 13h30 à disposição. A operação real é montada conforme a sua agenda.
-              </p>
-            </div>
-            <figure className="mx-auto w-full max-w-[340px]">
-              <svg viewBox="0 0 360 420" role="img" aria-label="Rota ilustrativa de uma diária com seis paradas" className="block h-auto w-full">
-                <path d="M40 380 C40 330 70 320 110 318 L170 316 C205 315 215 290 214 260 L212 200 C211 165 235 150 268 150 C300 150 320 130 320 98 L318 40" fill="none" stroke="#111" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
-                <path className={s.routeDot} pathLength={100} strokeDasharray="5 95" d="M40 380 C40 330 70 320 110 318 L170 316 C205 315 215 290 214 260 L212 200 C211 165 235 150 268 150 C300 150 320 130 320 98 L318 40" fill="none" stroke="#BFB08A" strokeWidth="5" strokeLinecap="round" />
-                <g fill="#111" stroke="#E8E6E1" strokeWidth="4">
-                  <circle cx="40" cy="380" r="8" /><circle cx="110" cy="318" r="8" /><circle cx="214" cy="262" r="8" /><circle cx="240" cy="156" r="8" /><circle cx="318" cy="112" r="8" /><circle cx="318" cy="40" r="8" />
-                </g>
-                <g fontFamily="Inter, sans-serif" fontSize="13" fill="#333">
-                  <text x="58" y="398">07h30</text><text x="96" y="300">09h</text><text x="228" y="276">12h30</text><text x="176" y="140">15h</text><text x="262" y="122" textAnchor="end">18h</text><text x="300" y="34" textAnchor="end">21h</text>
-                </g>
-              </svg>
-              <figcaption className="mt-3 text-center text-sm uppercase tracking-[0.2em]">
-                São Paulo
-                <span className="block text-[11px] tracking-[0.16em] text-[#6d6a64]">Rota de uma diária</span>
-              </figcaption>
-            </figure>
-          </div>
-        </section>
-
         {/* ─── Para quem é ─── */}
         <section className="py-20 md:py-28">
           <div className="mx-auto max-w-7xl px-5">
             <div className={s.reveal}>
               <p className={`${eyebrow} text-[#BFB08A]`}>Para quem é</p>
-              <h2 className={h2} style={h2Style}>Operações planejadas para empresas</h2>
+              <h2 className={h2} style={h2Style}>Feito para empresas</h2>
             </div>
             <div className="mt-12 grid gap-5 md:grid-cols-2">
               <div className={`${s.reveal} rounded-2xl border border-white/10 bg-[#161616] p-8`}>
@@ -374,7 +273,7 @@ export default function DiariasCorporativasPage() {
           <div className="mx-auto max-w-7xl px-5">
             <div className={s.reveal}>
               <p className={`${eyebrow} text-[#7D6E49]`}>Operações</p>
-              <h2 className={h2} style={h2Style}>Mais de 35 anos em agendas que não podem falhar</h2>
+              <h2 className={h2} style={h2Style}>35 anos em agendas que não podem falhar</h2>
             </div>
             <div className="mt-12 grid gap-7 sm:grid-cols-2 lg:grid-cols-4">
               {OPS.map((o) => (
@@ -385,17 +284,6 @@ export default function DiariasCorporativasPage() {
                 </div>
               ))}
             </div>
-            <div className="mt-14 border-t border-[#D9D5CC] pt-10">
-              <p className="text-center text-xs font-medium uppercase tracking-[0.18em] text-[#6d6a64]">Empresas que já confiaram suas agendas à KMON VIP</p>
-              <ul className="mt-7 flex flex-wrap items-center justify-center gap-x-12 gap-y-6">
-                {CLIENTS.map((c) => (
-                  <li key={c.name}>
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={c.src} alt={c.name} loading="lazy" className="max-h-10 w-auto max-w-[140px] object-contain opacity-60 grayscale" />
-                  </li>
-                ))}
-              </ul>
-            </div>
           </div>
         </section>
 
@@ -404,8 +292,7 @@ export default function DiariasCorporativasPage() {
           <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 lg:grid-cols-[1fr_0.8fr] lg:gap-14">
             <div className={s.reveal}>
               <p className={`${eyebrow} text-[#BFB08A]`}>Proposta</p>
-              <h2 className={h2} style={h2Style}>Planeje a próxima agenda da sua diretoria</h2>
-              <p className="mt-4 max-w-lg text-white/65">Envie datas, cidades e passageiros. Devolvemos uma proposta fechada, por diária, evento ou contrato mensal.</p>
+              <h2 className={h2} style={h2Style}>Peça a proposta para a sua agenda</h2>
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
                 <ProposalButton className={`${pill} bg-white text-[#0A0A0A]`}>Solicitar proposta <span aria-hidden="true">&rarr;</span></ProposalButton>
                 <WhatsAppCTA message={WA_MESSAGE} buttonId="diarias-final-whatsapp" buttonLocation="diarias-final" className={`${pill} border border-white/30 text-white hover:border-white/70`}>
@@ -422,8 +309,7 @@ export default function DiariasCorporativasPage() {
         {/* ─── FAQ ─── */}
         <section id="perguntas" className="scroll-mt-20 bg-[#FAF9F5] py-20 text-[#111] md:py-28">
           <div className="mx-auto max-w-3xl px-5">
-            <p className={`${eyebrow} text-[#7D6E49]`}>Perguntas frequentes</p>
-            <h2 className={h2} style={h2Style}>Antes de contratar</h2>
+            <h2 className={h2} style={h2Style}>Perguntas frequentes</h2>
             <div className="mt-10 divide-y divide-[#D9D5CC] border-y border-[#D9D5CC]">
               {FAQS.map((f, i) => (
                 <details key={f.q} open={i === 0} className="group py-5">
@@ -442,7 +328,6 @@ export default function DiariasCorporativasPage() {
       <footer className="border-t border-white/10 bg-[#0A0A0A] text-sm text-white/55">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-x-12 gap-y-5 px-5 py-10">
           <Image src="/images/logos/logo SVG KMON preta.svg" alt="KMON VIP" width={90} height={30} className="h-8 w-auto invert" />
-          <span>Sede em Brasília · atendimento nacional</span>
           <a href={`mailto:${BRAND_EMAIL}`} className="text-white/80 hover:text-white">{BRAND_EMAIL}</a>
           <nav aria-label="Legal" className="flex gap-5 text-xs text-white/40">
             <Link href="/politica-de-privacidade" className="hover:text-white/70">Política de privacidade</Link>
