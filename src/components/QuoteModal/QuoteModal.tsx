@@ -5,8 +5,7 @@ import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { gtmEvent } from "@/lib/tracking/gtm";
 import { useQuoteModal } from "./QuoteModalProvider";
-import { CONTRACT_TYPES, HOURS_OPTIONS, MIN_HOURS } from "@/components/diarias/config";
-import { formatCnpj, isValidCnpj } from "@/components/diarias/cnpj";
+import { CONTRACT_TYPES, HOURS_OPTIONS, MIN_HOURS, ORG_TYPES } from "@/components/diarias/config";
 import { trackEvent } from "@/lib/tracking/events";
 import { getAttribution } from "@/lib/tracking/attribution";
 
@@ -60,8 +59,7 @@ type FormData = {
   purpose: "empresa";
   serviceType: string;
   hoursPerDay: string;
-  cnpj: string;
-  noCnpj: boolean;
+  orgType: string;
   city: string;
   startDate: string;
   endDate: string;
@@ -81,8 +79,7 @@ const initialData: FormData = {
   purpose: "empresa",
   serviceType: "",
   hoursPerDay: "",
-  cnpj: "",
-  noCnpj: false,
+  orgType: "",
   city: "",
   startDate: "",
   endDate: "",
@@ -204,11 +201,7 @@ export default function QuoteModal() {
     } else if (s === 2) {
       if (isD) {
         if (!data.company.trim()) e.company = "Informe o nome da empresa.";
-        if (data.noCnpj) {
-          if (!data.cnpj.trim()) e.cnpj = "Informe o documento da instituição.";
-        } else if (!isValidCnpj(data.cnpj)) {
-          e.cnpj = "Informe um CNPJ válido.";
-        }
+        if (!data.orgType) e.orgType = "Selecione o tipo de organização.";
       }
       if (!data.fullName.trim()) e.fullName = "Nome é obrigatório.";
       if (!data.email.trim() || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email))
@@ -252,7 +245,7 @@ export default function QuoteModal() {
       `Telefone: +${data.countryCode} ${data.phone}`,
       data.position ? `Cargo: ${data.position}` : "",
       data.company ? `Empresa: ${data.company}` : "",
-      isD ? `${data.noCnpj ? "Documento" : "CNPJ"}: ${data.cnpj}` : "",
+      isD ? `Tipo de organização: ${data.orgType}` : "",
     ]
       .filter(Boolean)
       .join("\n");
@@ -274,7 +267,7 @@ export default function QuoteModal() {
       ["Telefone", `+${data.countryCode} ${data.phone}`],
       ...(data.position ? ([["Cargo", data.position]] as [string, string][]) : []),
       ...(data.company ? ([["Empresa", data.company]] as [string, string][]) : []),
-      ...(isD ? ([[data.noCnpj ? "Documento" : "CNPJ", data.cnpj]] as [string, string][]) : []),
+      ...(isD ? ([["Tipo de organização", data.orgType]] as [string, string][]) : []),
     ];
 
     const rowsHtml = rows
@@ -739,7 +732,7 @@ function StepContact({
         />
       </Field>
 
-      <Field label={diarias ? `${t("step3.company")} *` : t("step3.company")} error={errors.company}>
+      <Field label={diarias ? "Empresa ou instituição *" : t("step3.company")} error={errors.company}>
         <input
           type="text"
           value={data.company}
@@ -750,22 +743,33 @@ function StepContact({
       </Field>
 
       {diarias && (
-        <Field label={`${data.noCnpj ? "Documento da instituição" : "CNPJ"} *`} error={errors.cnpj}>
-          <input
-            type="text"
-            inputMode={data.noCnpj ? "text" : "numeric"}
-            value={data.cnpj}
-            onChange={(e) => set("cnpj", data.noCnpj ? e.target.value : formatCnpj(e.target.value))}
-            placeholder={data.noCnpj ? "Ex.: embaixada, órgão público" : "00.000.000/0000-00"}
-            className={inputCls(!!errors.cnpj)}
-          />
-          <button
-            type="button"
-            onClick={() => { set("noCnpj", !data.noCnpj); set("cnpj", ""); }}
-            className="mt-2 text-xs text-ink-500 underline underline-offset-2 hover:text-ink-900"
-          >
-            {data.noCnpj ? "Tenho CNPJ" : "Não tenho CNPJ (embaixada ou órgão público)"}
-          </button>
+        <Field label="Tipo de organização *" error={errors.orgType}>
+          <div className="grid gap-2 sm:grid-cols-3">
+            {ORG_TYPES.map((o) => {
+              const isActive = data.orgType === o;
+              return (
+                <label
+                  key={o}
+                  className={`flex cursor-pointer items-center gap-2.5 rounded-lg border p-3 text-sm font-medium transition-all ${
+                    isActive ? "border-ink-900 bg-ink-50" : "border-ink-200 hover:border-ink-300"
+                  }`}
+                >
+                  <input
+                    type="radio"
+                    name="orgType"
+                    value={o}
+                    checked={isActive}
+                    onChange={() => set("orgType", o)}
+                    className="sr-only"
+                  />
+                  <span className={`flex h-4 w-4 shrink-0 items-center justify-center rounded-full border-2 ${isActive ? "border-ink-900" : "border-ink-300"}`}>
+                    {isActive && <span className="h-2 w-2 rounded-full bg-ink-900" />}
+                  </span>
+                  {o}
+                </label>
+              );
+            })}
+          </div>
         </Field>
       )}
     </div>

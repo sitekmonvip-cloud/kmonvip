@@ -12,3 +12,6 @@ export const CONTRACT_TYPES = [
 export const HOURS_OPTIONS = ["6 a 8 horas", "8 a 10 horas", "10 a 12 horas", "Mais de 12 horas"] as const;
 
 export const LP_PATH = "/diarias-corporativas";
+
+/** Tipo de organização pedido no formulário da LP (no lugar do CNPJ, para reduzir atrito). */
+export const ORG_TYPES = ["Empresa", "Órgão público", "Embaixada ou organismo internacional"] as const;
