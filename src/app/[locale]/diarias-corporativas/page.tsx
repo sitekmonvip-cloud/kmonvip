@@ -6,6 +6,7 @@ import WhatsAppCTA from "@/components/page/WhatsAppCTA";
 import LpHeader from "@/components/diarias/LpHeader";
 import LazyBackgroundVideos from "@/components/LazyBackgroundVideos";
 import Authority from "@/components/Authority";
+import FloatingLanguageButton from "@/components/FloatingLanguageButton";
 import ProposalButton from "@/components/diarias/ProposalButton";
 import { LP_PATH, MIN_HOURS } from "@/components/diarias/config";
 import { breadcrumbSchema, faqSchema, ORG_ID } from "@/components/seo/schemas";
@@ -93,6 +94,7 @@ export default async function DiariasCorporativasPage({ params }: { params: Prom
   return (
     <>
       <LpHeader />
+      <FloatingLanguageButton alwaysVisible />
       <JsonLd
         data={[
           breadcrumbSchema([

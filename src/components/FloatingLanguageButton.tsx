@@ -15,7 +15,8 @@ const FLAGS: Record<string, string> = {
   de: "🇩🇪",
 };
 
-export default function FloatingLanguageButton() {
+/** `alwaysVisible`: mostra o botão também no desktop e no canto inferior (LP de anúncios, sem WhatsApp flutuante nem seletor no cabeçalho). */
+export default function FloatingLanguageButton({ alwaysVisible = false }: { alwaysVisible?: boolean }) {
   const t = useTranslations("languages");
   const tc = useTranslations("common");
   const locale = useLocale();
@@ -38,7 +39,7 @@ export default function FloatingLanguageButton() {
   };
 
   return (
-    <div ref={ref} className="fixed bottom-24 right-6 z-50 md:hidden">
+    <div ref={ref} className={`fixed right-6 z-50 ${alwaysVisible ? "bottom-6" : "bottom-24 md:hidden"}`}>
       {/* Backdrop */}
       <div
         className={`fixed inset-0 -z-10 bg-black/20 transition-opacity duration-300 ${
