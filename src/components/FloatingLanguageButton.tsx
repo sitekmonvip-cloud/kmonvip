@@ -15,8 +15,7 @@ const FLAGS: Record<string, string> = {
   de: "🇩🇪",
 };
 
-/** `alwaysVisible`: mostra o botão também no desktop e no canto inferior (LP de anúncios, sem WhatsApp flutuante nem seletor no cabeçalho). */
-export default function FloatingLanguageButton({ alwaysVisible = false }: { alwaysVisible?: boolean }) {
+export default function FloatingLanguageButton() {
   const t = useTranslations("languages");
   const tc = useTranslations("common");
   const locale = useLocale();
@@ -39,7 +38,7 @@ export default function FloatingLanguageButton({ alwaysVisible = false }: { alwa
   };
 
   return (
-    <div ref={ref} className={`fixed right-6 z-50 ${alwaysVisible ? "bottom-6" : "bottom-24 md:hidden"}`}>
+    <div ref={ref} className="fixed bottom-24 right-6 z-50 md:hidden">
       {/* Backdrop */}
       <div
         className={`fixed inset-0 -z-10 bg-black/20 transition-opacity duration-300 ${
@@ -103,11 +102,18 @@ export default function FloatingLanguageButton({ alwaysVisible = false }: { alwa
         onClick={() => setOpen((v) => !v)}
         aria-label={tc("language")}
         aria-expanded={open}
-        className={`flex h-14 w-14 items-center justify-center rounded-full border border-ink-200 bg-white text-2xl shadow-lg transition-all hover:scale-110 hover:shadow-xl active:scale-95 ${
+        className={`flex h-14 w-14 items-center justify-center rounded-full border border-ink-200 bg-white shadow-lg transition-all hover:scale-110 hover:shadow-xl active:scale-95 ${
           open ? "scale-105 shadow-xl" : ""
         }`}
       >
-        <span className="leading-none">{FLAGS[locale]}</span>
+        {/* Ícone de globo identifica o botão como troca de idioma (em Windows o emoji de bandeira aparece como "BR") */}
+        <span className="flex flex-col items-center gap-0.5 text-ink-900">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9" />
+            <path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z" />
+          </svg>
+          <span className="text-[10px] font-semibold uppercase leading-none tracking-wide">{locale}</span>
+        </span>
       </button>
     </div>
   );

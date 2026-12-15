@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { getTranslations } from "next-intl/server";
 import ProposalButton from "./ProposalButton";
+import LanguageSwitcher from "@/components/LanguageSwitcher";
 
 const LINKS = [
   ["contract", "#formas"],
@@ -28,6 +29,10 @@ export default async function LpHeader() {
             </li>
           ))}
         </ul>
+        {/* Desktop: seletor no cabeçalho (como na home). No celular o botão flutuante de idioma assume. */}
+        <div className="hidden md:block">
+          <LanguageSwitcher />
+        </div>
         <ProposalButton
           className="ml-auto inline-flex min-h-11 items-center rounded-full bg-[#111] px-5 text-sm font-medium text-white transition-colors hover:bg-[#2a2a2a] md:ml-0"
         >
