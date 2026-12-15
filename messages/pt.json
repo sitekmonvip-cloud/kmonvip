@@ -994,7 +994,9 @@
         "company": "Empresa",
         "public": "Órgão público",
         "embassy": "Embaixada ou organismo internacional"
-      }
+      },
+      "additionalPlaceholder": "Descreva a agenda: trechos, horários, nº de passageiros, aeroporto, idioma do motorista…",
+      "optional": "opcional"
     }
   }
 }

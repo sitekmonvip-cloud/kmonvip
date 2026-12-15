@@ -1678,7 +1678,9 @@
         "company": "企业",
         "public": "公共机构",
         "embassy": "使馆或国际组织"
-      }
+      },
+      "additionalPlaceholder": "请描述行程安排：路线、时间、乘客人数、机场、司机语言等",
+      "optional": "选填"
     }
   }
 }

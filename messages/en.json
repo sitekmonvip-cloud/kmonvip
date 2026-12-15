@@ -1681,7 +1681,9 @@
         "company": "Company",
         "public": "Public body",
         "embassy": "Embassy or international organization"
-      }
+      },
+      "additionalPlaceholder": "Describe the schedule: stops, times, number of passengers, airport, driver language…",
+      "optional": "optional"
     }
   }
 }

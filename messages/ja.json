@@ -1678,7 +1678,9 @@
         "company": "企業",
         "public": "公的機関",
         "embassy": "大使館・国際機関"
-      }
+      },
+      "additionalPlaceholder": "スケジュールをご記入ください：行程、時間、乗車人数、空港、運転手の言語など",
+      "optional": "任意"
     }
   }
 }

@@ -1678,7 +1678,9 @@
         "company": "Entreprise",
         "public": "Organisme public",
         "embassy": "Ambassade ou organisation internationale"
-      }
+      },
+      "additionalPlaceholder": "Décrivez l'agenda : trajets, horaires, nombre de passagers, aéroport, langue du chauffeur…",
+      "optional": "facultatif"
     }
   }
 }

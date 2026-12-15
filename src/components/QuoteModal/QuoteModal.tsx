@@ -192,7 +192,7 @@ export default function QuoteModal() {
       if (!data.startDate)   e.startDate   = t("errors.startDate");
       if (!data.vehicleProtection) e.vehicleProtection = t("errors.vehicleProtection");
       if (!data.vehicleModel) e.vehicleModel = t("errors.vehicleModel");
-      if (!data.additionalInfo.trim()) e.additionalInfo = t("errors.additionalInfo");
+      if (!isD && !data.additionalInfo.trim()) e.additionalInfo = t("errors.additionalInfo");
       if (isD) {
         if (!data.hoursPerDay) e.hoursPerDay = td("errHours", { hours: MIN_HOURS });
         if (!data.endDate) e.endDate = td("errEnd");
@@ -237,9 +237,7 @@ export default function QuoteModal() {
       `*Tipo de veículo:* ${data.vehicleProtection}`,
       `*Modelo:* ${data.vehicleModel}`,
       ``,
-      `*Informações adicionais:*`,
-      data.additionalInfo,
-      ``,
+      ...(data.additionalInfo.trim() ? [`*Informações adicionais:*`, data.additionalInfo, ``] : []),
       `*Dados de contato:*`,
       `Nome: ${data.fullName}`,
       `E-mail: ${data.email}`,
@@ -650,12 +648,12 @@ function StepDetails({
         </select>
       </Field>
 
-      <Field label={`${t("step2.additionalInfo")} *`} error={errors.additionalInfo}>
+      <Field label={diarias ? `${t("step2.additionalInfo")} (${td("optional")})` : `${t("step2.additionalInfo")} *`} error={errors.additionalInfo}>
         <textarea
           value={data.additionalInfo}
           onChange={(e) => set("additionalInfo", e.target.value)}
           rows={3}
-          placeholder={t("step2.placeholderAdditional")}
+          placeholder={diarias ? td("additionalPlaceholder") : t("step2.placeholderAdditional")}
           className={inputCls(!!errors.additionalInfo)}
         />
       </Field>

@@ -1678,7 +1678,9 @@
         "company": "Unternehmen",
         "public": "Behörde",
         "embassy": "Botschaft oder internationale Organisation"
-      }
+      },
+      "additionalPlaceholder": "Beschreiben Sie den Ablauf: Stationen, Zeiten, Anzahl der Fahrgäste, Flughafen, Sprache des Fahrers …",
+      "optional": "optional"
     }
   }
 }
