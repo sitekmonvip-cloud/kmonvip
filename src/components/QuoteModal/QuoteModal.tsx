@@ -118,6 +118,7 @@ const vehicleModels = [
 // ── Component ───────────────────────────────────────────────────────
 export default function QuoteModal() {
   const t = useTranslations("quoteModal");
+  const td = useTranslations("diarias.modal");
   const tc = useTranslations("common");
   const { isOpen, close, variant } = useQuoteModal();
   const isD = variant === "diarias";
@@ -186,27 +187,27 @@ export default function QuoteModal() {
   const validateStep = (s: number): boolean => {
     const e: Record<string, string> = {};
     if (s === 1) {
-      if (!data.serviceType) e.serviceType = "Selecione o tipo de serviço.";
-      if (!data.city.trim()) e.city        = "Cidade do atendimento é obrigatória.";
-      if (!data.startDate)   e.startDate   = "Data de início é obrigatória.";
-      if (!data.vehicleProtection) e.vehicleProtection = "Selecione um tipo de veículo.";
-      if (!data.vehicleModel) e.vehicleModel = "Modelo do veículo é obrigatório.";
-      if (!data.additionalInfo.trim()) e.additionalInfo = "Informações adicionais são obrigatórias.";
+      if (!data.serviceType) e.serviceType = t("errors.serviceType");
+      if (!data.city.trim()) e.city        = t("errors.city");
+      if (!data.startDate)   e.startDate   = t("errors.startDate");
+      if (!data.vehicleProtection) e.vehicleProtection = t("errors.vehicleProtection");
+      if (!data.vehicleModel) e.vehicleModel = t("errors.vehicleModel");
+      if (!data.additionalInfo.trim()) e.additionalInfo = t("errors.additionalInfo");
       if (isD) {
-        if (!data.hoursPerDay) e.hoursPerDay = `Informe as horas por dia (mínimo ${MIN_HOURS}).`;
-        if (!data.endDate) e.endDate = "Informe a data de término.";
+        if (!data.hoursPerDay) e.hoursPerDay = td("errHours", { hours: MIN_HOURS });
+        if (!data.endDate) e.endDate = td("errEnd");
         else if (data.startDate && data.endDate < data.startDate)
-          e.endDate = "O término não pode ser antes do início.";
+          e.endDate = td("errEndBefore");
       }
     } else if (s === 2) {
       if (isD) {
-        if (!data.company.trim()) e.company = "Informe o nome da empresa.";
-        if (!data.orgType) e.orgType = "Selecione o tipo de organização.";
+        if (!data.company.trim()) e.company = td("errCompany");
+        if (!data.orgType) e.orgType = td("errOrg");
       }
-      if (!data.fullName.trim()) e.fullName = "Nome é obrigatório.";
+      if (!data.fullName.trim()) e.fullName = t("errors.fullName");
       if (!data.email.trim() || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email))
-        e.email = "E-mail válido é obrigatório.";
-      if (!data.phone.trim()) e.phone = "Telefone é obrigatório.";
+        e.email = t("errors.email");
+      if (!data.phone.trim()) e.phone = t("errors.phone");
     }
     setErrors(e);
     return Object.keys(e).length === 0;
@@ -512,6 +513,7 @@ function StepDetails({
   diarias: boolean;
 }) {
   const t = useTranslations("quoteModal");
+  const td = useTranslations("diarias.modal");
   return (
     <div className="flex flex-col gap-5">
       <h2 className="text-2xl font-medium tracking-tight mb-1">{t("step2.title")}</h2>
@@ -526,7 +528,7 @@ function StepDetails({
           <option value="">{t("step2.selectPlaceholder")}</option>
           {diarias
             ? CONTRACT_TYPES.map((c) => (
-                <option key={c.value} value={c.value}>{c.value}</option>
+                <option key={c.value} value={c.value}>{td(`contract.${c.key}`)}</option>
               ))
             : serviceTypes.map((s) => (
                 <option key={s.key} value={s.value}>{t(`step2.serviceOptions.${s.key}`)}</option>
@@ -565,18 +567,18 @@ function StepDetails({
       </div>
 
       {diarias && (
-        <Field label="Horas por dia *" error={errors.hoursPerDay}>
+        <Field label={`${td("hoursLabel")} *`} error={errors.hoursPerDay}>
           <select
             value={data.hoursPerDay}
             onChange={(e) => set("hoursPerDay", e.target.value)}
             className={inputCls(!!errors.hoursPerDay)}
           >
             <option value="">{t("step2.selectPlaceholder")}</option>
-            {HOURS_OPTIONS.map((h) => (
-              <option key={h} value={h}>{h}</option>
+            {HOURS_OPTIONS.map((h, i) => (
+              <option key={h} value={h}>{td(`hours.${i}`)}</option>
             ))}
           </select>
-          <p className="mt-1.5 text-xs text-ink-500">Atendemos somente empresas, com diárias a partir de {MIN_HOURS} horas.</p>
+          <p className="mt-1.5 text-xs text-ink-500">{td("hoursNote", { hours: MIN_HOURS })}</p>
         </Field>
       )}
 
@@ -671,6 +673,7 @@ function StepContact({
   diarias: boolean;
 }) {
   const t = useTranslations("quoteModal");
+  const td = useTranslations("diarias.modal");
   return (
     <div className="flex flex-col gap-4">
       <h2 className="text-2xl font-medium tracking-tight">{t("step3.title")}</h2>
@@ -732,7 +735,7 @@ function StepContact({
         />
       </Field>
 
-      <Field label={diarias ? "Empresa ou instituição *" : t("step3.company")} error={errors.company}>
+      <Field label={diarias ? `${td("companyLabel")} *` : t("step3.company")} error={errors.company}>
         <input
           type="text"
           value={data.company}
@@ -743,9 +746,10 @@ function StepContact({
       </Field>
 
       {diarias && (
-        <Field label="Tipo de organização *" error={errors.orgType}>
+        <Field label={`${td("orgLabel")} *`} error={errors.orgType}>
           <div className="grid gap-2 sm:grid-cols-3">
-            {ORG_TYPES.map((o) => {
+            {ORG_TYPES.map((org) => {
+              const o = org.value;
               const isActive = data.orgType === o;
               return (
                 <label
@@ -765,7 +769,7 @@ function StepContact({
                   <span className={`flex h-4 w-4 shrink-0 items-center justify-center rounded-full border-2 ${isActive ? "border-ink-900" : "border-ink-300"}`}>
                     {isActive && <span className="h-2 w-2 rounded-full bg-ink-900" />}
                   </span>
-                  {o}
+                  {td(`org.${org.key}`)}
                 </label>
               );
             })}

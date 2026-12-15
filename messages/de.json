@@ -371,7 +371,18 @@
       "subtitle": "Wählen Sie abschließend aus, wie Sie den Kontakt abschließen möchten:"
     },
     "submit": "Abschließen",
-    "next": "Weiter"
+    "next": "Weiter",
+    "errors": {
+      "serviceType": "Wählen Sie die Art der Leistung.",
+      "city": "Die Stadt der Leistung ist erforderlich.",
+      "startDate": "Das Startdatum ist erforderlich.",
+      "vehicleProtection": "Wählen Sie einen Fahrzeugtyp.",
+      "vehicleModel": "Das Fahrzeugmodell ist erforderlich.",
+      "additionalInfo": "Zusätzliche Angaben sind erforderlich.",
+      "fullName": "Der Name ist erforderlich.",
+      "email": "Eine gültige E-Mail-Adresse ist erforderlich.",
+      "phone": "Die Telefonnummer ist erforderlich."
+    }
   },
   "languages": {
     "pt": "Português",
@@ -1451,6 +1462,223 @@
     "belem": {
       "shortName": "Belém",
       "hook": "Executive-Transport in Belém — Strategische Stadt für Großeinsätze"
+    }
+  },
+  "diarias": {
+    "meta": {
+      "title": "Auto mit Fahrer auf Tagesbasis für Unternehmen",
+      "description": "Tagesmiete, Events und Monatsverträge für Executive-Transport für Unternehmen, Botschaften und Delegationen. Limousinen, gepanzerte SUVs, Vans und Reisebusse mit Fahrer, ab {hours} Stunden.",
+      "kw": {
+        "0": "Auto mit Fahrer auf Tagesbasis",
+        "1": "Chauffeur auf Tagesbasis",
+        "2": "Executive-Transport für Unternehmen",
+        "3": "Mietwagen mit Fahrer für Unternehmen",
+        "4": "Monatsvertrag Chauffeur",
+        "5": "Chauffeurservice für Firmenevents"
+      }
+    },
+    "crumb": {
+      "home": "Startseite",
+      "page": "Tagesmiete für Unternehmen"
+    },
+    "service": {
+      "name": "Auto mit Fahrer auf Tagesbasis für Unternehmen",
+      "type": "Executive-Transport mit Fahrer auf Tagesbasis, für Events oder per Monatsvertrag"
+    },
+    "wa": "Guten Tag! Ich komme von der KMON-VIP-Seite zur Tagesmiete für Unternehmen und möchte ein Angebot für ein Auto mit Fahrer für mein Unternehmen.",
+    "nav": {
+      "aria": "Seitennavigation",
+      "home": "KMON VIP, Seitenanfang",
+      "contract": "Buchung",
+      "fleet": "Flotte",
+      "how": "Ablauf",
+      "faq": "Fragen",
+      "cta": "Angebot anfragen"
+    },
+    "hero": {
+      "title": "Auto und Fahrer <em>auf Tagesbasis</em> für Ihr Unternehmen",
+      "subtitle": "Executive- oder gepanzertes Fahrzeug mit eigenem Chauffeur, den ganzen Tag im Einsatz für den Terminplan Ihrer Geschäftsführung.",
+      "cta": "Angebot anfragen",
+      "timelineAria": "Tagesmiete ab {hours} Stunden, weitere Stunden nach Terminplan",
+      "start": "Beginn",
+      "minimum": "Minimum",
+      "hours": "{hours} Stunden",
+      "extra": "+ Stunden nach Terminplan",
+      "note": "<b>Tagesmiete ab {hours} Stunden</b>, Wartezeiten und alle Fahrten des Terminplans inklusive. Wir bedienen ausschließlich Unternehmen."
+    },
+    "clients": {
+      "aria": "Betreute Unternehmen",
+      "title": "Unternehmen, die KMON VIP vertrauen"
+    },
+    "contracts": {
+      "eyebrow": "Buchung",
+      "title": "Drei Arten der Buchung",
+      "cta": "Angebot anfragen",
+      "diaria": {
+        "tag": "Ab {hours} Stunden",
+        "title": "Tagesmiete mit Fahrer",
+        "i1": "Derselbe Fahrer den ganzen Tag",
+        "i2": "Wartezeiten und Fahrten des Terminplans inklusive"
+      },
+      "evento": {
+        "tag": "Mehrere Fahrzeuge und Tage",
+        "title": "Events und Delegationen",
+        "i1": "Limousinen, Vans und Busse in einem Einsatz",
+        "i2": "Koordination vor Ort"
+      },
+      "mensal": {
+        "tag": "Monatsvertrag",
+        "title": "Fester Fahrer",
+        "i1": "Stammfahrer und Vertretung",
+        "i2": "Monatlicher Nutzungsbericht"
+      }
+    },
+    "fleet": {
+      "eyebrow": "Flotte",
+      "title": "Das passende Fahrzeug für jeden Terminplan",
+      "0": {
+        "name": "Executive-Limousine",
+        "model": "Toyota Corolla oder ähnlich",
+        "pax": "1 bis 4 Fahrgäste",
+        "alt": "Executive-Limousine Toyota Corolla"
+      },
+      "1": {
+        "name": "Gepanzerte Limousine",
+        "model": "Mercedes-Benz E-Klasse gepanzert oder ähnlich",
+        "pax": "1 bis 4 Fahrgäste",
+        "alt": "Schwarze gepanzerte Mercedes-Benz E-Klasse"
+      },
+      "2": {
+        "name": "Gepanzerter SUV",
+        "model": "Jeep Commander gepanzert oder ähnlich",
+        "pax": "1 bis 4 Fahrgäste",
+        "alt": "Gepanzerter Jeep Commander"
+      },
+      "3": {
+        "name": "Executive-Minivan",
+        "model": "Mercedes-Benz Vito oder ähnlich",
+        "pax": "Bis zu 7 Fahrgäste",
+        "alt": "Executive-Minivan Mercedes-Benz Vito"
+      },
+      "4": {
+        "name": "Executive-Van",
+        "model": "Mercedes-Benz Sprinter oder ähnlich",
+        "pax": "8 bis 15 Fahrgäste",
+        "alt": "Executive-Van Mercedes-Benz Sprinter"
+      },
+      "5": {
+        "name": "Premium-Reisebus",
+        "model": "Marcopolo Paradiso oder ähnlich",
+        "pax": "30 bis 50 Fahrgäste",
+        "alt": "Executive-Reisebus Premium"
+      }
+    },
+    "how": {
+      "eyebrow": "Ablauf",
+      "title": "Alles geklärt vor dem Einsatz",
+      "0": {
+        "title": "Terminplan",
+        "desc": "Sie senden Daten, Städte und Fahrgäste."
+      },
+      "1": {
+        "title": "Angebot",
+        "desc": "Wir planen den Einsatz und senden einen Festpreis."
+      },
+      "2": {
+        "title": "Einsatz",
+        "desc": "Ein Fahrer steht Ihnen den gesamten Zeitraum zur Verfügung."
+      },
+      "3": {
+        "title": "Abrechnung",
+        "desc": "Rechnung auf das Unternehmen."
+      }
+    },
+    "who": {
+      "eyebrow": "Für wen",
+      "title": "Gemacht für Unternehmen",
+      "yesTitle": "Wir bedienen",
+      "noTitle": "Wir bedienen nicht",
+      "yes": {
+        "0": "Tagesmiete für Führungskräfte und Besucher",
+        "1": "Events, Kongresse und Delegationen",
+        "2": "Monatsverträge mit festem Fahrer",
+        "3": "Botschaften, Behörden und Delegationen"
+      },
+      "no": {
+        "0": "Einzelfahrten",
+        "1": "Einfache Strecken",
+        "2": "Privatpersonen"
+      }
+    },
+    "cta": {
+      "eyebrow": "Angebot",
+      "title": "Fordern Sie das Angebot für Ihren Terminplan an",
+      "proposal": "Angebot anfragen",
+      "consultant": "Mit einem Berater sprechen",
+      "imageAlt": "Chauffeur öffnet die hintere Tür eines schwarzen SUV"
+    },
+    "faq": {
+      "title": "Häufige Fragen",
+      "0": {
+        "q": "Wie funktioniert die Tagesmiete ab {hours} Stunden?",
+        "a": "Sie buchen mindestens {hours} Stunden mit exklusivem Auto und Fahrer. Wartezeiten und Fahrten des Terminplans innerhalb dieses Zeitraums sind inklusive. Bei längeren Tagen berücksichtigt das Angebot die Stunden Ihres Terminplans. Events und Monatsverträge werden je nach Einsatz bewertet."
+      },
+      "1": {
+        "q": "Wer kann buchen?",
+        "a": "Unternehmen, Botschaften, Behörden und Delegationen, mit Rechnung. Privatpersonen bedienen wir nicht."
+      },
+      "2": {
+        "q": "Bieten Sie Einzelfahrten an?",
+        "a": "Nein. Wir arbeiten mit geplanten Einsätzen: Tagesmiete, Event oder Vertrag."
+      },
+      "3": {
+        "q": "Was ist in der Tagesmiete enthalten?",
+        "a": "Fahrzeug, im Executive-Protokoll geschulter Fahrer, Kraftstoff, Wartezeiten und die Fahrten des Terminplans in der gebuchten Stadt."
+      },
+      "4": {
+        "q": "Gibt es gepanzerte Fahrzeuge und zweisprachige Fahrer?",
+        "a": "Ja. Geben Sie Ihre Präferenz im Formular an, wir bestätigen sie im Angebot."
+      },
+      "5": {
+        "q": "Wie früh sollte ich anfragen?",
+        "a": "Für eine Tagesmiete mit einem Fahrzeug genügen meist 48 Stunden. Für Events und Delegationen empfehlen wir zwei Wochen."
+      },
+      "6": {
+        "q": "In welchen Städten sind Sie tätig?",
+        "a": "Brasília, São Paulo, Rio de Janeiro, Belo Horizonte, Manaus und Belém. Weitere Städte auf Anfrage."
+      }
+    },
+    "footer": {
+      "aria": "Rechtliches",
+      "privacy": "Datenschutzerklärung",
+      "lgpd": "LGPD"
+    },
+    "modal": {
+      "hoursLabel": "Stunden pro Tag",
+      "hoursNote": "Wir bedienen ausschließlich Unternehmen, Tagesmiete ab {hours} Stunden.",
+      "companyLabel": "Unternehmen oder Institution",
+      "orgLabel": "Art der Organisation",
+      "errHours": "Geben Sie die Stunden pro Tag an (mindestens {hours}).",
+      "errEnd": "Geben Sie das Enddatum an.",
+      "errEndBefore": "Das Enddatum darf nicht vor dem Startdatum liegen.",
+      "errCompany": "Geben Sie den Namen des Unternehmens an.",
+      "errOrg": "Wählen Sie die Art der Organisation.",
+      "contract": {
+        "diaria": "Tagesmiete mit Fahrer",
+        "evento": "Event oder Delegation",
+        "mensal": "Monatsvertrag"
+      },
+      "hours": {
+        "0": "6 bis 8 Stunden",
+        "1": "8 bis 10 Stunden",
+        "2": "10 bis 12 Stunden",
+        "3": "Mehr als 12 Stunden"
+      },
+      "org": {
+        "company": "Unternehmen",
+        "public": "Behörde",
+        "embassy": "Botschaft oder internationale Organisation"
+      }
     }
   }
 }

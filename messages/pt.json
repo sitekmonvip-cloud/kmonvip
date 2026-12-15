@@ -371,7 +371,18 @@
       "subtitle": "Para concluir, escolha como prefere finalizar o contato:"
     },
     "submit": "Concluir",
-    "next": "Próximo"
+    "next": "Próximo",
+    "errors": {
+      "serviceType": "Selecione o tipo de serviço.",
+      "city": "Cidade do atendimento é obrigatória.",
+      "startDate": "Data de início é obrigatória.",
+      "vehicleProtection": "Selecione um tipo de veículo.",
+      "vehicleModel": "Modelo do veículo é obrigatório.",
+      "additionalInfo": "Informações adicionais são obrigatórias.",
+      "fullName": "Nome é obrigatório.",
+      "email": "E-mail válido é obrigatório.",
+      "phone": "Telefone é obrigatório."
+    }
   },
   "languages": {
     "pt": "Português",
@@ -767,6 +778,223 @@
       "otherServicesIn": "Outros serviços em {city}",
       "imageAltCity": "{service} em {city}",
       "seeAlso": "Veja também"
+    }
+  },
+  "diarias": {
+    "meta": {
+      "title": "Carro com Motorista por Diária para Empresas",
+      "description": "Diárias, eventos e contratos mensais de transporte executivo para empresas, embaixadas e delegações. Sedans, SUVs blindados, vans e ônibus com motorista, a partir de {hours} horas.",
+      "kw": {
+        "0": "carro com motorista por diária",
+        "1": "motorista executivo por diária",
+        "2": "transporte executivo para empresas",
+        "3": "locação de carro com motorista para empresas",
+        "4": "contrato mensal de motorista executivo",
+        "5": "carro com motorista para eventos corporativos"
+      }
+    },
+    "crumb": {
+      "home": "Início",
+      "page": "Diárias corporativas"
+    },
+    "service": {
+      "name": "Carro com motorista por diária para empresas",
+      "type": "Transporte executivo com motorista por diária, evento ou contrato mensal"
+    },
+    "wa": "Olá! Vim pela página de diárias corporativas da KMON VIP e quero uma proposta de carro com motorista para a minha empresa.",
+    "nav": {
+      "aria": "Navegação da página",
+      "home": "KMON VIP, início da página",
+      "contract": "Contratação",
+      "fleet": "Frota",
+      "how": "Como funciona",
+      "faq": "Perguntas",
+      "cta": "Solicitar proposta"
+    },
+    "hero": {
+      "title": "Carro e motorista <em>por diária</em> para a sua empresa",
+      "subtitle": "Veículo executivo ou blindado com motorista exclusivo, à disposição da agenda da sua diretoria durante todo o dia.",
+      "cta": "Solicitar proposta",
+      "timelineAria": "Diária a partir de {hours} horas, com mais horas conforme a agenda",
+      "start": "Início",
+      "minimum": "mínimo",
+      "hours": "{hours} horas",
+      "extra": "+ horas da agenda",
+      "note": "<b>Diária a partir de {hours} horas</b>, com esperas e trechos da agenda incluídos. Atendemos somente empresas."
+    },
+    "clients": {
+      "aria": "Empresas atendidas",
+      "title": "Empresas que confiam na KMON VIP"
+    },
+    "contracts": {
+      "eyebrow": "Contratação",
+      "title": "Três formas de contratar",
+      "cta": "Solicitar proposta",
+      "diaria": {
+        "tag": "A partir de {hours} horas",
+        "title": "Diária com motorista",
+        "i1": "Mesmo motorista o dia todo",
+        "i2": "Esperas e trechos da agenda incluídos"
+      },
+      "evento": {
+        "tag": "Vários veículos e dias",
+        "title": "Eventos e comitivas",
+        "i1": "Sedans, vans e ônibus na mesma operação",
+        "i2": "Coordenação em campo"
+      },
+      "mensal": {
+        "tag": "Contrato mensal",
+        "title": "Motorista dedicado",
+        "i1": "Motorista titular e reserva",
+        "i2": "Relatório mensal de uso"
+      }
+    },
+    "fleet": {
+      "eyebrow": "Frota",
+      "title": "Um veículo para cada tipo de agenda",
+      "0": {
+        "name": "Sedan executivo",
+        "model": "Toyota Corolla ou similar",
+        "pax": "1 a 4 passageiros",
+        "alt": "Sedan executivo Toyota Corolla"
+      },
+      "1": {
+        "name": "Sedan blindado",
+        "model": "Mercedes-Benz Classe E Blindado ou similar",
+        "pax": "1 a 4 passageiros",
+        "alt": "Mercedes-Benz Classe E blindado preto"
+      },
+      "2": {
+        "name": "SUV blindado",
+        "model": "Jeep Commander Blindado ou similar",
+        "pax": "1 a 4 passageiros",
+        "alt": "Jeep Commander blindado"
+      },
+      "3": {
+        "name": "Mini van executiva",
+        "model": "Mercedes-Benz Vito ou similar",
+        "pax": "Até 7 passageiros",
+        "alt": "Mini van executiva Mercedes-Benz Vito"
+      },
+      "4": {
+        "name": "Van executiva",
+        "model": "Mercedes-Benz Sprinter ou similar",
+        "pax": "8 a 15 passageiros",
+        "alt": "Van executiva Mercedes-Benz Sprinter"
+      },
+      "5": {
+        "name": "Ônibus premium",
+        "model": "Marcopolo Paradiso ou similar",
+        "pax": "30 a 50 passageiros",
+        "alt": "Ônibus executivo premium"
+      }
+    },
+    "how": {
+      "eyebrow": "Como funciona",
+      "title": "Tudo combinado antes da operação",
+      "0": {
+        "title": "Agenda",
+        "desc": "Você envia datas, cidades e passageiros."
+      },
+      "1": {
+        "title": "Proposta",
+        "desc": "Montamos a operação e enviamos o valor fechado."
+      },
+      "2": {
+        "title": "Operação",
+        "desc": "Motorista à disposição durante todo o período."
+      },
+      "3": {
+        "title": "Faturamento",
+        "desc": "Nota fiscal para a empresa."
+      }
+    },
+    "who": {
+      "eyebrow": "Para quem é",
+      "title": "Feito para empresas",
+      "yesTitle": "Atendemos",
+      "noTitle": "Não atendemos",
+      "yes": {
+        "0": "Diárias para diretoria e visitantes",
+        "1": "Eventos, congressos e comitivas",
+        "2": "Contratos mensais com motorista dedicado",
+        "3": "Embaixadas, órgãos públicos e delegações"
+      },
+      "no": {
+        "0": "Corridas avulsas",
+        "1": "Deslocamentos de um único trecho",
+        "2": "Pessoa física"
+      }
+    },
+    "cta": {
+      "eyebrow": "Proposta",
+      "title": "Peça a proposta para a sua agenda",
+      "proposal": "Solicitar proposta",
+      "consultant": "Falar com um consultor",
+      "imageAlt": "Motorista abrindo a porta traseira de um SUV preto"
+    },
+    "faq": {
+      "title": "Perguntas frequentes",
+      "0": {
+        "q": "Como funciona a diária de {hours} horas?",
+        "a": "Você contrata no mínimo {hours} horas com carro e motorista exclusivos. As esperas e os trajetos da agenda, dentro desse período, estão incluídos. Para jornadas maiores, a proposta considera as horas da sua agenda. Eventos e contratos mensais são avaliados conforme a operação."
+      },
+      "1": {
+        "q": "Quem pode contratar?",
+        "a": "Empresas, embaixadas, órgãos públicos e delegações, com nota fiscal. Não atendemos pessoa física."
+      },
+      "2": {
+        "q": "Vocês fazem corridas avulsas?",
+        "a": "Não. Trabalhamos com operações planejadas: diária, evento ou contrato."
+      },
+      "3": {
+        "q": "O que está incluído na diária?",
+        "a": "Veículo, motorista treinado em protocolo executivo, combustível, esperas e os trajetos da agenda na cidade contratada."
+      },
+      "4": {
+        "q": "Há veículos blindados e motorista bilíngue?",
+        "a": "Sim. Informe a preferência no formulário e confirmamos na proposta."
+      },
+      "5": {
+        "q": "Com quanto tempo de antecedência devo solicitar?",
+        "a": "Para uma diária com um veículo, 48 horas costuma ser suficiente. Para eventos e comitivas, recomendamos duas semanas."
+      },
+      "6": {
+        "q": "Em quais cidades vocês atendem?",
+        "a": "Brasília, São Paulo, Rio de Janeiro, Belo Horizonte, Manaus e Belém. Outras cidades sob consulta."
+      }
+    },
+    "footer": {
+      "aria": "Legal",
+      "privacy": "Política de privacidade",
+      "lgpd": "LGPD"
+    },
+    "modal": {
+      "hoursLabel": "Horas por dia",
+      "hoursNote": "Atendemos somente empresas, com diárias a partir de {hours} horas.",
+      "companyLabel": "Empresa ou instituição",
+      "orgLabel": "Tipo de organização",
+      "errHours": "Informe as horas por dia (mínimo {hours}).",
+      "errEnd": "Informe a data de término.",
+      "errEndBefore": "O término não pode ser antes do início.",
+      "errCompany": "Informe o nome da empresa.",
+      "errOrg": "Selecione o tipo de organização.",
+      "contract": {
+        "diaria": "Diária com motorista",
+        "evento": "Evento ou comitiva",
+        "mensal": "Contrato mensal"
+      },
+      "hours": {
+        "0": "6 a 8 horas",
+        "1": "8 a 10 horas",
+        "2": "10 a 12 horas",
+        "3": "Mais de 12 horas"
+      },
+      "org": {
+        "company": "Empresa",
+        "public": "Órgão público",
+        "embassy": "Embaixada ou organismo internacional"
+      }
     }
   }
 }

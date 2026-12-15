@@ -371,7 +371,18 @@
       "subtitle": "To conclude, choose how you prefer to finalize the contact:"
     },
     "submit": "Finish",
-    "next": "Next"
+    "next": "Next",
+    "errors": {
+      "serviceType": "Select the type of service.",
+      "city": "Service city is required.",
+      "startDate": "Start date is required.",
+      "vehicleProtection": "Select a vehicle type.",
+      "vehicleModel": "Vehicle model is required.",
+      "additionalInfo": "Additional information is required.",
+      "fullName": "Name is required.",
+      "email": "A valid email is required.",
+      "phone": "Phone is required."
+    }
   },
   "languages": {
     "pt": "Português",
@@ -1454,6 +1465,223 @@
     "belem": {
       "shortName": "Belém",
       "hook": "Executive Transportation in Belém — A Strategic City for Large Operations"
+    }
+  },
+  "diarias": {
+    "meta": {
+      "title": "Chauffeur-Driven Cars by the Day for Companies",
+      "description": "Daily hire, events and monthly executive transport contracts for companies, embassies and delegations. Sedans, armored SUVs, vans and coaches with a driver, from {hours} hours.",
+      "kw": {
+        "0": "chauffeur car by the day",
+        "1": "executive driver daily hire",
+        "2": "executive transport for companies",
+        "3": "corporate car rental with driver",
+        "4": "monthly executive driver contract",
+        "5": "chauffeur service for corporate events"
+      }
+    },
+    "crumb": {
+      "home": "Home",
+      "page": "Corporate daily hire"
+    },
+    "service": {
+      "name": "Chauffeur-driven car by the day for companies",
+      "type": "Executive transport with a driver by the day, event or monthly contract"
+    },
+    "wa": "Hello! I came from the KMON VIP corporate daily hire page and would like a quote for a chauffeur-driven car for my company.",
+    "nav": {
+      "aria": "Page navigation",
+      "home": "KMON VIP, top of the page",
+      "contract": "Booking",
+      "fleet": "Fleet",
+      "how": "How it works",
+      "faq": "FAQ",
+      "cta": "Request a quote"
+    },
+    "hero": {
+      "title": "Car and driver <em>by the day</em> for your company",
+      "subtitle": "Executive or armored vehicle with a dedicated chauffeur, at the disposal of your leadership's schedule all day.",
+      "cta": "Request a quote",
+      "timelineAria": "Daily hire from {hours} hours, with extra hours as your schedule requires",
+      "start": "Start",
+      "minimum": "minimum",
+      "hours": "{hours} hours",
+      "extra": "+ hours as scheduled",
+      "note": "<b>Daily hire from {hours} hours</b>, with waiting time and every leg of the schedule included. Companies only."
+    },
+    "clients": {
+      "aria": "Companies we serve",
+      "title": "Companies that trust KMON VIP"
+    },
+    "contracts": {
+      "eyebrow": "Booking",
+      "title": "Three ways to book",
+      "cta": "Request a quote",
+      "diaria": {
+        "tag": "From {hours} hours",
+        "title": "Daily hire with driver",
+        "i1": "Same driver all day",
+        "i2": "Waiting time and schedule legs included"
+      },
+      "evento": {
+        "tag": "Multiple vehicles and days",
+        "title": "Events and delegations",
+        "i1": "Sedans, vans and coaches in one operation",
+        "i2": "On-site coordination"
+      },
+      "mensal": {
+        "tag": "Monthly contract",
+        "title": "Dedicated driver",
+        "i1": "Primary and backup driver",
+        "i2": "Monthly usage report"
+      }
+    },
+    "fleet": {
+      "eyebrow": "Fleet",
+      "title": "A vehicle for every kind of schedule",
+      "0": {
+        "name": "Executive sedan",
+        "model": "Toyota Corolla or similar",
+        "pax": "1 to 4 passengers",
+        "alt": "Toyota Corolla executive sedan"
+      },
+      "1": {
+        "name": "Armored sedan",
+        "model": "Mercedes-Benz E-Class Armored or similar",
+        "pax": "1 to 4 passengers",
+        "alt": "Black armored Mercedes-Benz E-Class"
+      },
+      "2": {
+        "name": "Armored SUV",
+        "model": "Jeep Commander Armored or similar",
+        "pax": "1 to 4 passengers",
+        "alt": "Armored Jeep Commander"
+      },
+      "3": {
+        "name": "Executive minivan",
+        "model": "Mercedes-Benz Vito or similar",
+        "pax": "Up to 7 passengers",
+        "alt": "Mercedes-Benz Vito executive minivan"
+      },
+      "4": {
+        "name": "Executive van",
+        "model": "Mercedes-Benz Sprinter or similar",
+        "pax": "8 to 15 passengers",
+        "alt": "Mercedes-Benz Sprinter executive van"
+      },
+      "5": {
+        "name": "Premium coach",
+        "model": "Marcopolo Paradiso or similar",
+        "pax": "30 to 50 passengers",
+        "alt": "Premium executive coach"
+      }
+    },
+    "how": {
+      "eyebrow": "How it works",
+      "title": "Everything agreed before the operation",
+      "0": {
+        "title": "Schedule",
+        "desc": "You send the dates, cities and passengers."
+      },
+      "1": {
+        "title": "Quote",
+        "desc": "We plan the operation and send a fixed price."
+      },
+      "2": {
+        "title": "Operation",
+        "desc": "A driver at your disposal for the whole period."
+      },
+      "3": {
+        "title": "Invoicing",
+        "desc": "Invoice issued to the company."
+      }
+    },
+    "who": {
+      "eyebrow": "Who it is for",
+      "title": "Built for companies",
+      "yesTitle": "We serve",
+      "noTitle": "We do not serve",
+      "yes": {
+        "0": "Daily hire for executives and visitors",
+        "1": "Events, conferences and delegations",
+        "2": "Monthly contracts with a dedicated driver",
+        "3": "Embassies, public bodies and delegations"
+      },
+      "no": {
+        "0": "One-off rides",
+        "1": "Single-leg trips",
+        "2": "Private individuals"
+      }
+    },
+    "cta": {
+      "eyebrow": "Quote",
+      "title": "Request a quote for your schedule",
+      "proposal": "Request a quote",
+      "consultant": "Talk to a consultant",
+      "imageAlt": "Chauffeur opening the rear door of a black SUV"
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "0": {
+        "q": "How does the {hours}-hour daily hire work?",
+        "a": "You book a minimum of {hours} hours with an exclusive car and driver. Waiting time and the legs of your schedule within that period are included. For longer days, the quote reflects the hours in your schedule. Events and monthly contracts are assessed according to the operation."
+      },
+      "1": {
+        "q": "Who can book?",
+        "a": "Companies, embassies, public bodies and delegations, with an invoice. We do not serve private individuals."
+      },
+      "2": {
+        "q": "Do you offer one-off rides?",
+        "a": "No. We work with planned operations: daily hire, events or contracts."
+      },
+      "3": {
+        "q": "What is included in the daily hire?",
+        "a": "Vehicle, a driver trained in executive protocol, fuel, waiting time and the scheduled trips within the contracted city."
+      },
+      "4": {
+        "q": "Are armored vehicles and bilingual drivers available?",
+        "a": "Yes. Tell us your preference in the form and we will confirm it in the quote."
+      },
+      "5": {
+        "q": "How far in advance should I book?",
+        "a": "For a daily hire with one vehicle, 48 hours is usually enough. For events and delegations, we recommend two weeks."
+      },
+      "6": {
+        "q": "Which cities do you serve?",
+        "a": "Brasília, São Paulo, Rio de Janeiro, Belo Horizonte, Manaus and Belém. Other cities on request."
+      }
+    },
+    "footer": {
+      "aria": "Legal",
+      "privacy": "Privacy policy",
+      "lgpd": "LGPD"
+    },
+    "modal": {
+      "hoursLabel": "Hours per day",
+      "hoursNote": "We serve companies only, with daily hire from {hours} hours.",
+      "companyLabel": "Company or institution",
+      "orgLabel": "Type of organization",
+      "errHours": "Enter the hours per day (minimum {hours}).",
+      "errEnd": "Enter the end date.",
+      "errEndBefore": "The end date cannot be before the start date.",
+      "errCompany": "Enter the company name.",
+      "errOrg": "Select the type of organization.",
+      "contract": {
+        "diaria": "Daily hire with driver",
+        "evento": "Event or delegation",
+        "mensal": "Monthly contract"
+      },
+      "hours": {
+        "0": "6 to 8 hours",
+        "1": "8 to 10 hours",
+        "2": "10 to 12 hours",
+        "3": "More than 12 hours"
+      },
+      "org": {
+        "company": "Company",
+        "public": "Public body",
+        "embassy": "Embassy or international organization"
+      }
     }
   }
 }

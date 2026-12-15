@@ -371,7 +371,18 @@
       "subtitle": "Pour conclure, choisissez comment vous préférez finaliser le contact :"
     },
     "submit": "Finir",
-    "next": "Prochain :,"
+    "next": "Prochain :,",
+    "errors": {
+      "serviceType": "Sélectionnez le type de service.",
+      "city": "La ville du service est obligatoire.",
+      "startDate": "La date de début est obligatoire.",
+      "vehicleProtection": "Sélectionnez un type de véhicule.",
+      "vehicleModel": "Le modèle du véhicule est obligatoire.",
+      "additionalInfo": "Les informations complémentaires sont obligatoires.",
+      "fullName": "Le nom est obligatoire.",
+      "email": "Une adresse e-mail valide est obligatoire.",
+      "phone": "Le téléphone est obligatoire."
+    }
   },
   "languages": {
     "pt": "Português",
@@ -1451,6 +1462,223 @@
     "belem": {
       "shortName": "Belém",
       "hook": "Transport exécutif à Belém — Ville stratégique pour les grandes opérations"
+    }
+  },
+  "diarias": {
+    "meta": {
+      "title": "Voiture avec Chauffeur à la Journée pour Entreprises",
+      "description": "Mise à disposition à la journée, événements et contrats mensuels de transport exécutif pour entreprises, ambassades et délégations. Berlines, SUV blindés, vans et autocars avec chauffeur, à partir de {hours} heures.",
+      "kw": {
+        "0": "voiture avec chauffeur à la journée",
+        "1": "chauffeur exécutif à la journée",
+        "2": "transport exécutif pour entreprises",
+        "3": "location de voiture avec chauffeur pour entreprises",
+        "4": "contrat mensuel de chauffeur exécutif",
+        "5": "voiture avec chauffeur pour événements d'entreprise"
+      }
+    },
+    "crumb": {
+      "home": "Accueil",
+      "page": "Mise à disposition à la journée"
+    },
+    "service": {
+      "name": "Voiture avec chauffeur à la journée pour entreprises",
+      "type": "Transport exécutif avec chauffeur à la journée, événement ou contrat mensuel"
+    },
+    "wa": "Bonjour ! Je viens de la page de mise à disposition à la journée de KMON VIP et je souhaite une proposition de voiture avec chauffeur pour mon entreprise.",
+    "nav": {
+      "aria": "Navigation de la page",
+      "home": "KMON VIP, haut de la page",
+      "contract": "Réservation",
+      "fleet": "Flotte",
+      "how": "Fonctionnement",
+      "faq": "Questions",
+      "cta": "Demander une proposition"
+    },
+    "hero": {
+      "title": "Voiture et chauffeur <em>à la journée</em> pour votre entreprise",
+      "subtitle": "Véhicule exécutif ou blindé avec chauffeur exclusif, à la disposition de l'agenda de votre direction toute la journée.",
+      "cta": "Demander une proposition",
+      "timelineAria": "Mise à disposition à partir de {hours} heures, avec des heures supplémentaires selon l'agenda",
+      "start": "Début",
+      "minimum": "minimum",
+      "hours": "{hours} heures",
+      "extra": "+ heures selon l'agenda",
+      "note": "<b>À la journée, à partir de {hours} heures</b>, attentes et trajets de l'agenda inclus. Nous servons uniquement les entreprises."
+    },
+    "clients": {
+      "aria": "Entreprises servies",
+      "title": "Des entreprises qui font confiance à KMON VIP"
+    },
+    "contracts": {
+      "eyebrow": "Réservation",
+      "title": "Trois façons de réserver",
+      "cta": "Demander une proposition",
+      "diaria": {
+        "tag": "À partir de {hours} heures",
+        "title": "Journée avec chauffeur",
+        "i1": "Le même chauffeur toute la journée",
+        "i2": "Attentes et trajets de l'agenda inclus"
+      },
+      "evento": {
+        "tag": "Plusieurs véhicules et jours",
+        "title": "Événements et délégations",
+        "i1": "Berlines, vans et autocars dans la même opération",
+        "i2": "Coordination sur place"
+      },
+      "mensal": {
+        "tag": "Contrat mensuel",
+        "title": "Chauffeur dédié",
+        "i1": "Chauffeur titulaire et remplaçant",
+        "i2": "Rapport mensuel d'utilisation"
+      }
+    },
+    "fleet": {
+      "eyebrow": "Flotte",
+      "title": "Un véhicule pour chaque type d'agenda",
+      "0": {
+        "name": "Berline exécutive",
+        "model": "Toyota Corolla ou similaire",
+        "pax": "1 à 4 passagers",
+        "alt": "Berline exécutive Toyota Corolla"
+      },
+      "1": {
+        "name": "Berline blindée",
+        "model": "Mercedes-Benz Classe E Blindée ou similaire",
+        "pax": "1 à 4 passagers",
+        "alt": "Mercedes-Benz Classe E blindée noire"
+      },
+      "2": {
+        "name": "SUV blindé",
+        "model": "Jeep Commander Blindé ou similaire",
+        "pax": "1 à 4 passagers",
+        "alt": "Jeep Commander blindé"
+      },
+      "3": {
+        "name": "Minivan exécutif",
+        "model": "Mercedes-Benz Vito ou similaire",
+        "pax": "Jusqu'à 7 passagers",
+        "alt": "Minivan exécutif Mercedes-Benz Vito"
+      },
+      "4": {
+        "name": "Van exécutif",
+        "model": "Mercedes-Benz Sprinter ou similaire",
+        "pax": "8 à 15 passagers",
+        "alt": "Van exécutif Mercedes-Benz Sprinter"
+      },
+      "5": {
+        "name": "Autocar premium",
+        "model": "Marcopolo Paradiso ou similaire",
+        "pax": "30 à 50 passagers",
+        "alt": "Autocar exécutif premium"
+      }
+    },
+    "how": {
+      "eyebrow": "Fonctionnement",
+      "title": "Tout est convenu avant l'opération",
+      "0": {
+        "title": "Agenda",
+        "desc": "Vous envoyez les dates, les villes et les passagers."
+      },
+      "1": {
+        "title": "Proposition",
+        "desc": "Nous organisons l'opération et envoyons un prix ferme."
+      },
+      "2": {
+        "title": "Opération",
+        "desc": "Un chauffeur à votre disposition pendant toute la période."
+      },
+      "3": {
+        "title": "Facturation",
+        "desc": "Facture établie au nom de l'entreprise."
+      }
+    },
+    "who": {
+      "eyebrow": "Pour qui",
+      "title": "Conçu pour les entreprises",
+      "yesTitle": "Nous servons",
+      "noTitle": "Nous ne servons pas",
+      "yes": {
+        "0": "Mise à disposition pour dirigeants et visiteurs",
+        "1": "Événements, congrès et délégations",
+        "2": "Contrats mensuels avec chauffeur dédié",
+        "3": "Ambassades, organismes publics et délégations"
+      },
+      "no": {
+        "0": "Courses ponctuelles",
+        "1": "Trajets simples",
+        "2": "Particuliers"
+      }
+    },
+    "cta": {
+      "eyebrow": "Proposition",
+      "title": "Demandez la proposition pour votre agenda",
+      "proposal": "Demander une proposition",
+      "consultant": "Parler à un conseiller",
+      "imageAlt": "Chauffeur ouvrant la porte arrière d'un SUV noir"
+    },
+    "faq": {
+      "title": "Questions fréquentes",
+      "0": {
+        "q": "Comment fonctionne la mise à disposition de {hours} heures ?",
+        "a": "Vous réservez au minimum {hours} heures avec une voiture et un chauffeur exclusifs. Les attentes et les trajets de l'agenda durant cette période sont inclus. Pour les journées plus longues, la proposition tient compte des heures de votre agenda. Les événements et les contrats mensuels sont évalués selon l'opération."
+      },
+      "1": {
+        "q": "Qui peut réserver ?",
+        "a": "Entreprises, ambassades, organismes publics et délégations, avec facture. Nous ne servons pas les particuliers."
+      },
+      "2": {
+        "q": "Faites-vous des courses ponctuelles ?",
+        "a": "Non. Nous travaillons sur des opérations planifiées : journée, événement ou contrat."
+      },
+      "3": {
+        "q": "Que comprend la mise à disposition à la journée ?",
+        "a": "Véhicule, chauffeur formé au protocole exécutif, carburant, attentes et trajets de l'agenda dans la ville contractée."
+      },
+      "4": {
+        "q": "Proposez-vous des véhicules blindés et des chauffeurs bilingues ?",
+        "a": "Oui. Indiquez votre préférence dans le formulaire et nous la confirmons dans la proposition."
+      },
+      "5": {
+        "q": "Combien de temps à l'avance dois-je faire ma demande ?",
+        "a": "Pour une journée avec un véhicule, 48 heures suffisent généralement. Pour les événements et les délégations, nous recommandons deux semaines."
+      },
+      "6": {
+        "q": "Dans quelles villes intervenez-vous ?",
+        "a": "Brasília, São Paulo, Rio de Janeiro, Belo Horizonte, Manaus et Belém. Autres villes sur demande."
+      }
+    },
+    "footer": {
+      "aria": "Mentions légales",
+      "privacy": "Politique de confidentialité",
+      "lgpd": "LGPD"
+    },
+    "modal": {
+      "hoursLabel": "Heures par jour",
+      "hoursNote": "Nous servons uniquement les entreprises, à partir de {hours} heures par jour.",
+      "companyLabel": "Entreprise ou institution",
+      "orgLabel": "Type d'organisation",
+      "errHours": "Indiquez les heures par jour (minimum {hours}).",
+      "errEnd": "Indiquez la date de fin.",
+      "errEndBefore": "La date de fin ne peut pas précéder la date de début.",
+      "errCompany": "Indiquez le nom de l'entreprise.",
+      "errOrg": "Sélectionnez le type d'organisation.",
+      "contract": {
+        "diaria": "Journée avec chauffeur",
+        "evento": "Événement ou délégation",
+        "mensal": "Contrat mensuel"
+      },
+      "hours": {
+        "0": "6 à 8 heures",
+        "1": "8 à 10 heures",
+        "2": "10 à 12 heures",
+        "3": "Plus de 12 heures"
+      },
+      "org": {
+        "company": "Entreprise",
+        "public": "Organisme public",
+        "embassy": "Ambassade ou organisation internationale"
+      }
     }
   }
 }

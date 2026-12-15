@@ -371,7 +371,18 @@
       "subtitle": "Para concluir, elige cómo prefieres finalizar el contacto:"
     },
     "submit": "Finalizar",
-    "next": "Siguiente"
+    "next": "Siguiente",
+    "errors": {
+      "serviceType": "Seleccione el tipo de servicio.",
+      "city": "La ciudad del servicio es obligatoria.",
+      "startDate": "La fecha de inicio es obligatoria.",
+      "vehicleProtection": "Seleccione un tipo de vehículo.",
+      "vehicleModel": "El modelo del vehículo es obligatorio.",
+      "additionalInfo": "La información adicional es obligatoria.",
+      "fullName": "El nombre es obligatorio.",
+      "email": "Se requiere un correo electrónico válido.",
+      "phone": "El teléfono es obligatorio."
+    }
   },
   "languages": {
     "pt": "Português",
@@ -1451,6 +1462,223 @@
     "belem": {
       "shortName": "Belém",
       "hook": "Transporte Ejecutivo en Belém — Ciudad Estratégica para Grandes Operaciones"
+    }
+  },
+  "diarias": {
+    "meta": {
+      "title": "Coche con Chófer por Día para Empresas",
+      "description": "Servicio diario, eventos y contratos mensuales de transporte ejecutivo para empresas, embajadas y delegaciones. Sedanes, SUV blindados, vans y autobuses con chófer, desde {hours} horas.",
+      "kw": {
+        "0": "coche con chófer por día",
+        "1": "chófer ejecutivo por día",
+        "2": "transporte ejecutivo para empresas",
+        "3": "alquiler de coche con chófer para empresas",
+        "4": "contrato mensual de chófer ejecutivo",
+        "5": "coche con chófer para eventos corporativos"
+      }
+    },
+    "crumb": {
+      "home": "Inicio",
+      "page": "Servicio diario corporativo"
+    },
+    "service": {
+      "name": "Coche con chófer por día para empresas",
+      "type": "Transporte ejecutivo con chófer por día, evento o contrato mensual"
+    },
+    "wa": "¡Hola! Llegué desde la página de servicio diario corporativo de KMON VIP y quiero una propuesta de coche con chófer para mi empresa.",
+    "nav": {
+      "aria": "Navegación de la página",
+      "home": "KMON VIP, inicio de la página",
+      "contract": "Contratación",
+      "fleet": "Flota",
+      "how": "Cómo funciona",
+      "faq": "Preguntas",
+      "cta": "Solicitar propuesta"
+    },
+    "hero": {
+      "title": "Coche y chófer <em>por día</em> para su empresa",
+      "subtitle": "Vehículo ejecutivo o blindado con chófer exclusivo, a disposición de la agenda de su dirección durante todo el día.",
+      "cta": "Solicitar propuesta",
+      "timelineAria": "Servicio diario desde {hours} horas, con más horas según la agenda",
+      "start": "Inicio",
+      "minimum": "mínimo",
+      "hours": "{hours} horas",
+      "extra": "+ horas según la agenda",
+      "note": "<b>Servicio diario desde {hours} horas</b>, con esperas y todos los trayectos de la agenda incluidos. Atendemos solo a empresas."
+    },
+    "clients": {
+      "aria": "Empresas atendidas",
+      "title": "Empresas que confían en KMON VIP"
+    },
+    "contracts": {
+      "eyebrow": "Contratación",
+      "title": "Tres formas de contratar",
+      "cta": "Solicitar propuesta",
+      "diaria": {
+        "tag": "Desde {hours} horas",
+        "title": "Servicio diario con chófer",
+        "i1": "El mismo chófer todo el día",
+        "i2": "Esperas y trayectos de la agenda incluidos"
+      },
+      "evento": {
+        "tag": "Varios vehículos y días",
+        "title": "Eventos y comitivas",
+        "i1": "Sedanes, vans y autobuses en la misma operación",
+        "i2": "Coordinación en el terreno"
+      },
+      "mensal": {
+        "tag": "Contrato mensual",
+        "title": "Chófer dedicado",
+        "i1": "Chófer titular y suplente",
+        "i2": "Informe mensual de uso"
+      }
+    },
+    "fleet": {
+      "eyebrow": "Flota",
+      "title": "Un vehículo para cada tipo de agenda",
+      "0": {
+        "name": "Sedán ejecutivo",
+        "model": "Toyota Corolla o similar",
+        "pax": "1 a 4 pasajeros",
+        "alt": "Sedán ejecutivo Toyota Corolla"
+      },
+      "1": {
+        "name": "Sedán blindado",
+        "model": "Mercedes-Benz Clase E Blindado o similar",
+        "pax": "1 a 4 pasajeros",
+        "alt": "Mercedes-Benz Clase E blindado negro"
+      },
+      "2": {
+        "name": "SUV blindada",
+        "model": "Jeep Commander Blindado o similar",
+        "pax": "1 a 4 pasajeros",
+        "alt": "Jeep Commander blindado"
+      },
+      "3": {
+        "name": "Minivan ejecutiva",
+        "model": "Mercedes-Benz Vito o similar",
+        "pax": "Hasta 7 pasajeros",
+        "alt": "Minivan ejecutiva Mercedes-Benz Vito"
+      },
+      "4": {
+        "name": "Van ejecutiva",
+        "model": "Mercedes-Benz Sprinter o similar",
+        "pax": "8 a 15 pasajeros",
+        "alt": "Van ejecutiva Mercedes-Benz Sprinter"
+      },
+      "5": {
+        "name": "Autobús premium",
+        "model": "Marcopolo Paradiso o similar",
+        "pax": "30 a 50 pasajeros",
+        "alt": "Autobús ejecutivo premium"
+      }
+    },
+    "how": {
+      "eyebrow": "Cómo funciona",
+      "title": "Todo acordado antes de la operación",
+      "0": {
+        "title": "Agenda",
+        "desc": "Usted envía fechas, ciudades y pasajeros."
+      },
+      "1": {
+        "title": "Propuesta",
+        "desc": "Organizamos la operación y enviamos el precio cerrado."
+      },
+      "2": {
+        "title": "Operación",
+        "desc": "Chófer a su disposición durante todo el período."
+      },
+      "3": {
+        "title": "Facturación",
+        "desc": "Factura a nombre de la empresa."
+      }
+    },
+    "who": {
+      "eyebrow": "Para quién es",
+      "title": "Hecho para empresas",
+      "yesTitle": "Atendemos",
+      "noTitle": "No atendemos",
+      "yes": {
+        "0": "Servicio diario para directivos y visitantes",
+        "1": "Eventos, congresos y comitivas",
+        "2": "Contratos mensuales con chófer dedicado",
+        "3": "Embajadas, organismos públicos y delegaciones"
+      },
+      "no": {
+        "0": "Viajes sueltos",
+        "1": "Desplazamientos de un solo trayecto",
+        "2": "Particulares"
+      }
+    },
+    "cta": {
+      "eyebrow": "Propuesta",
+      "title": "Pida la propuesta para su agenda",
+      "proposal": "Solicitar propuesta",
+      "consultant": "Hablar con un asesor",
+      "imageAlt": "Chófer abriendo la puerta trasera de una SUV negra"
+    },
+    "faq": {
+      "title": "Preguntas frecuentes",
+      "0": {
+        "q": "¿Cómo funciona el servicio diario de {hours} horas?",
+        "a": "Usted contrata un mínimo de {hours} horas con coche y chófer exclusivos. Las esperas y los trayectos de la agenda dentro de ese período están incluidos. Para jornadas más largas, la propuesta considera las horas de su agenda. Los eventos y contratos mensuales se evalúan según la operación."
+      },
+      "1": {
+        "q": "¿Quién puede contratar?",
+        "a": "Empresas, embajadas, organismos públicos y delegaciones, con factura. No atendemos a particulares."
+      },
+      "2": {
+        "q": "¿Hacen viajes sueltos?",
+        "a": "No. Trabajamos con operaciones planificadas: servicio diario, evento o contrato."
+      },
+      "3": {
+        "q": "¿Qué incluye el servicio diario?",
+        "a": "Vehículo, chófer formado en protocolo ejecutivo, combustible, esperas y los trayectos de la agenda dentro de la ciudad contratada."
+      },
+      "4": {
+        "q": "¿Hay vehículos blindados y chófer bilingüe?",
+        "a": "Sí. Indique su preferencia en el formulario y la confirmamos en la propuesta."
+      },
+      "5": {
+        "q": "¿Con cuánta antelación debo solicitarlo?",
+        "a": "Para un servicio diario con un vehículo, 48 horas suelen bastar. Para eventos y comitivas, recomendamos dos semanas."
+      },
+      "6": {
+        "q": "¿En qué ciudades operan?",
+        "a": "Brasília, São Paulo, Rio de Janeiro, Belo Horizonte, Manaus y Belém. Otras ciudades, a consultar."
+      }
+    },
+    "footer": {
+      "aria": "Legal",
+      "privacy": "Política de privacidad",
+      "lgpd": "LGPD"
+    },
+    "modal": {
+      "hoursLabel": "Horas por día",
+      "hoursNote": "Atendemos solo a empresas, con servicio diario desde {hours} horas.",
+      "companyLabel": "Empresa o institución",
+      "orgLabel": "Tipo de organización",
+      "errHours": "Indique las horas por día (mínimo {hours}).",
+      "errEnd": "Indique la fecha de finalización.",
+      "errEndBefore": "La fecha de finalización no puede ser anterior al inicio.",
+      "errCompany": "Indique el nombre de la empresa.",
+      "errOrg": "Seleccione el tipo de organización.",
+      "contract": {
+        "diaria": "Servicio diario con chófer",
+        "evento": "Evento o comitiva",
+        "mensal": "Contrato mensual"
+      },
+      "hours": {
+        "0": "6 a 8 horas",
+        "1": "8 a 10 horas",
+        "2": "10 a 12 horas",
+        "3": "Más de 12 horas"
+      },
+      "org": {
+        "company": "Empresa",
+        "public": "Organismo público",
+        "embassy": "Embajada u organismo internacional"
+      }
     }
   }
 }

@@ -38,6 +38,9 @@ export const INDEXABLE_LOCALES_BY_PATH: Record<string, readonly Locale[]> = {
   // not yet human-reviewed for quality — see plan's quality-gate rule. Add
   // them here only after that review, not just because the JSON keys exist.
   "": ["pt", "en", "es", "de", "fr"],
+  // Landing de anúncios /diarias-corporativas: conteúdo escrito nos 7 idiomas. pt/en/es/de/fr indexáveis; ja/zh
+  // ficam noindex até revisão humana (mesma regra das demais páginas).
+  "/diarias-corporativas": VERIFIED_LOCALES,
   // Menu pages (Sobre, História, Clientes, Contato, Cotação, Soluções, Frota, Atuação): same rule as the
   // home. pt/en/es/de/fr verified by rendered-HTML inspection (every page in every locale returns 200
   // with no Portuguese left in the visible text). ja/zh are translated but stay noindex until a human
