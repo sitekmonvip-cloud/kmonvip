@@ -75,6 +75,9 @@ export function buildLlmsTxt({ full, posts }: { full: boolean; posts: PostLink[]
   out.push(`- [Diplomatic transport in Brazil (English)](${url("/en/diplomatic-transport-brazil")})`);
   out.push(`- [Contato](${url("/contato")}): WhatsApp e telefone ${BRAND_PHONE}, e-mail ${BRAND_EMAIL}, atendimento 24h.`);
   out.push(`- [Solicitar cotação](${url("/cotacao")})`);
+  out.push(
+    `- [Diárias corporativas](${url("/diarias-corporativas")}): carro e motorista por diária (a partir de 6 horas), eventos e contratos mensais para empresas, órgãos públicos e embaixadas.`,
+  );
 
   if (full) {
     for (const s of services) {
