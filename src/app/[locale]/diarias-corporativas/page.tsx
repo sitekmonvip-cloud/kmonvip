@@ -230,7 +230,7 @@ export default async function DiariasCorporativasPage({ params }: { params: Prom
                   <div className="relative aspect-[16/10] overflow-hidden bg-white">
                     <Image src={v.image} alt={t(`fleet.${i}.alt`)} fill sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" className="object-cover transition-transform duration-700 group-hover:scale-105" />
                   </div>
-                  <div className="flex flex-1 flex-col p-6">
+                  <div className="flex flex-1 flex-col p-6 max-sm:pr-[4.75rem]">
                     <h3 className="text-lg font-medium tracking-tight">{t(`fleet.${i}.name`)}</h3>
                     <ul className="mt-3 space-y-1.5 text-sm text-white/85">
                       <li className="flex items-center gap-2.5"><span className="h-px w-4 bg-[#BFB08A]" aria-hidden="true" />{t(`fleet.${i}.pax`)}</li>
