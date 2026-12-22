@@ -61,6 +61,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...entry("/lgpd", 0.3, "yearly"),
 
     ...entry("/parcerias/pousada-inacia", 0.7),
+    ...entry("/for-ai", 0.6, "monthly"),
     ...entry("/diarias-corporativas", 0.8, "monthly", undefined, "/images/diarias/hero-sao-paulo.webp"),
     ...entry("/eventos/gp-sao-paulo", 0.8, "weekly", undefined, "/images/fleet/classe-e.webp"),
 

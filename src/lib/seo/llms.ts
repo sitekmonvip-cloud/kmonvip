@@ -72,6 +72,7 @@ export function buildLlmsTxt({ full, posts }: { full: boolean; posts: PostLink[]
   out.push("");
   out.push(`- [Sobre a KMON VIP](${url("/sobre")})`);
   out.push(`- [Clientes](${url("/clientes")})`);
+  out.push(`- [KMON VIP em resumo](${url("/for-ai")}): fatos, serviços, cidades, frota, operações atendidas e contato em uma só página.`);
   out.push(`- [Diplomatic transport in Brazil (English)](${url("/en/diplomatic-transport-brazil")})`);
   out.push(`- [Contato](${url("/contato")}): WhatsApp e telefone ${BRAND_PHONE}, e-mail ${BRAND_EMAIL}, atendimento 24h.`);
   out.push(`- [Solicitar cotação](${url("/cotacao")})`);
